@@ -1,0 +1,1757 @@
+Version 3.2 HI-TECH Software Intermediate Code
+"120 holychip_define.h
+[v _LedOn `(v ~T0 @X0 0 ef ]
+"121
+[v _LedOff `(v ~T0 @X0 0 ef ]
+[p mainexit ]
+"12 D:\app\picc_compiler\include\HC16P012A0.h
+[v _INDF `Vuc ~T0 @X0 1 e@0 ]
+[; ;HC16P012A0.h: 12: volatile unsigned char INDF @ 0x000;
+"13
+[v _T0 `Vuc ~T0 @X0 1 e@1 ]
+[; ;HC16P012A0.h: 13: volatile unsigned char T0 @ 0x001;
+"14
+[v _PCL `Vuc ~T0 @X0 1 e@2 ]
+[; ;HC16P012A0.h: 14: volatile unsigned char PCL @ 0x002;
+"15
+[v _STATUS `Vuc ~T0 @X0 1 e@3 ]
+[; ;HC16P012A0.h: 15: volatile unsigned char STATUS @ 0x003;
+"16
+[v _FSR `Vuc ~T0 @X0 1 e@4 ]
+[; ;HC16P012A0.h: 16: volatile unsigned char FSR @ 0x004;
+"17
+[v _PORTB `Vuc ~T0 @X0 1 e@6 ]
+[; ;HC16P012A0.h: 17: volatile unsigned char PORTB @ 0x006;
+"19
+[v _PCON `Vuc ~T0 @X0 1 e@8 ]
+[; ;HC16P012A0.h: 19: volatile unsigned char PCON @ 0x008;
+"20
+[v _IOCB `Vuc ~T0 @X0 1 e@9 ]
+[; ;HC16P012A0.h: 20: volatile unsigned char IOCB @ 0x009;
+"21
+[v _PCLATH `Vuc ~T0 @X0 1 e@10 ]
+[; ;HC16P012A0.h: 21: volatile unsigned char PCLATH @ 0x00A;
+"22
+[v _PDCON `Vuc ~T0 @X0 1 e@11 ]
+[; ;HC16P012A0.h: 22: volatile unsigned char PDCON @ 0x00B;
+"23
+[v _ODCON `Vuc ~T0 @X0 1 e@12 ]
+[; ;HC16P012A0.h: 23: volatile unsigned char ODCON @ 0x00C;
+"24
+[v _PHCON `Vuc ~T0 @X0 1 e@13 ]
+[; ;HC16P012A0.h: 24: volatile unsigned char PHCON @ 0x00D;
+"25
+[v _INTECON `Vuc ~T0 @X0 1 e@14 ]
+[; ;HC16P012A0.h: 25: volatile unsigned char INTECON @ 0x00E;
+"27
+[v _OPTION `Vuc ~T0 @X0 1 e@65 ]
+[; ;HC16P012A0.h: 27: volatile unsigned char OPTION @ 0x041;
+"28
+[v _occupy0 `Vuc ~T0 @X0 1 e@66 ]
+[; ;HC16P012A0.h: 28: volatile unsigned char occupy0 @ 0x042;
+"29
+[v _occupy1 `Vuc ~T0 @X0 1 e@67 ]
+[; ;HC16P012A0.h: 29: volatile unsigned char occupy1 @ 0x043;
+"30
+[v _occupy2 `Vuc ~T0 @X0 1 e@68 ]
+[; ;HC16P012A0.h: 30: volatile unsigned char occupy2 @ 0x044;
+"31
+[v _occupy3 `Vuc ~T0 @X0 1 e@69 ]
+[; ;HC16P012A0.h: 31: volatile unsigned char occupy3 @ 0x045;
+"32
+[v _TRISB `Vuc ~T0 @X0 1 e@70 ]
+[; ;HC16P012A0.h: 32: volatile unsigned char TRISB @ 0x046;
+"34
+[v _T1CR_AUXR `Vuc ~T0 @X0 1 e@75 ]
+[; ;HC16P012A0.h: 34: volatile unsigned char T1CR_AUXR @ 0x04B;
+"35
+[v _T1CON `Vuc ~T0 @X0 1 e@76 ]
+[; ;HC16P012A0.h: 35: volatile unsigned char T1CON @ 0x04C;
+"36
+[v _T1 `Vuc ~T0 @X0 1 e@77 ]
+[; ;HC16P012A0.h: 36: volatile unsigned char T1 @ 0x04D;
+"37
+[v _T1LOAD `Vuc ~T0 @X0 1 e@78 ]
+[; ;HC16P012A0.h: 37: volatile unsigned char T1LOAD @ 0x04E;
+"38
+[v _PWM0P `Vuc ~T0 @X0 1 e@79 ]
+[; ;HC16P012A0.h: 38: volatile unsigned char PWM0P @ 0x04F;
+"40
+[v _PWM1P `Vuc ~T0 @X0 1 e@80 ]
+[; ;HC16P012A0.h: 40: volatile unsigned char PWM1P @ 0x050;
+"41
+[v _PWM2P `Vuc ~T0 @X0 1 e@81 ]
+[; ;HC16P012A0.h: 41: volatile unsigned char PWM2P @ 0x051;
+"42
+[v _PWMS `Vuc ~T0 @X0 1 e@82 ]
+[; ;HC16P012A0.h: 42: volatile unsigned char PWMS @ 0x052;
+"43
+[v _CMPCR `Vuc ~T0 @X0 1 e@83 ]
+[; ;HC16P012A0.h: 43: volatile unsigned char CMPCR @ 0x053;
+"44
+[v _TKCR0 `Vuc ~T0 @X0 1 e@84 ]
+[; ;HC16P012A0.h: 44: volatile unsigned char TKCR0 @ 0x054;
+"45
+[v _TKCNTH `Vuc ~T0 @X0 1 e@85 ]
+[; ;HC16P012A0.h: 45: volatile unsigned char TKCNTH @ 0x055;
+"46
+[v _TKCNTL `Vuc ~T0 @X0 1 e@86 ]
+[; ;HC16P012A0.h: 46: volatile unsigned char TKCNTL @ 0x056;
+"47
+[v _Driv_Cap_Typ1 `Vuc ~T0 @X0 1 e@87 ]
+[; ;HC16P012A0.h: 47: volatile unsigned char Driv_Cap_Typ1 @ 0x057;
+"48
+[v _Driv_Cap_Typ2 `Vuc ~T0 @X0 1 e@88 ]
+[; ;HC16P012A0.h: 48: volatile unsigned char Driv_Cap_Typ2 @ 0x058;
+"51
+[v _C `Vb ~T0 @X0 1 e@24 ]
+[; ;HC16P012A0.h: 51: volatile bit C @ ((unsigned)&STATUS*8)+0;
+"52
+[v _DC `Vb ~T0 @X0 1 e@25 ]
+[; ;HC16P012A0.h: 52: volatile bit DC @ ((unsigned)&STATUS*8)+1;
+"53
+[v _Z `Vb ~T0 @X0 1 e@26 ]
+[; ;HC16P012A0.h: 53: volatile bit Z @ ((unsigned)&STATUS*8)+2;
+"54
+[v _PD `Vb ~T0 @X0 1 e@27 ]
+[; ;HC16P012A0.h: 54: volatile bit PD @ ((unsigned)&STATUS*8)+3;
+"55
+[v _TO `Vb ~T0 @X0 1 e@28 ]
+[; ;HC16P012A0.h: 55: volatile bit TO @ ((unsigned)&STATUS*8)+4;
+"56
+[v _RST `Vb ~T0 @X0 1 e@31 ]
+[; ;HC16P012A0.h: 56: volatile bit RST @ ((unsigned)&STATUS*8)+7;
+"59
+[v _PORTB0 `Vb ~T0 @X0 1 e@48 ]
+[; ;HC16P012A0.h: 59: volatile bit PORTB0 @ ((unsigned)&PORTB*8)+0;
+"60
+[v _PORTB1 `Vb ~T0 @X0 1 e@49 ]
+[; ;HC16P012A0.h: 60: volatile bit PORTB1 @ ((unsigned)&PORTB*8)+1;
+"61
+[v _PORTB2 `Vb ~T0 @X0 1 e@50 ]
+[; ;HC16P012A0.h: 61: volatile bit PORTB2 @ ((unsigned)&PORTB*8)+2;
+"62
+[v _PORTB3 `Vb ~T0 @X0 1 e@51 ]
+[; ;HC16P012A0.h: 62: volatile bit PORTB3 @ ((unsigned)&PORTB*8)+3;
+"63
+[v _PORTB4 `Vb ~T0 @X0 1 e@52 ]
+[; ;HC16P012A0.h: 63: volatile bit PORTB4 @ ((unsigned)&PORTB*8)+4;
+"64
+[v _PORTB5 `Vb ~T0 @X0 1 e@53 ]
+[; ;HC16P012A0.h: 64: volatile bit PORTB5 @ ((unsigned)&PORTB*8)+5;
+"67
+[v _CMPEN `Vb ~T0 @X0 1 e@64 ]
+[; ;HC16P012A0.h: 67: volatile bit CMPEN @ ((unsigned)&PCON*8)+0;
+"68
+[v _LVDSEL0 `Vb ~T0 @X0 1 e@65 ]
+[; ;HC16P012A0.h: 68: volatile bit LVDSEL0 @ ((unsigned)&PCON*8)+1;
+"69
+[v _LVDSEL1 `Vb ~T0 @X0 1 e@66 ]
+[; ;HC16P012A0.h: 69: volatile bit LVDSEL1 @ ((unsigned)&PCON*8)+2;
+"70
+[v _LVDSEL2 `Vb ~T0 @X0 1 e@67 ]
+[; ;HC16P012A0.h: 70: volatile bit LVDSEL2 @ ((unsigned)&PCON*8)+3;
+"71
+[v _LVDSEL3 `Vb ~T0 @X0 1 e@68 ]
+[; ;HC16P012A0.h: 71: volatile bit LVDSEL3 @ ((unsigned)&PCON*8)+4;
+"72
+[v _XTALEN `Vb ~T0 @X0 1 e@69 ]
+[; ;HC16P012A0.h: 72: volatile bit XTALEN @ ((unsigned)&PCON*8)+5;
+"73
+[v _XTAL_CHECK `Vb ~T0 @X0 1 e@70 ]
+[; ;HC16P012A0.h: 73: volatile bit XTAL_CHECK @ ((unsigned)&PCON*8)+6;
+"74
+[v _CMPOF `Vb ~T0 @X0 1 e@71 ]
+[; ;HC16P012A0.h: 74: volatile bit CMPOF @ ((unsigned)&PCON*8)+7;
+"77
+[v _IOCB0 `Vb ~T0 @X0 1 e@72 ]
+[; ;HC16P012A0.h: 77: volatile bit IOCB0 @ ((unsigned)&IOCB*8)+0;
+"78
+[v _IOCB1 `Vb ~T0 @X0 1 e@73 ]
+[; ;HC16P012A0.h: 78: volatile bit IOCB1 @ ((unsigned)&IOCB*8)+1;
+"79
+[v _IOCB2 `Vb ~T0 @X0 1 e@74 ]
+[; ;HC16P012A0.h: 79: volatile bit IOCB2 @ ((unsigned)&IOCB*8)+2;
+"80
+[v _IOCB3 `Vb ~T0 @X0 1 e@75 ]
+[; ;HC16P012A0.h: 80: volatile bit IOCB3 @ ((unsigned)&IOCB*8)+3;
+"81
+[v _IOCB4 `Vb ~T0 @X0 1 e@76 ]
+[; ;HC16P012A0.h: 81: volatile bit IOCB4 @ ((unsigned)&IOCB*8)+4;
+"82
+[v _IOCB5 `Vb ~T0 @X0 1 e@77 ]
+[; ;HC16P012A0.h: 82: volatile bit IOCB5 @ ((unsigned)&IOCB*8)+5;
+"85
+[v _PDB0 `Vb ~T0 @X0 1 e@88 ]
+[; ;HC16P012A0.h: 85: volatile bit PDB0 @ ((unsigned)&PDCON*8)+0;
+"86
+[v _PDB1 `Vb ~T0 @X0 1 e@89 ]
+[; ;HC16P012A0.h: 86: volatile bit PDB1 @ ((unsigned)&PDCON*8)+1;
+"87
+[v _PDB2 `Vb ~T0 @X0 1 e@90 ]
+[; ;HC16P012A0.h: 87: volatile bit PDB2 @ ((unsigned)&PDCON*8)+2;
+"88
+[v _PDB3 `Vb ~T0 @X0 1 e@91 ]
+[; ;HC16P012A0.h: 88: volatile bit PDB3 @ ((unsigned)&PDCON*8)+3;
+"89
+[v _PDB4 `Vb ~T0 @X0 1 e@92 ]
+[; ;HC16P012A0.h: 89: volatile bit PDB4 @ ((unsigned)&PDCON*8)+4;
+"90
+[v _PDB5 `Vb ~T0 @X0 1 e@93 ]
+[; ;HC16P012A0.h: 90: volatile bit PDB5 @ ((unsigned)&PDCON*8)+5;
+"93
+[v _ODB0 `Vb ~T0 @X0 1 e@96 ]
+[; ;HC16P012A0.h: 93: volatile bit ODB0 @ ((unsigned)&ODCON*8)+0;
+"94
+[v _ODB1 `Vb ~T0 @X0 1 e@97 ]
+[; ;HC16P012A0.h: 94: volatile bit ODB1 @ ((unsigned)&ODCON*8)+1;
+"95
+[v _ODB2 `Vb ~T0 @X0 1 e@98 ]
+[; ;HC16P012A0.h: 95: volatile bit ODB2 @ ((unsigned)&ODCON*8)+2;
+"96
+[v _ODB3 `Vb ~T0 @X0 1 e@99 ]
+[; ;HC16P012A0.h: 96: volatile bit ODB3 @ ((unsigned)&ODCON*8)+3;
+"97
+[v _ODB4 `Vb ~T0 @X0 1 e@100 ]
+[; ;HC16P012A0.h: 97: volatile bit ODB4 @ ((unsigned)&ODCON*8)+4;
+"98
+[v _ODB5 `Vb ~T0 @X0 1 e@101 ]
+[; ;HC16P012A0.h: 98: volatile bit ODB5 @ ((unsigned)&ODCON*8)+5;
+"101
+[v _PHB0 `Vb ~T0 @X0 1 e@104 ]
+[; ;HC16P012A0.h: 101: volatile bit PHB0 @ ((unsigned)&PHCON*8)+0;
+"102
+[v _PHB1 `Vb ~T0 @X0 1 e@105 ]
+[; ;HC16P012A0.h: 102: volatile bit PHB1 @ ((unsigned)&PHCON*8)+1;
+"103
+[v _PHB2 `Vb ~T0 @X0 1 e@106 ]
+[; ;HC16P012A0.h: 103: volatile bit PHB2 @ ((unsigned)&PHCON*8)+2;
+"104
+[v _PHB3 `Vb ~T0 @X0 1 e@107 ]
+[; ;HC16P012A0.h: 104: volatile bit PHB3 @ ((unsigned)&PHCON*8)+3;
+"105
+[v _PHB4 `Vb ~T0 @X0 1 e@108 ]
+[; ;HC16P012A0.h: 105: volatile bit PHB4 @ ((unsigned)&PHCON*8)+4;
+"106
+[v _PHB5 `Vb ~T0 @X0 1 e@109 ]
+[; ;HC16P012A0.h: 106: volatile bit PHB5 @ ((unsigned)&PHCON*8)+5;
+"109
+[v _T0IE `Vb ~T0 @X0 1 e@112 ]
+[; ;HC16P012A0.h: 109: volatile bit T0IE @ ((unsigned)&INTECON*8)+0;
+"110
+[v _PBIE `Vb ~T0 @X0 1 e@113 ]
+[; ;HC16P012A0.h: 110: volatile bit PBIE @ ((unsigned)&INTECON*8)+1;
+"111
+[v _INTE `Vb ~T0 @X0 1 e@114 ]
+[; ;HC16P012A0.h: 111: volatile bit INTE @ ((unsigned)&INTECON*8)+2;
+"112
+[v _T0IF `Vb ~T0 @X0 1 e@115 ]
+[; ;HC16P012A0.h: 112: volatile bit T0IF @ ((unsigned)&INTECON*8)+3;
+"113
+[v _PBIF `Vb ~T0 @X0 1 e@116 ]
+[; ;HC16P012A0.h: 113: volatile bit PBIF @ ((unsigned)&INTECON*8)+4;
+"114
+[v _INTF `Vb ~T0 @X0 1 e@117 ]
+[; ;HC16P012A0.h: 114: volatile bit INTF @ ((unsigned)&INTECON*8)+5;
+"115
+[v _CMPF `Vb ~T0 @X0 1 e@118 ]
+[; ;HC16P012A0.h: 115: volatile bit CMPF @ ((unsigned)&INTECON*8)+6;
+"116
+[v _GIE `Vb ~T0 @X0 1 e@119 ]
+[; ;HC16P012A0.h: 116: volatile bit GIE @ ((unsigned)&INTECON*8)+7;
+"120
+[v _PS0 `Vb ~T0 @X0 1 e@520 ]
+[; ;HC16P012A0.h: 120: volatile bit PS0 @ ((unsigned)&OPTION*8)+0;
+"121
+[v _PS1 `Vb ~T0 @X0 1 e@521 ]
+[; ;HC16P012A0.h: 121: volatile bit PS1 @ ((unsigned)&OPTION*8)+1;
+"122
+[v _PS2 `Vb ~T0 @X0 1 e@522 ]
+[; ;HC16P012A0.h: 122: volatile bit PS2 @ ((unsigned)&OPTION*8)+2;
+"123
+[v _PSA `Vb ~T0 @X0 1 e@523 ]
+[; ;HC16P012A0.h: 123: volatile bit PSA @ ((unsigned)&OPTION*8)+3;
+"124
+[v _T0SE `Vb ~T0 @X0 1 e@524 ]
+[; ;HC16P012A0.h: 124: volatile bit T0SE @ ((unsigned)&OPTION*8)+4;
+"125
+[v _T0CS `Vb ~T0 @X0 1 e@525 ]
+[; ;HC16P012A0.h: 125: volatile bit T0CS @ ((unsigned)&OPTION*8)+5;
+"126
+[v _INTEDG `Vb ~T0 @X0 1 e@526 ]
+[; ;HC16P012A0.h: 126: volatile bit INTEDG @ ((unsigned)&OPTION*8)+6;
+"127
+[v _WDTEN `Vb ~T0 @X0 1 e@527 ]
+[; ;HC16P012A0.h: 127: volatile bit WDTEN @ ((unsigned)&OPTION*8)+7;
+"130
+[v _TRISB0 `Vb ~T0 @X0 1 e@560 ]
+[; ;HC16P012A0.h: 130: volatile bit TRISB0 @ ((unsigned)&TRISB*8)+0;
+"131
+[v _TRISB1 `Vb ~T0 @X0 1 e@561 ]
+[; ;HC16P012A0.h: 131: volatile bit TRISB1 @ ((unsigned)&TRISB*8)+1;
+"132
+[v _TRISB2 `Vb ~T0 @X0 1 e@562 ]
+[; ;HC16P012A0.h: 132: volatile bit TRISB2 @ ((unsigned)&TRISB*8)+2;
+"133
+[v _TRISB3 `Vb ~T0 @X0 1 e@563 ]
+[; ;HC16P012A0.h: 133: volatile bit TRISB3 @ ((unsigned)&TRISB*8)+3;
+"134
+[v _TRISB4 `Vb ~T0 @X0 1 e@564 ]
+[; ;HC16P012A0.h: 134: volatile bit TRISB4 @ ((unsigned)&TRISB*8)+4;
+"135
+[v _TRISB5 `Vb ~T0 @X0 1 e@565 ]
+[; ;HC16P012A0.h: 135: volatile bit TRISB5 @ ((unsigned)&TRISB*8)+5;
+"138
+[v _T1IF `Vb ~T0 @X0 1 e@600 ]
+[; ;HC16P012A0.h: 138: volatile bit T1IF @ ((unsigned)&T1CR_AUXR*8)+0;
+"139
+[v _T1IE `Vb ~T0 @X0 1 e@601 ]
+[; ;HC16P012A0.h: 139: volatile bit T1IE @ ((unsigned)&T1CR_AUXR*8)+1;
+"140
+[v _BOREN `Vb ~T0 @X0 1 e@602 ]
+[; ;HC16P012A0.h: 140: volatile bit BOREN @ ((unsigned)&T1CR_AUXR*8)+2;
+"141
+[v _BOR `Vb ~T0 @X0 1 e@603 ]
+[; ;HC16P012A0.h: 141: volatile bit BOR @ ((unsigned)&T1CR_AUXR*8)+3;
+"142
+[v _POR `Vb ~T0 @X0 1 e@604 ]
+[; ;HC16P012A0.h: 142: volatile bit POR @ ((unsigned)&T1CR_AUXR*8)+4;
+"143
+[v _T0_PDEN `Vb ~T0 @X0 1 e@605 ]
+[; ;HC16P012A0.h: 143: volatile bit T0_PDEN @ ((unsigned)&T1CR_AUXR*8)+5;
+"144
+[v _RTCK_OK `Vb ~T0 @X0 1 e@606 ]
+[; ;HC16P012A0.h: 144: volatile bit RTCK_OK @ ((unsigned)&T1CR_AUXR*8)+6;
+"145
+[v _T0CK `Vb ~T0 @X0 1 e@607 ]
+[; ;HC16P012A0.h: 145: volatile bit T0CK @ ((unsigned)&T1CR_AUXR*8)+7;
+"148
+[v _T1PR0 `Vb ~T0 @X0 1 e@608 ]
+[; ;HC16P012A0.h: 148: volatile bit T1PR0 @ ((unsigned)&T1CON*8)+0;
+"149
+[v _T1PR1 `Vb ~T0 @X0 1 e@609 ]
+[; ;HC16P012A0.h: 149: volatile bit T1PR1 @ ((unsigned)&T1CON*8)+1;
+"150
+[v _T1PR2 `Vb ~T0 @X0 1 e@610 ]
+[; ;HC16P012A0.h: 150: volatile bit T1PR2 @ ((unsigned)&T1CON*8)+2;
+"151
+[v _T1CK0 `Vb ~T0 @X0 1 e@611 ]
+[; ;HC16P012A0.h: 151: volatile bit T1CK0 @ ((unsigned)&T1CON*8)+3;
+"152
+[v _T1CK1 `Vb ~T0 @X0 1 e@612 ]
+[; ;HC16P012A0.h: 152: volatile bit T1CK1 @ ((unsigned)&T1CON*8)+4;
+"153
+[v _LSCSEL `Vb ~T0 @X0 1 e@613 ]
+[; ;HC16P012A0.h: 153: volatile bit LSCSEL @ ((unsigned)&T1CON*8)+5;
+"154
+[v _PWM0E `Vb ~T0 @X0 1 e@614 ]
+[; ;HC16P012A0.h: 154: volatile bit PWM0E @ ((unsigned)&T1CON*8)+6;
+"155
+[v _T1EN `Vb ~T0 @X0 1 e@615 ]
+[; ;HC16P012A0.h: 155: volatile bit T1EN @ ((unsigned)&T1CON*8)+7;
+"158
+[v _PWM1E `Vb ~T0 @X0 1 e@656 ]
+[; ;HC16P012A0.h: 158: volatile bit PWM1E @ ((unsigned)&PWMS*8)+0;
+"159
+[v _PWM2E `Vb ~T0 @X0 1 e@657 ]
+[; ;HC16P012A0.h: 159: volatile bit PWM2E @ ((unsigned)&PWMS*8)+1;
+"160
+[v _PWM0S `Vb ~T0 @X0 1 e@658 ]
+[; ;HC16P012A0.h: 160: volatile bit PWM0S @ ((unsigned)&PWMS*8)+2;
+"161
+[v _PWM1S `Vb ~T0 @X0 1 e@659 ]
+[; ;HC16P012A0.h: 161: volatile bit PWM1S @ ((unsigned)&PWMS*8)+3;
+"162
+[v _PWM2S `Vb ~T0 @X0 1 e@660 ]
+[; ;HC16P012A0.h: 162: volatile bit PWM2S @ ((unsigned)&PWMS*8)+4;
+"163
+[v _RTCSEL `Vb ~T0 @X0 1 e@661 ]
+[; ;HC16P012A0.h: 163: volatile bit RTCSEL @ ((unsigned)&PWMS*8)+5;
+"164
+[v _PWM_OFF `Vb ~T0 @X0 1 e@662 ]
+[; ;HC16P012A0.h: 164: volatile bit PWM_OFF @ ((unsigned)&PWMS*8)+6;
+"167
+[v _CPNIS `Vb ~T0 @X0 1 e@664 ]
+[; ;HC16P012A0.h: 167: volatile bit CPNIS @ ((unsigned)&CMPCR*8)+0;
+"168
+[v _CMPIES `Vb ~T0 @X0 1 e@665 ]
+[; ;HC16P012A0.h: 168: volatile bit CMPIES @ ((unsigned)&CMPCR*8)+1;
+"169
+[v _CMPIE `Vb ~T0 @X0 1 e@666 ]
+[; ;HC16P012A0.h: 169: volatile bit CMPIE @ ((unsigned)&CMPCR*8)+2;
+"170
+[v _CMPWK `Vb ~T0 @X0 1 e@667 ]
+[; ;HC16P012A0.h: 170: volatile bit CMPWK @ ((unsigned)&CMPCR*8)+3;
+"171
+[v _COEN `Vb ~T0 @X0 1 e@668 ]
+[; ;HC16P012A0.h: 171: volatile bit COEN @ ((unsigned)&CMPCR*8)+4;
+"172
+[v _CPPIS0 `Vb ~T0 @X0 1 e@669 ]
+[; ;HC16P012A0.h: 172: volatile bit CPPIS0 @ ((unsigned)&CMPCR*8)+5;
+"173
+[v _CPPIS1 `Vb ~T0 @X0 1 e@670 ]
+[; ;HC16P012A0.h: 173: volatile bit CPPIS1 @ ((unsigned)&CMPCR*8)+6;
+"176
+[v _TKFS0 `Vb ~T0 @X0 1 e@672 ]
+[; ;HC16P012A0.h: 176: volatile bit TKFS0 @ ((unsigned)&TKCR0*8)+0;
+"177
+[v _TKFS1 `Vb ~T0 @X0 1 e@673 ]
+[; ;HC16P012A0.h: 177: volatile bit TKFS1 @ ((unsigned)&TKCR0*8)+1;
+"178
+[v _TKFS2 `Vb ~T0 @X0 1 e@674 ]
+[; ;HC16P012A0.h: 178: volatile bit TKFS2 @ ((unsigned)&TKCR0*8)+2;
+"179
+[v _TKCHS0 `Vb ~T0 @X0 1 e@676 ]
+[; ;HC16P012A0.h: 179: volatile bit TKCHS0 @ ((unsigned)&TKCR0*8)+4;
+"180
+[v _TKCHS1 `Vb ~T0 @X0 1 e@677 ]
+[; ;HC16P012A0.h: 180: volatile bit TKCHS1 @ ((unsigned)&TKCR0*8)+5;
+"181
+[v _TKCON `Vb ~T0 @X0 1 e@678 ]
+[; ;HC16P012A0.h: 181: volatile bit TKCON @ ((unsigned)&TKCR0*8)+6;
+"182
+[v _TKEN `Vb ~T0 @X0 1 e@679 ]
+[; ;HC16P012A0.h: 182: volatile bit TKEN @ ((unsigned)&TKCR0*8)+7;
+"187
+[v _TKCNT8 `Vb ~T0 @X0 1 e@680 ]
+[; ;HC16P012A0.h: 187: volatile bit TKCNT8 @ ((unsigned)&TKCNTH*8)+0;
+"188
+[v _TKCNT9 `Vb ~T0 @X0 1 e@681 ]
+[; ;HC16P012A0.h: 188: volatile bit TKCNT9 @ ((unsigned)&TKCNTH*8)+1;
+"189
+[v _TKCNT10 `Vb ~T0 @X0 1 e@682 ]
+[; ;HC16P012A0.h: 189: volatile bit TKCNT10 @ ((unsigned)&TKCNTH*8)+2;
+"190
+[v _TKCNT11 `Vb ~T0 @X0 1 e@683 ]
+[; ;HC16P012A0.h: 190: volatile bit TKCNT11 @ ((unsigned)&TKCNTH*8)+3;
+"191
+[v _TKCNT12 `Vb ~T0 @X0 1 e@684 ]
+[; ;HC16P012A0.h: 191: volatile bit TKCNT12 @ ((unsigned)&TKCNTH*8)+4;
+"192
+[v _TKCNT13 `Vb ~T0 @X0 1 e@685 ]
+[; ;HC16P012A0.h: 192: volatile bit TKCNT13 @ ((unsigned)&TKCNTH*8)+5;
+"193
+[v _TKCNT14 `Vb ~T0 @X0 1 e@686 ]
+[; ;HC16P012A0.h: 193: volatile bit TKCNT14 @ ((unsigned)&TKCNTH*8)+6;
+"194
+[v _TKCNT15 `Vb ~T0 @X0 1 e@687 ]
+[; ;HC16P012A0.h: 194: volatile bit TKCNT15 @ ((unsigned)&TKCNTH*8)+7;
+"197
+[v _TKCNT0 `Vb ~T0 @X0 1 e@688 ]
+[; ;HC16P012A0.h: 197: volatile bit TKCNT0 @ ((unsigned)&TKCNTL*8)+0;
+"198
+[v _TKCNT1 `Vb ~T0 @X0 1 e@689 ]
+[; ;HC16P012A0.h: 198: volatile bit TKCNT1 @ ((unsigned)&TKCNTL*8)+1;
+"199
+[v _TKCNT2 `Vb ~T0 @X0 1 e@690 ]
+[; ;HC16P012A0.h: 199: volatile bit TKCNT2 @ ((unsigned)&TKCNTL*8)+2;
+"200
+[v _TKCNT3 `Vb ~T0 @X0 1 e@691 ]
+[; ;HC16P012A0.h: 200: volatile bit TKCNT3 @ ((unsigned)&TKCNTL*8)+3;
+"201
+[v _TKCNT4 `Vb ~T0 @X0 1 e@692 ]
+[; ;HC16P012A0.h: 201: volatile bit TKCNT4 @ ((unsigned)&TKCNTL*8)+4;
+"202
+[v _TKCNT5 `Vb ~T0 @X0 1 e@693 ]
+[; ;HC16P012A0.h: 202: volatile bit TKCNT5 @ ((unsigned)&TKCNTL*8)+5;
+"203
+[v _TKCNT6 `Vb ~T0 @X0 1 e@694 ]
+[; ;HC16P012A0.h: 203: volatile bit TKCNT6 @ ((unsigned)&TKCNTL*8)+6;
+"204
+[v _TKCNT7 `Vb ~T0 @X0 1 e@695 ]
+[; ;HC16P012A0.h: 204: volatile bit TKCNT7 @ ((unsigned)&TKCNTL*8)+7;
+"207
+[v _DREN0 `Vb ~T0 @X0 1 e@696 ]
+[; ;HC16P012A0.h: 207: volatile bit DREN0 @ ((unsigned)&Driv_Cap_Typ1*8)+0;
+"208
+[v _DREN1 `Vb ~T0 @X0 1 e@697 ]
+[; ;HC16P012A0.h: 208: volatile bit DREN1 @ ((unsigned)&Driv_Cap_Typ1*8)+1;
+"209
+[v _DREN2 `Vb ~T0 @X0 1 e@698 ]
+[; ;HC16P012A0.h: 209: volatile bit DREN2 @ ((unsigned)&Driv_Cap_Typ1*8)+2;
+"210
+[v _DREN3 `Vb ~T0 @X0 1 e@699 ]
+[; ;HC16P012A0.h: 210: volatile bit DREN3 @ ((unsigned)&Driv_Cap_Typ1*8)+3;
+"211
+[v _DREN4 `Vb ~T0 @X0 1 e@700 ]
+[; ;HC16P012A0.h: 211: volatile bit DREN4 @ ((unsigned)&Driv_Cap_Typ1*8)+4;
+"212
+[v _DREN5 `Vb ~T0 @X0 1 e@701 ]
+[; ;HC16P012A0.h: 212: volatile bit DREN5 @ ((unsigned)&Driv_Cap_Typ1*8)+5;
+"213
+[v _CMPDBC `Vb ~T0 @X0 1 e@702 ]
+[; ;HC16P012A0.h: 213: volatile bit CMPDBC @ ((unsigned)&Driv_Cap_Typ1*8)+6;
+"214
+[v _CMPPOL `Vb ~T0 @X0 1 e@703 ]
+[; ;HC16P012A0.h: 214: volatile bit CMPPOL @ ((unsigned)&Driv_Cap_Typ1*8)+7;
+"217
+[v _DREN6 `Vb ~T0 @X0 1 e@704 ]
+[; ;HC16P012A0.h: 217: volatile bit DREN6 @ ((unsigned)&Driv_Cap_Typ2*8)+0;
+"218
+[v _DREN7 `Vb ~T0 @X0 1 e@705 ]
+[; ;HC16P012A0.h: 218: volatile bit DREN7 @ ((unsigned)&Driv_Cap_Typ2*8)+1;
+"219
+[v _DREN8 `Vb ~T0 @X0 1 e@706 ]
+[; ;HC16P012A0.h: 219: volatile bit DREN8 @ ((unsigned)&Driv_Cap_Typ2*8)+2;
+[; ;holychip_define.h: 18: typedef unsigned char BOOL;
+[; ;holychip_define.h: 20: typedef unsigned char u8;
+[; ;holychip_define.h: 21: typedef unsigned short u16;
+[; ;holychip_define.h: 22: typedef unsigned long u32;
+[; ;holychip_define.h: 114: void MotoDisplay(void);
+[; ;holychip_define.h: 115: void MotoOn(void);
+[; ;holychip_define.h: 116: void MotoOff(void);
+[; ;holychip_define.h: 118: void LedSwitch(void);
+[; ;holychip_define.h: 119: void LedDisplay(void);
+[; ;holychip_define.h: 120: void LedOn(void);
+[; ;holychip_define.h: 121: void LedOff(void);
+[; ;holychip_define.h: 123: void PowOn(void);
+[; ;holychip_define.h: 124: void bt_off(void);
+[; ;holychip_define.h: 125: void PowOff(void);
+[; ;holychip_define.h: 127: void ScanKey(void);
+[; ;holychip_define.h: 128: void CountdownDisplay(void);
+"15 main.c
+[v _g_ucTimer10msCount `Vuc ~T0 @X0 1 e ]
+[i _g_ucTimer10msCount
+-> -> 0 `i `uc
+]
+[; ;main.c: 15: volatile u8 g_ucTimer10msCount = 0;
+"16
+[v _g_ucTimerWorkCount `Vuc ~T0 @X0 1 e ]
+[i _g_ucTimerWorkCount
+-> -> 0 `i `uc
+]
+[; ;main.c: 16: volatile u8 g_ucTimerWorkCount = 0;
+"18
+[v _SleepCount `Vus ~T0 @X0 1 e ]
+[i _SleepCount
+-> -> 0 `i `us
+]
+[; ;main.c: 18: volatile u16 SleepCount = 0;
+"19
+[v _BIT_TIMER_10MS `Vuc ~T0 @X0 1 e ]
+[i _BIT_TIMER_10MS
+-> -> 0 `i `uc
+]
+[; ;main.c: 19: volatile u8 BIT_TIMER_10MS = 0;
+"21
+[v _IsLight `Vuc ~T0 @X0 1 e ]
+[i _IsLight
+-> -> 0 `i `uc
+]
+[; ;main.c: 21: volatile u8 IsLight = 0;
+"22
+[v _IsMotor `Vuc ~T0 @X0 1 e ]
+[i _IsMotor
+-> -> 0 `i `uc
+]
+[; ;main.c: 22: volatile u8 IsMotor = 0;
+"24
+[v _flag_is_blue_tooth_open `Vuc ~T0 @X0 1 e ]
+[i _flag_is_blue_tooth_open
+-> -> 0 `i `uc
+]
+[; ;main.c: 24: volatile u8 flag_is_blue_tooth_open = 0;
+"26
+[v _flag_is_device_open `Vuc ~T0 @X0 1 e ]
+[i _flag_is_device_open
+-> -> 0 `i `uc
+]
+[; ;main.c: 26: volatile u8 flag_is_device_open = 0;
+"28
+[v _power_off_cnt `Vul ~T0 @X0 1 e ]
+[i _power_off_cnt
+-> -> -> 0 `i `l `ul
+]
+[; ;main.c: 28: volatile u32 power_off_cnt = 0;
+"30
+[v _longpress_cnt `Vus ~T0 @X0 1 e ]
+[i _longpress_cnt
+-> -> 0 `i `us
+]
+[; ;main.c: 30: volatile u16 longpress_cnt = 0;
+"31
+[v _clink_event `Vuc ~T0 @X0 1 e ]
+[i _clink_event
+-> -> 0 `i `uc
+]
+[; ;main.c: 31: volatile u8 clink_event = 0;
+"32
+[v _long_f `Vuc ~T0 @X0 1 e ]
+[i _long_f
+-> -> 0 `i `uc
+]
+[; ;main.c: 32: volatile u8 long_f = 0;
+"33
+[v _holdOn_f `Vuc ~T0 @X0 1 e ]
+[i _holdOn_f
+-> -> 0 `i `uc
+]
+[; ;main.c: 33: volatile u8 holdOn_f = 0;
+"35
+[v _inital `(v ~T0 @X0 1 ef ]
+"36
+{
+[; ;main.c: 35: void inital(void)
+[; ;main.c: 36: {
+[e :U _inital ]
+[f ]
+[; ;main.c: 37: PORTB = 0X00;
+"37
+[e = _PORTB -> -> 0 `i `uc ]
+[; ;main.c: 38: TRISB = 0X00;
+"38
+[e = _TRISB -> -> 0 `i `uc ]
+[; ;main.c: 40: PHCON = 0XFF;
+"40
+[e = _PHCON -> -> 255 `i `uc ]
+[; ;main.c: 42: PDCON = 0XFF;
+"42
+[e = _PDCON -> -> 255 `i `uc ]
+[; ;main.c: 44: ODCON = 0X00;
+"44
+[e = _ODCON -> -> 0 `i `uc ]
+[; ;main.c: 45: }
+"45
+[e :UE 1 ]
+}
+"47
+[v _ramInitial `(v ~T0 @X0 1 ef ]
+"48
+{
+[; ;main.c: 47: void ramInitial(void)
+[; ;main.c: 48: {
+[e :U _ramInitial ]
+[f ]
+[; ;main.c: 49: FSR = 0X3f;
+"49
+[e = _FSR -> -> 63 `i `uc ]
+[; ;main.c: 50: do
+"50
+[e :U 5 ]
+[; ;main.c: 51: {
+"51
+{
+[; ;main.c: 52: INDF = 0;
+"52
+[e = _INDF -> -> 0 `i `uc ]
+[; ;main.c: 53: FSR--;
+"53
+[e -- _FSR -> -> 1 `i `uc ]
+"54
+}
+[; ;main.c: 54: } while (FSR != 0x0f);
+[e $ != -> _FSR `i -> 15 `i 5  ]
+[e :U 4 ]
+[; ;main.c: 55: }
+"55
+[e :UE 2 ]
+}
+"62
+[v _DelayUs2x `(v ~T0 @X0 1 ef1`uc ]
+"63
+{
+[; ;main.c: 62: void DelayUs2x(unsigned char t)
+[; ;main.c: 63: {
+[e :U _DelayUs2x ]
+"62
+[v _t `uc ~T0 @X0 1 r1 ]
+"63
+[f ]
+[; ;main.c: 64: while (--t)
+"64
+[e $U 7  ]
+[e :U 8 ]
+[; ;main.c: 65: ;
+"65
+[e :U 7 ]
+"64
+[e $ != -> =- _t -> -> 1 `i `uc `i -> -> -> 0 `i `uc `i 8  ]
+[e :U 9 ]
+[; ;main.c: 66: }
+"66
+[e :UE 6 ]
+}
+"72
+[v _DelayMs `(v ~T0 @X0 1 ef1`ui ]
+"73
+{
+[; ;main.c: 72: void DelayMs(unsigned int t)
+[; ;main.c: 73: {
+[e :U _DelayMs ]
+"72
+[v _t `ui ~T0 @X0 1 r1 ]
+"73
+[f ]
+[; ;main.c: 75: while (t--)
+"75
+[e $U 11  ]
+[e :U 12 ]
+[; ;main.c: 76: {
+"76
+{
+[; ;main.c: 78: DelayUs2x(120);
+"78
+[e ( _DelayUs2x (1 -> -> 120 `i `uc ]
+[; ;main.c: 79: DelayUs2x(125);
+"79
+[e ( _DelayUs2x (1 -> -> 125 `i `uc ]
+"80
+}
+[e :U 11 ]
+"75
+[e $ != -- _t -> -> 1 `i `ui -> -> 0 `i `ui 12  ]
+[e :U 13 ]
+[; ;main.c: 80: }
+[; ;main.c: 81: }
+"81
+[e :UE 10 ]
+}
+"83
+[v _user_init `(v ~T0 @X0 1 ef ]
+"84
+{
+[; ;main.c: 83: void user_init(void)
+[; ;main.c: 84: {
+[e :U _user_init ]
+[f ]
+[; ;main.c: 85: T1CR_AUXR = 0;
+"85
+[e = _T1CR_AUXR -> -> 0 `i `uc ]
+[; ;main.c: 87: PORTB = 0;
+"87
+[e = _PORTB -> -> 0 `i `uc ]
+[; ;main.c: 92: TRISB = 0;
+"92
+[e = _TRISB -> -> 0 `i `uc ]
+[; ;main.c: 94: TRISB |= (0x01 << 5) |
+[; ;main.c: 95: (0x01 << 4) |
+[; ;main.c: 96: (0x01 << 3) |
+[; ;main.c: 97: (0x01 << 2);
+"97
+[e =| _TRISB -> | | | << -> 1 `i -> 5 `i << -> 1 `i -> 4 `i << -> 1 `i -> 3 `i << -> 1 `i -> 2 `i `uc ]
+[; ;main.c: 101: PHCON = 0XFF;
+"101
+[e = _PHCON -> -> 255 `i `uc ]
+[; ;main.c: 103: PHCON &= ~((0x01 << 5) |
+[; ;main.c: 104: (0x01 << 4) |
+[; ;main.c: 105: (0x01 << 1) |
+[; ;main.c: 106: (0x01 << 0));
+"106
+[e =& _PHCON -> ~ | | | << -> 1 `i -> 5 `i << -> 1 `i -> 4 `i << -> 1 `i -> 1 `i << -> 1 `i -> 0 `i `uc ]
+[; ;main.c: 111: PDCON = 0xFF;
+"111
+[e = _PDCON -> -> 255 `i `uc ]
+[; ;main.c: 114: PDCON &= ~(0x01 << 3);
+"114
+[e =& _PDCON -> ~ << -> 1 `i -> 3 `i `uc ]
+[; ;main.c: 118: IOCB = 0X00;
+"118
+[e = _IOCB -> -> 0 `i `uc ]
+[; ;main.c: 121: IOCB |= (0x01 << 5) |
+[; ;main.c: 122: (0x01 << 4) |
+[; ;main.c: 123: (0x01 << 3);
+"123
+[e =| _IOCB -> | | << -> 1 `i -> 5 `i << -> 1 `i -> 4 `i << -> 1 `i -> 3 `i `uc ]
+[; ;main.c: 125: PBIE = 0;
+"125
+[e = _PBIE -> -> 0 `i `b ]
+[; ;main.c: 130: ODCON = 0;
+"130
+[e = _ODCON -> -> 0 `i `uc ]
+[; ;main.c: 133: ODCON |= (0x01 << 1) |
+[; ;main.c: 134: (0x01 << 0);
+"134
+[e =| _ODCON -> | << -> 1 `i -> 1 `i << -> 1 `i -> 0 `i `uc ]
+[; ;main.c: 139: PORTB2 = 0;
+"139
+[e = _PORTB2 -> -> 0 `i `b ]
+[; ;main.c: 140: PORTB1 = 1;
+"140
+[e = _PORTB1 -> -> 1 `i `b ]
+[; ;main.c: 141: PORTB0 = 1;
+"141
+[e = _PORTB0 -> -> 1 `i `b ]
+[; ;main.c: 142: }
+"142
+[e :UE 14 ]
+}
+"144
+[v _timer0_config `(v ~T0 @X0 1 ef ]
+"145
+{
+[; ;main.c: 144: void timer0_config(void)
+[; ;main.c: 145: {
+[e :U _timer0_config ]
+[f ]
+[; ;main.c: 146: T0 = 255 - 200 + 1;
+"146
+[e = _T0 -> + - -> 255 `i -> 200 `i -> 1 `i `uc ]
+[; ;main.c: 154: OPTION = 0x00;
+"154
+[e = _OPTION -> -> 0 `i `uc ]
+[; ;main.c: 155: PCON |= 0x90;
+"155
+[e =| _PCON -> -> 144 `i `uc ]
+[; ;main.c: 156: T0IF = 0;
+"156
+[e = _T0IF -> -> 0 `i `b ]
+[; ;main.c: 159: }
+"159
+[e :UE 15 ]
+}
+"161
+[v _InitRam `(v ~T0 @X0 1 ef ]
+"162
+{
+[; ;main.c: 161: void InitRam(void)
+[; ;main.c: 162: {
+[e :U _InitRam ]
+[f ]
+[; ;main.c: 163: BIT_TIMER_10MS = 0;
+"163
+[e = _BIT_TIMER_10MS -> -> 0 `i `uc ]
+[; ;main.c: 164: IsLight = 0;
+"164
+[e = _IsLight -> -> 0 `i `uc ]
+[; ;main.c: 165: IsMotor = 0;
+"165
+[e = _IsMotor -> -> 0 `i `uc ]
+[; ;main.c: 167: SleepCount = 0;
+"167
+[e = _SleepCount -> -> 0 `i `us ]
+[; ;main.c: 168: flag_is_blue_tooth_open = 0;
+"168
+[e = _flag_is_blue_tooth_open -> -> 0 `i `uc ]
+[; ;main.c: 169: flag_is_device_open = 0;
+"169
+[e = _flag_is_device_open -> -> 0 `i `uc ]
+[; ;main.c: 170: }
+"170
+[e :UE 16 ]
+}
+"172
+[v _LedSwitch `(v ~T0 @X0 1 ef ]
+"173
+{
+[; ;main.c: 172: void LedSwitch(void)
+[; ;main.c: 173: {
+[e :U _LedSwitch ]
+[f ]
+[; ;main.c: 175: IsLight = !IsLight;
+"175
+[e = _IsLight -> -> ! != -> _IsLight `i -> -> -> 0 `i `Vuc `i `i `uc ]
+[; ;main.c: 176: }
+"176
+[e :UE 17 ]
+}
+"178
+[v _LedDisplay `(v ~T0 @X0 1 ef ]
+"179
+{
+[; ;main.c: 178: void LedDisplay()
+[; ;main.c: 179: {
+[e :U _LedDisplay ]
+[f ]
+[; ;main.c: 180: if (IsLight == 1)
+"180
+[e $ ! == -> _IsLight `i -> 1 `i 19  ]
+[; ;main.c: 181: {
+"181
+{
+[; ;main.c: 182: LedOn();
+"182
+[e ( _LedOn ..  ]
+"183
+}
+[; ;main.c: 183: }
+[e $U 20  ]
+"184
+[e :U 19 ]
+[; ;main.c: 184: else
+[; ;main.c: 185: {
+"185
+{
+[; ;main.c: 186: LedOff();
+"186
+[e ( _LedOff ..  ]
+"187
+}
+[e :U 20 ]
+[; ;main.c: 187: }
+[; ;main.c: 188: }
+"188
+[e :UE 18 ]
+}
+"190
+[v _LedOn `(v ~T0 @X0 1 ef ]
+"191
+{
+[; ;main.c: 190: void LedOn(void)
+[; ;main.c: 191: {
+[e :U _LedOn ]
+[f ]
+[; ;main.c: 192: PORTB0 = 0;
+"192
+[e = _PORTB0 -> -> 0 `i `b ]
+[; ;main.c: 194: }
+"194
+[e :UE 21 ]
+}
+"196
+[v _LedOff `(v ~T0 @X0 1 ef ]
+"197
+{
+[; ;main.c: 196: void LedOff(void)
+[; ;main.c: 197: {
+[e :U _LedOff ]
+[f ]
+[; ;main.c: 198: PORTB0 = 1;
+"198
+[e = _PORTB0 -> -> 1 `i `b ]
+[; ;main.c: 200: }
+"200
+[e :UE 22 ]
+}
+"202
+[v _MotoSwitch `(v ~T0 @X0 1 ef ]
+"203
+{
+[; ;main.c: 202: void MotoSwitch(void)
+[; ;main.c: 203: {
+[e :U _MotoSwitch ]
+[f ]
+[; ;main.c: 204: IsMotor = !IsMotor;
+"204
+[e = _IsMotor -> -> ! != -> _IsMotor `i -> -> -> 0 `i `Vuc `i `i `uc ]
+[; ;main.c: 205: }
+"205
+[e :UE 23 ]
+}
+"207
+[v _MotoOn `(v ~T0 @X0 1 ef ]
+"208
+{
+[; ;main.c: 207: void MotoOn(void)
+[; ;main.c: 208: {
+[e :U _MotoOn ]
+[f ]
+[; ;main.c: 209: PORTB1 = 0;
+"209
+[e = _PORTB1 -> -> 0 `i `b ]
+[; ;main.c: 211: }
+"211
+[e :UE 24 ]
+}
+"213
+[v _MotoOff `(v ~T0 @X0 1 ef ]
+"214
+{
+[; ;main.c: 213: void MotoOff(void)
+[; ;main.c: 214: {
+[e :U _MotoOff ]
+[f ]
+[; ;main.c: 215: PORTB1 = 1;
+"215
+[e = _PORTB1 -> -> 1 `i `b ]
+[; ;main.c: 217: }
+"217
+[e :UE 25 ]
+}
+"219
+[v _MotoDisplay `(v ~T0 @X0 1 ef ]
+"220
+{
+[; ;main.c: 219: void MotoDisplay(void)
+[; ;main.c: 220: {
+[e :U _MotoDisplay ]
+[f ]
+[; ;main.c: 221: if (IsMotor == 1)
+"221
+[e $ ! == -> _IsMotor `i -> 1 `i 27  ]
+[; ;main.c: 222: {
+"222
+{
+[; ;main.c: 223: MotoOn();
+"223
+[e ( _MotoOn ..  ]
+"224
+}
+[; ;main.c: 224: }
+[e $U 28  ]
+"225
+[e :U 27 ]
+[; ;main.c: 225: else
+[; ;main.c: 226: {
+"226
+{
+[; ;main.c: 227: MotoOff();
+"227
+[e ( _MotoOff ..  ]
+"228
+}
+[e :U 28 ]
+[; ;main.c: 228: }
+[; ;main.c: 229: }
+"229
+[e :UE 26 ]
+}
+"230
+[v _PowOn `(v ~T0 @X0 1 ef ]
+"231
+{
+[; ;main.c: 230: void PowOn(void)
+[; ;main.c: 231: {
+[e :U _PowOn ]
+[f ]
+[; ;main.c: 233: ODCON &= ~(0x01 << 2);
+"233
+[e =& _ODCON -> ~ << -> 1 `i -> 2 `i `uc ]
+[; ;main.c: 234: TRISB |= 0x01 << 2;
+"234
+[e =| _TRISB -> << -> 1 `i -> 2 `i `uc ]
+[; ;main.c: 235: PHCON &= ~(0x01 << 2);
+"235
+[e =& _PHCON -> ~ << -> 1 `i -> 2 `i `uc ]
+[; ;main.c: 237: flag_is_blue_tooth_open = 1;
+"237
+[e = _flag_is_blue_tooth_open -> -> 1 `i `uc ]
+[; ;main.c: 238: }
+"238
+[e :UE 29 ]
+}
+"240
+[v _bt_off `(v ~T0 @X0 1 ef ]
+"241
+{
+[; ;main.c: 240: void bt_off(void)
+[; ;main.c: 241: {
+[e :U _bt_off ]
+[f ]
+[; ;main.c: 243: PHCON |= 0x01 << 2;
+"243
+[e =| _PHCON -> << -> 1 `i -> 2 `i `uc ]
+[; ;main.c: 244: TRISB &= ~(0x01 << 2);
+"244
+[e =& _TRISB -> ~ << -> 1 `i -> 2 `i `uc ]
+[; ;main.c: 245: ODCON |= 0x01 << 2;
+"245
+[e =| _ODCON -> << -> 1 `i -> 2 `i `uc ]
+[; ;main.c: 246: PORTB2 = 0;
+"246
+[e = _PORTB2 -> -> 0 `i `b ]
+[; ;main.c: 253: DelayMs((u16)1000);
+"253
+[e ( _DelayMs (1 -> -> -> 1000 `i `us `ui ]
+[; ;main.c: 254: }
+"254
+[e :UE 30 ]
+}
+"256
+[v _PowOff `(v ~T0 @X0 1 ef ]
+"257
+{
+[; ;main.c: 256: void PowOff(void)
+[; ;main.c: 257: {
+[e :U _PowOff ]
+[f ]
+[; ;main.c: 259: TRISB |= 0x01 << 2;
+"259
+[e =| _TRISB -> << -> 1 `i -> 2 `i `uc ]
+[; ;main.c: 260: PHCON |= 0x01 << 2;
+"260
+[e =| _PHCON -> << -> 1 `i -> 2 `i `uc ]
+[; ;main.c: 261: }
+"261
+[e :UE 31 ]
+}
+"263
+[v _CountdownDisplay `(v ~T0 @X0 1 ef ]
+"264
+{
+[; ;main.c: 263: void CountdownDisplay(void)
+[; ;main.c: 264: {
+[e :U _CountdownDisplay ]
+[f ]
+[; ;main.c: 267: if (flag_is_device_open)
+"267
+[e $ ! != -> _flag_is_device_open `i -> -> -> 0 `i `Vuc `i 33  ]
+[; ;main.c: 268: {
+"268
+{
+[; ;main.c: 270: power_off_cnt++;
+"270
+[e ++ _power_off_cnt -> -> -> 1 `i `l `ul ]
+[; ;main.c: 286: if (power_off_cnt >= (u32)113042)
+"286
+[e $ ! >= _power_off_cnt -> -> 113042 `l `ul 34  ]
+[; ;main.c: 291: {
+"291
+{
+[; ;main.c: 292: power_off_cnt = 0;
+"292
+[e = _power_off_cnt -> -> -> 0 `i `l `ul ]
+[; ;main.c: 295: PORTB0 = 1;
+"295
+[e = _PORTB0 -> -> 1 `i `b ]
+[; ;main.c: 296: PORTB1 = 1;
+"296
+[e = _PORTB1 -> -> 1 `i `b ]
+[; ;main.c: 297: IsLight = 0;
+"297
+[e = _IsLight -> -> 0 `i `uc ]
+[; ;main.c: 298: IsMotor = 0;
+"298
+[e = _IsMotor -> -> 0 `i `uc ]
+[; ;main.c: 299: bt_off();
+"299
+[e ( _bt_off ..  ]
+[; ;main.c: 300: flag_is_blue_tooth_open = 0;
+"300
+[e = _flag_is_blue_tooth_open -> -> 0 `i `uc ]
+[; ;main.c: 301: flag_is_device_open = 0;
+"301
+[e = _flag_is_device_open -> -> 0 `i `uc ]
+"302
+}
+[e :U 34 ]
+"303
+}
+[; ;main.c: 302: }
+[; ;main.c: 303: }
+[e $U 35  ]
+"304
+[e :U 33 ]
+[; ;main.c: 304: else
+[; ;main.c: 305: {
+"305
+{
+[; ;main.c: 307: power_off_cnt = 0;
+"307
+[e = _power_off_cnt -> -> -> 0 `i `l `ul ]
+"308
+}
+[e :U 35 ]
+[; ;main.c: 308: }
+[; ;main.c: 309: }
+"309
+[e :UE 32 ]
+}
+"310
+[v _ScanKey `(v ~T0 @X0 1 ef ]
+"311
+{
+[; ;main.c: 310: void ScanKey(void)
+[; ;main.c: 311: {
+[e :U _ScanKey ]
+[f ]
+[; ;main.c: 313: if (PORTB5 == 0 ||
+[; ;main.c: 314: PORTB4 == 0 ||
+[; ;main.c: 315: PORTB3 == 1)
+"315
+[e $ ! || || == -> _PORTB5 `i -> 0 `i == -> _PORTB4 `i -> 0 `i == -> _PORTB3 `i -> 1 `i 37  ]
+[; ;main.c: 316: {
+"316
+{
+[; ;main.c: 317: power_off_cnt = 0;
+"317
+[e = _power_off_cnt -> -> -> 0 `i `l `ul ]
+[; ;main.c: 318: SleepCount = 0;
+"318
+[e = _SleepCount -> -> 0 `i `us ]
+[; ;main.c: 320: if (longpress_cnt < 0xffff)
+"320
+[e $ ! < -> _longpress_cnt `ui -> 65535 `ui 38  ]
+[; ;main.c: 321: {
+"321
+{
+[; ;main.c: 322: longpress_cnt++;
+"322
+[e ++ _longpress_cnt -> -> 1 `i `us ]
+"323
+}
+[e :U 38 ]
+[; ;main.c: 323: }
+[; ;main.c: 325: if (longpress_cnt < 80)
+"325
+[e $ ! < -> _longpress_cnt `ui -> -> 80 `i `ui 39  ]
+[; ;main.c: 326: {
+"326
+{
+[; ;main.c: 328: if (PORTB5 == 0)
+"328
+[e $ ! == -> _PORTB5 `i -> 0 `i 40  ]
+[; ;main.c: 329: {
+"329
+{
+[; ;main.c: 331: clink_event = 1;
+"331
+[e = _clink_event -> -> 1 `i `uc ]
+"332
+}
+[; ;main.c: 332: }
+[e $U 41  ]
+"333
+[e :U 40 ]
+[; ;main.c: 333: else if (PORTB4 == 0)
+[e $ ! == -> _PORTB4 `i -> 0 `i 42  ]
+[; ;main.c: 334: {
+"334
+{
+[; ;main.c: 336: clink_event = 2;
+"336
+[e = _clink_event -> -> 2 `i `uc ]
+"337
+}
+[; ;main.c: 337: }
+[e $U 43  ]
+"338
+[e :U 42 ]
+[; ;main.c: 338: else if (PORTB3 == 1)
+[e $ ! == -> _PORTB3 `i -> 1 `i 44  ]
+[; ;main.c: 339: {
+"339
+{
+[; ;main.c: 341: clink_event = 3;
+"341
+[e = _clink_event -> -> 3 `i `uc ]
+"342
+}
+[e :U 44 ]
+"343
+[e :U 43 ]
+[e :U 41 ]
+}
+[e :U 39 ]
+[; ;main.c: 342: }
+[; ;main.c: 343: }
+[; ;main.c: 345: if (longpress_cnt >= 100)
+"345
+[e $ ! >= -> _longpress_cnt `ui -> -> 100 `i `ui 45  ]
+[; ;main.c: 346: {
+"346
+{
+[; ;main.c: 348: clink_event = 0;
+"348
+[e = _clink_event -> -> 0 `i `uc ]
+[; ;main.c: 350: if (PORTB3 == 1)
+"350
+[e $ ! == -> _PORTB3 `i -> 1 `i 46  ]
+[; ;main.c: 351: {
+"351
+{
+[; ;main.c: 352: long_f = 1;
+"352
+[e = _long_f -> -> 1 `i `uc ]
+[; ;main.c: 354: if (g_ucTimerWorkCount < 0xff)
+"354
+[e $ ! < -> _g_ucTimerWorkCount `i -> 255 `i 47  ]
+[; ;main.c: 355: {
+"355
+{
+[; ;main.c: 356: g_ucTimerWorkCount++;
+"356
+[e ++ _g_ucTimerWorkCount -> -> 1 `i `uc ]
+"357
+}
+[e :U 47 ]
+[; ;main.c: 357: }
+[; ;main.c: 358: PowOn();
+"358
+[e ( _PowOn ..  ]
+"361
+}
+[e :U 46 ]
+"362
+}
+[e :U 45 ]
+"363
+}
+[; ;main.c: 361: }
+[; ;main.c: 362: }
+[; ;main.c: 363: }
+[e $U 48  ]
+"364
+[e :U 37 ]
+[; ;main.c: 364: else
+[; ;main.c: 365: {
+"365
+{
+[; ;main.c: 367: longpress_cnt = 0;
+"367
+[e = _longpress_cnt -> -> 0 `i `us ]
+[; ;main.c: 369: if (clink_event == 1)
+"369
+[e $ ! == -> _clink_event `i -> 1 `i 49  ]
+[; ;main.c: 370: {
+"370
+{
+[; ;main.c: 372: clink_event = 0;
+"372
+[e = _clink_event -> -> 0 `i `uc ]
+[; ;main.c: 374: MotoSwitch();
+"374
+[e ( _MotoSwitch ..  ]
+"375
+}
+[; ;main.c: 375: }
+[e $U 50  ]
+"376
+[e :U 49 ]
+[; ;main.c: 376: else if (clink_event == 2)
+[e $ ! == -> _clink_event `i -> 2 `i 51  ]
+[; ;main.c: 377: {
+"377
+{
+[; ;main.c: 378: clink_event = 0;
+"378
+[e = _clink_event -> -> 0 `i `uc ]
+[; ;main.c: 380: LedSwitch();
+"380
+[e ( _LedSwitch ..  ]
+"381
+}
+[; ;main.c: 381: }
+[e $U 52  ]
+"382
+[e :U 51 ]
+[; ;main.c: 382: else if (clink_event == 3)
+[e $ ! == -> _clink_event `i -> 3 `i 53  ]
+[; ;main.c: 383: {
+"383
+{
+[; ;main.c: 385: clink_event = 0;
+"385
+[e = _clink_event -> -> 0 `i `uc ]
+[; ;main.c: 387: PowOn();
+"387
+[e ( _PowOn ..  ]
+[; ;main.c: 389: g_ucTimerWorkCount++;
+"389
+[e ++ _g_ucTimerWorkCount -> -> 1 `i `uc ]
+[; ;main.c: 390: holdOn_f = 1;
+"390
+[e = _holdOn_f -> -> 1 `i `uc ]
+"391
+}
+[e :U 53 ]
+"393
+[e :U 52 ]
+[e :U 50 ]
+[; ;main.c: 391: }
+[; ;main.c: 393: if (holdOn_f)
+[e $ ! != -> _holdOn_f `i -> -> -> 0 `i `Vuc `i 54  ]
+[; ;main.c: 394: {
+"394
+{
+[; ;main.c: 396: if (g_ucTimerWorkCount < 60)
+"396
+[e $ ! < -> _g_ucTimerWorkCount `i -> 60 `i 55  ]
+[; ;main.c: 397: {
+"397
+{
+[; ;main.c: 398: g_ucTimerWorkCount++;
+"398
+[e ++ _g_ucTimerWorkCount -> -> 1 `i `uc ]
+"399
+}
+[; ;main.c: 399: }
+[e $U 56  ]
+"400
+[e :U 55 ]
+[; ;main.c: 400: else
+[; ;main.c: 401: {
+"401
+{
+[; ;main.c: 402: holdOn_f = 0;
+"402
+[e = _holdOn_f -> -> 0 `i `uc ]
+[; ;main.c: 403: g_ucTimerWorkCount = 0;
+"403
+[e = _g_ucTimerWorkCount -> -> 0 `i `uc ]
+[; ;main.c: 404: PowOff();
+"404
+[e ( _PowOff ..  ]
+"405
+}
+[e :U 56 ]
+"406
+}
+[e :U 54 ]
+[; ;main.c: 405: }
+[; ;main.c: 406: }
+[; ;main.c: 408: if (long_f)
+"408
+[e $ ! != -> _long_f `i -> -> -> 0 `i `Vuc `i 57  ]
+[; ;main.c: 409: {
+"409
+{
+[; ;main.c: 411: if (g_ucTimerWorkCount < 60)
+"411
+[e $ ! < -> _g_ucTimerWorkCount `i -> 60 `i 58  ]
+[; ;main.c: 412: {
+"412
+{
+[; ;main.c: 414: g_ucTimerWorkCount++;
+"414
+[e ++ _g_ucTimerWorkCount -> -> 1 `i `uc ]
+"415
+}
+[; ;main.c: 415: }
+[e $U 59  ]
+"416
+[e :U 58 ]
+[; ;main.c: 416: else
+[; ;main.c: 417: {
+"417
+{
+[; ;main.c: 419: long_f = 0;
+"419
+[e = _long_f -> -> 0 `i `uc ]
+[; ;main.c: 420: g_ucTimerWorkCount = 0;
+"420
+[e = _g_ucTimerWorkCount -> -> 0 `i `uc ]
+[; ;main.c: 421: PowOff();
+"421
+[e ( _PowOff ..  ]
+"422
+}
+[e :U 59 ]
+"423
+}
+[e :U 57 ]
+"424
+}
+[e :U 48 ]
+[; ;main.c: 422: }
+[; ;main.c: 423: }
+[; ;main.c: 424: }
+[; ;main.c: 425: }
+"425
+[e :UE 36 ]
+}
+[v $root$_interrupt_handle `(v ~T0 @X0 0 e ]
+[v F366 `(v ~T0 @X0 1 tf ]
+"427
+[v _interrupt_handle `IF366 ~T0 @X0 1 e ]
+"428
+{
+[; ;main.c: 427: void interrupt interrupt_handle(void)
+[; ;main.c: 428: {
+[e :U _interrupt_handle ]
+[f ]
+[; ;main.c: 429: if (PBIF)
+"429
+[e $ ! _PBIF 61  ]
+[; ;main.c: 430: {
+"430
+{
+[; ;main.c: 431: PBIF = 0;
+"431
+[e = _PBIF -> -> 0 `i `b ]
+"432
+}
+[e :U 61 ]
+[; ;main.c: 432: }
+[; ;main.c: 434: if (T0IF)
+"434
+[e $ ! _T0IF 62  ]
+[; ;main.c: 435: {
+"435
+{
+[; ;main.c: 436: T0IF = 0;
+"436
+[e = _T0IF -> -> 0 `i `b ]
+[; ;main.c: 437: T0 = 255 - 200 + 1;
+"437
+[e = _T0 -> + - -> 255 `i -> 200 `i -> 1 `i `uc ]
+"439
+}
+[e :U 62 ]
+[; ;main.c: 439: }
+[; ;main.c: 441: g_ucTimer10msCount++;
+"441
+[e ++ _g_ucTimer10msCount -> -> 1 `i `uc ]
+[; ;main.c: 444: if (g_ucTimer10msCount >= (100))
+"444
+[e $ ! >= -> _g_ucTimer10msCount `i -> 100 `i 63  ]
+[; ;main.c: 445: {
+"445
+{
+[; ;main.c: 446: g_ucTimer10msCount = 0;
+"446
+[e = _g_ucTimer10msCount -> -> 0 `i `uc ]
+[; ;main.c: 447: BIT_TIMER_10MS = 1;
+"447
+[e = _BIT_TIMER_10MS -> -> 1 `i `uc ]
+"448
+}
+[e :U 63 ]
+[; ;main.c: 448: }
+[; ;main.c: 449: }
+"449
+[e :UE 60 ]
+}
+"451
+[v _CheckSleep `(v ~T0 @X0 1 ef ]
+"452
+{
+[; ;main.c: 451: void CheckSleep()
+[; ;main.c: 452: {
+[e :U _CheckSleep ]
+[f ]
+[; ;main.c: 454: if (flag_is_device_open)
+"454
+[e $ ! != -> _flag_is_device_open `i -> -> -> 0 `i `Vuc `i 65  ]
+[; ;main.c: 455: {
+"455
+{
+[; ;main.c: 457: SleepCount = 0;
+"457
+[e = _SleepCount -> -> 0 `i `us ]
+[; ;main.c: 458: return;
+"458
+[e $UE 64  ]
+"459
+}
+[e :U 65 ]
+[; ;main.c: 459: }
+[; ;main.c: 461: if (SleepCount < 500)
+"461
+[e $ ! < -> _SleepCount `ui -> -> 500 `i `ui 66  ]
+[; ;main.c: 462: {
+"462
+{
+[; ;main.c: 463: SleepCount++;
+"463
+[e ++ _SleepCount -> -> 1 `i `us ]
+[; ;main.c: 464: return;
+"464
+[e $UE 64  ]
+"465
+}
+[e :U 66 ]
+[; ;main.c: 465: }
+[; ;main.c: 485: PORTB0 = 1;
+"485
+[e = _PORTB0 -> -> 1 `i `b ]
+[; ;main.c: 486: PORTB1 = 1;
+"486
+[e = _PORTB1 -> -> 1 `i `b ]
+[; ;main.c: 488: TRISB |= (0x01 << 1);
+"488
+[e =| _TRISB -> << -> 1 `i -> 1 `i `uc ]
+[; ;main.c: 489: TRISB |= (0x01 << 0);
+"489
+[e =| _TRISB -> << -> 1 `i -> 0 `i `uc ]
+[; ;main.c: 490: IsLight = 0;
+"490
+[e = _IsLight -> -> 0 `i `uc ]
+[; ;main.c: 491: IsMotor = 0;
+"491
+[e = _IsMotor -> -> 0 `i `uc ]
+[; ;main.c: 492: bt_off();
+"492
+[e ( _bt_off ..  ]
+[; ;main.c: 493: flag_is_blue_tooth_open = 0;
+"493
+[e = _flag_is_blue_tooth_open -> -> 0 `i `uc ]
+[; ;main.c: 495: T1CON = 0;
+"495
+[e = _T1CON -> -> 0 `i `uc ]
+[; ;main.c: 496: PCON = 0;
+"496
+[e = _PCON -> -> 0 `i `uc ]
+[; ;main.c: 498: CMPCR = 0;
+"498
+[e = _CMPCR -> -> 0 `i `uc ]
+[; ;main.c: 499: CMPEN = 0;
+"499
+[e = _CMPEN -> -> 0 `i `b ]
+[; ;main.c: 502: WDTEN = 0;
+"502
+[e = _WDTEN -> -> 0 `i `b ]
+[; ;main.c: 503: T0IE = 0;
+"503
+[e = _T0IE -> -> 0 `i `b ]
+[; ;main.c: 505: INTECON = 0;
+"505
+[e = _INTECON -> -> 0 `i `uc ]
+[; ;main.c: 506: TRISB |= (0x01 << 2);
+"506
+[e =| _TRISB -> << -> 1 `i -> 2 `i `uc ]
+[; ;main.c: 509: PDCON = 0xFF;
+"509
+[e = _PDCON -> -> 255 `i `uc ]
+[; ;main.c: 511: PHCON = 0XFF;
+"511
+[e = _PHCON -> -> 255 `i `uc ]
+[; ;main.c: 513: PHCON &= ~((0x01 << 5) |
+[; ;main.c: 514: (0x01 << 4));
+"514
+[e =& _PHCON -> ~ | << -> 1 `i -> 5 `i << -> 1 `i -> 4 `i `uc ]
+[; ;main.c: 517: IOCB = 0X00;
+"517
+[e = _IOCB -> -> 0 `i `uc ]
+[; ;main.c: 518: IOCB |= (0x01 << 5) |
+[; ;main.c: 519: (0x01 << 4) |
+[; ;main.c: 520: (0x01 << 3);
+"520
+[e =| _IOCB -> | | << -> 1 `i -> 5 `i << -> 1 `i -> 4 `i << -> 1 `i -> 3 `i `uc ]
+"523
+[; <"  movf PORTB, W; ;# ">
+[; ;main.c: 526: PBIF = 0;
+"526
+[e = _PBIF -> -> 0 `i `b ]
+[; ;main.c: 527: PBIE = 1;
+"527
+[e = _PBIE -> -> 1 `i `b ]
+[; ;main.c: 528: GIE = 0;
+"528
+[e = _GIE -> -> 0 `i `b ]
+"531
+[; <"  SLEEP; ;# ">
+"532
+[; <"  nop; ;# ">
+"533
+[; <"  nop; ;# ">
+"534
+[; <"  nop; ;# ">
+"535
+[; <"  nop; ;# ">
+"539
+[; <"  movf PORTB, W; ;# ">
+[; ;main.c: 542: PBIE = 0;
+"542
+[e = _PBIE -> -> 0 `i `b ]
+[; ;main.c: 543: IOCB = 0;
+"543
+[e = _IOCB -> -> 0 `i `uc ]
+"546
+[; <"  clrwdt; ;# ">
+[; ;main.c: 548: WDTEN = 1;
+"548
+[e = _WDTEN -> -> 1 `i `b ]
+[; ;main.c: 549: GIE = 1;
+"549
+[e = _GIE -> -> 1 `i `b ]
+[; ;main.c: 550: T0IE = 1;
+"550
+[e = _T0IE -> -> 1 `i `b ]
+[; ;main.c: 552: user_init();
+"552
+[e ( _user_init ..  ]
+[; ;main.c: 553: SleepCount = 0;
+"553
+[e = _SleepCount -> -> 0 `i `us ]
+[; ;main.c: 554: }
+"554
+[e :UE 64 ]
+}
+[v $root$_main `(v ~T0 @X0 0 e ]
+"556
+[v _main `(v ~T0 @X0 1 ef ]
+"557
+{
+[; ;main.c: 556: void main(void)
+[; ;main.c: 557: {
+[e :U _main ]
+[f ]
+[; ;main.c: 558: ramInitial();
+"558
+[e ( _ramInitial ..  ]
+[; ;main.c: 559: inital();
+"559
+[e ( _inital ..  ]
+[; ;main.c: 561: user_init();
+"561
+[e ( _user_init ..  ]
+[; ;main.c: 562: timer0_config();
+"562
+[e ( _timer0_config ..  ]
+[; ;main.c: 563: InitRam();
+"563
+[e ( _InitRam ..  ]
+[; ;main.c: 565: T0IE = 1;
+"565
+[e = _T0IE -> -> 1 `i `b ]
+[; ;main.c: 566: GIE = 1;
+"566
+[e = _GIE -> -> 1 `i `b ]
+"569
+[; <"  clrwdt; ;# ">
+[; ;main.c: 572: DelayMs(500);
+"572
+[e ( _DelayMs (1 -> -> 500 `i `ui ]
+[; ;main.c: 574: while (1)
+"574
+[e :U 69 ]
+[; ;main.c: 575: {
+"575
+{
+"577
+[; <"   clrwdt; ;# ">
+[; ;main.c: 581: if (BIT_TIMER_10MS)
+"581
+[e $ ! != -> _BIT_TIMER_10MS `i -> -> -> 0 `i `Vuc `i 71  ]
+[; ;main.c: 582: {
+"582
+{
+[; ;main.c: 583: BIT_TIMER_10MS = 0;
+"583
+[e = _BIT_TIMER_10MS -> -> 0 `i `uc ]
+[; ;main.c: 585: ScanKey();
+"585
+[e ( _ScanKey ..  ]
+[; ;main.c: 586: CountdownDisplay();
+"586
+[e ( _CountdownDisplay ..  ]
+[; ;main.c: 587: CheckSleep();
+"587
+[e ( _CheckSleep ..  ]
+"588
+}
+[e :U 71 ]
+[; ;main.c: 588: }
+[; ;main.c: 590: LedDisplay();
+"590
+[e ( _LedDisplay ..  ]
+[; ;main.c: 591: MotoDisplay();
+"591
+[e ( _MotoDisplay ..  ]
+[; ;main.c: 593: if (flag_is_blue_tooth_open || IsLight || IsMotor)
+"593
+[e $ ! || || != -> _flag_is_blue_tooth_open `i -> -> -> 0 `i `Vuc `i != -> _IsLight `i -> -> -> 0 `i `Vuc `i != -> _IsMotor `i -> -> -> 0 `i `Vuc `i 72  ]
+[; ;main.c: 594: {
+"594
+{
+[; ;main.c: 595: flag_is_device_open = 1;
+"595
+[e = _flag_is_device_open -> -> 1 `i `uc ]
+"596
+}
+[; ;main.c: 596: }
+[e $U 73  ]
+"597
+[e :U 72 ]
+[; ;main.c: 597: else
+[; ;main.c: 598: {
+"598
+{
+[; ;main.c: 599: flag_is_device_open = 0;
+"599
+[e = _flag_is_device_open -> -> 0 `i `uc ]
+"600
+}
+[e :U 73 ]
+"601
+}
+[e :U 68 ]
+"574
+[e $U 69  ]
+[e :U 70 ]
+[; ;main.c: 600: }
+[; ;main.c: 601: }
+[; ;main.c: 602: }
+"602
+[e :UE 67 ]
+}

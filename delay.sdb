@@ -1,0 +1,130 @@
+[p PRO_MODE GLOBOPT AUTOSTATIC PIC14 PICREGULAR PICMID SPACEOPT ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 15p013a0 ]
+[d frameptr 6 ]
+"62 D:\HC_IDE\HCIDE_V3.0.17.8S\picc_compiler\sources\common\float.c
+[v ___ftpack __ftpack `(f  1 e 3 0 ]
+"86 D:\HC_IDE\HCIDE_V3.0.17.8S\picc_compiler\sources\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 3 0 ]
+"12 D:\Users\HC\Desktop\HC15P013A0_DemoCode_Ver1.0S\HC15P013A0_DemoCode_Ver1.0\HC15P013A0_C”Ô—‘¿˝≥Ã\HC15P013A0_PWM_program\delay.c
+[v _DelayUs2x DelayUs2x `(v  1 e 1 0 ]
+"21
+[v _DelayMs DelayMs `(v  1 e 1 0 ]
+"15 D:\Users\HC\Desktop\HC15P013A0_DemoCode_Ver1.0S\HC15P013A0_DemoCode_Ver1.0\HC15P013A0_C”Ô—‘¿˝≥Ã\HC15P013A0_PWM_program\main.c
+[v _main main `(v  1 e 1 0 ]
+"43
+[v _ramInitial ramInitial `(v  1 e 1 0 ]
+"9 D:\Users\HC\Desktop\HC15P013A0_DemoCode_Ver1.0S\HC15P013A0_DemoCode_Ver1.0\HC15P013A0_C”Ô—‘¿˝≥Ã\HC15P013A0_PWM_program\pwm.c
+[v _t1_pwm_initial t1_pwm_initial `(v  1 e 1 0 ]
+"13 D:\HC_IDE\HCIDE_V3.0.17.8S\picc_compiler\include\hc15p013a0.h
+[v _INDF INDF `VEuc  1 e 1 @0 ]
+"17
+[v _FSR FSR `VEuc  1 e 1 @4 ]
+"28
+[v _OPTION OPTION `VEuc  1 e 1 @65 ]
+"29
+[v _occupy0 occupy0 `VEuc  1 e 1 @66 ]
+"30
+[v _occupy1 occupy1 `VEuc  1 e 1 @67 ]
+"31
+[v _occupy2 occupy2 `VEuc  1 e 1 @68 ]
+"32
+[v _occupy3 occupy3 `VEuc  1 e 1 @69 ]
+"33
+[v _TRISB TRISB `VEuc  1 e 1 @70 ]
+"35
+[v _T1CR_AUXR T1CR_AUXR `VEuc  1 e 1 @75 ]
+"36
+[v _T1CON T1CON `VEuc  1 e 1 @76 ]
+"37
+[v _T1 T1 `VEuc  1 e 1 @77 ]
+"38
+[v _T1LOAD T1LOAD `VEuc  1 e 1 @78 ]
+"39
+[v _PWM0P PWM0P `VEuc  1 e 1 @79 ]
+"106
+[v _GIE GIE `VEb  1 e 0 @119 ]
+"110
+[v _PS0 PS0 `VEb  1 e 0 @520 ]
+"111
+[v _PS1 PS1 `VEb  1 e 0 @521 ]
+"112
+[v _PS2 PS2 `VEb  1 e 0 @522 ]
+"113
+[v _PSA PSA `VEb  1 e 0 @523 ]
+"114
+[v _T0SE T0SE `VEb  1 e 0 @524 ]
+"115
+[v _T0CS T0CS `VEb  1 e 0 @525 ]
+"116
+[v _INTEDG INTEDG `VEb  1 e 0 @526 ]
+"117
+[v _WDTEN WDTEN `VEb  1 e 0 @527 ]
+"120
+[v _TRISB0 TRISB0 `VEb  1 e 0 @560 ]
+"121
+[v _TRISB1 TRISB1 `VEb  1 e 0 @561 ]
+"122
+[v _TRISB2 TRISB2 `VEb  1 e 0 @562 ]
+"123
+[v _TRISB3 TRISB3 `VEb  1 e 0 @563 ]
+"124
+[v _TRISB4 TRISB4 `VEb  1 e 0 @564 ]
+"125
+[v _TRISB5 TRISB5 `VEb  1 e 0 @565 ]
+"128
+[v _T1IF T1IF `VEb  1 e 0 @600 ]
+"129
+[v _T1IE T1IE `VEb  1 e 0 @601 ]
+"130
+[v _BOREN BOREN `VEb  1 e 0 @602 ]
+"131
+[v _BOR BOR `VEb  1 e 0 @603 ]
+"132
+[v _POR POR `VEb  1 e 0 @604 ]
+"133
+[v _T0CK T0CK `VEb  1 e 0 @607 ]
+"136
+[v _T1PR0 T1PR0 `VEb  1 e 0 @608 ]
+"137
+[v _T1PR1 T1PR1 `VEb  1 e 0 @609 ]
+"138
+[v _T1PR2 T1PR2 `VEb  1 e 0 @610 ]
+"139
+[v _T1CK0 T1CK0 `VEb  1 e 0 @611 ]
+"140
+[v _T1CK1 T1CK1 `VEb  1 e 0 @612 ]
+"141
+[v _PWM0E PWM0E `VEb  1 e 0 @614 ]
+"142
+[v _T1EN T1EN `VEb  1 e 0 @615 ]
+"15 D:\Users\HC\Desktop\HC15P013A0_DemoCode_Ver1.0S\HC15P013A0_DemoCode_Ver1.0\HC15P013A0_C”Ô—‘¿˝≥Ã\HC15P013A0_PWM_program\main.c
+[v _main main `(v  1 e 1 0 ]
+{
+"28
+} 0
+"9 D:\Users\HC\Desktop\HC15P013A0_DemoCode_Ver1.0S\HC15P013A0_DemoCode_Ver1.0\HC15P013A0_C”Ô—‘¿˝≥Ã\HC15P013A0_PWM_program\pwm.c
+[v _t1_pwm_initial t1_pwm_initial `(v  1 e 1 0 ]
+{
+"17
+} 0
+"43 D:\Users\HC\Desktop\HC15P013A0_DemoCode_Ver1.0S\HC15P013A0_DemoCode_Ver1.0\HC15P013A0_C”Ô—‘¿˝≥Ã\HC15P013A0_PWM_program\main.c
+[v _ramInitial ramInitial `(v  1 e 1 0 ]
+{
+"50
+} 0
+"21 D:\Users\HC\Desktop\HC15P013A0_DemoCode_Ver1.0S\HC15P013A0_DemoCode_Ver1.0\HC15P013A0_C”Ô—‘¿˝≥Ã\HC15P013A0_PWM_program\delay.c
+[v _DelayMs DelayMs `(v  1 e 1 0 ]
+{
+[v DelayMs@t t `ui  1 p 2 1 ]
+"30
+} 0
+"12
+[v _DelayUs2x DelayUs2x `(v  1 e 1 0 ]
+{
+[v DelayUs2x@t t `uc  1 a 1 wreg ]
+[v DelayUs2x@t t `uc  1 a 1 wreg ]
+[v DelayUs2x@t t `uc  1 a 1 0 ]
+"15
+} 0

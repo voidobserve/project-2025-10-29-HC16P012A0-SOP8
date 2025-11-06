@@ -1,0 +1,113 @@
+[p PRO_MODE GLOBOPT AUTOSTATIC PIC14 PICREGULAR PICMID SPACEOPT ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16p013a0 ]
+[d frameptr 6 ]
+"62 D:\app\picc_compiler\sources\common\float.c
+[v ___ftpack __ftpack `(f  1 e 3 0 ]
+"86 D:\app\picc_compiler\sources\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 3 0 ]
+"11 D:\A_WorkSt\Aworkst\99-以往项目\Y--英洲\新建文件夹\inital.c
+[v _inital inital `(v  1 e 1 0 ]
+"23
+[v _ramInitial ramInitial `(v  1 e 1 0 ]
+"17 D:\A_WorkSt\Aworkst\99-以往项目\Y--英洲\新建文件夹\main.c
+[v _DelayUs2x DelayUs2x `(v  1 e 1 0 ]
+"26
+[v _DelayMs DelayMs `(v  1 e 1 0 ]
+"37
+[v _main main `(v  1 e 1 0 ]
+"9 D:\A_WorkSt\Aworkst\99-以往项目\Y--英洲\新建文件夹\pwm.c
+[v _t1_pwm_initial t1_pwm_initial `(v  1 e 1 0 ]
+"12 D:\app\picc_compiler\include\HC16P012A0.h
+[v _INDF INDF `VEuc  1 e 1 @0 ]
+"16
+[v _FSR FSR `VEuc  1 e 1 @4 ]
+"17
+[v _PORTB PORTB `VEuc  1 e 1 @6 ]
+"22
+[v _PDCON PDCON `VEuc  1 e 1 @11 ]
+"23
+[v _ODCON ODCON `VEuc  1 e 1 @12 ]
+"24
+[v _PHCON PHCON `VEuc  1 e 1 @13 ]
+"27
+[v _OPTION OPTION `VEuc  1 e 1 @65 ]
+"28
+[v _occupy0 occupy0 `VEuc  1 e 1 @66 ]
+"29
+[v _occupy1 occupy1 `VEuc  1 e 1 @67 ]
+"30
+[v _occupy2 occupy2 `VEuc  1 e 1 @68 ]
+"31
+[v _occupy3 occupy3 `VEuc  1 e 1 @69 ]
+"32
+[v _TRISB TRISB `VEuc  1 e 1 @70 ]
+"35
+[v _T1CON T1CON `VEuc  1 e 1 @76 ]
+"36
+[v _T1 T1 `VEuc  1 e 1 @77 ]
+"37
+[v _T1LOAD T1LOAD `VEuc  1 e 1 @78 ]
+"38
+[v _PWM0P PWM0P `VEuc  1 e 1 @79 ]
+"40
+[v _PWM1P PWM1P `VEuc  1 e 1 @80 ]
+"41
+[v _PWM2P PWM2P `VEuc  1 e 1 @81 ]
+"42
+[v _PWMS PWMS `VEuc  1 e 1 @82 ]
+"116
+[v _GIE GIE `VEb  1 e 0 @119 ]
+"120
+[v _PS0 PS0 `VEb  1 e 0 @520 ]
+"121
+[v _PS1 PS1 `VEb  1 e 0 @521 ]
+"122
+[v _PS2 PS2 `VEb  1 e 0 @522 ]
+"123
+[v _PSA PSA `VEb  1 e 0 @523 ]
+"124
+[v _T0SE T0SE `VEb  1 e 0 @524 ]
+"125
+[v _T0CS T0CS `VEb  1 e 0 @525 ]
+"126
+[v _INTEDG INTEDG `VEb  1 e 0 @526 ]
+"127
+[v _WDTEN WDTEN `VEb  1 e 0 @527 ]
+"139
+[v _T1IE T1IE `VEb  1 e 0 @601 ]
+"37 D:\A_WorkSt\Aworkst\99-以往项目\Y--英洲\新建文件夹\main.c
+[v _main main `(v  1 e 1 0 ]
+{
+"48
+} 0
+"9 D:\A_WorkSt\Aworkst\99-以往项目\Y--英洲\新建文件夹\pwm.c
+[v _t1_pwm_initial t1_pwm_initial `(v  1 e 1 0 ]
+{
+"28
+} 0
+"23 D:\A_WorkSt\Aworkst\99-以往项目\Y--英洲\新建文件夹\inital.c
+[v _ramInitial ramInitial `(v  1 e 1 0 ]
+{
+"30
+} 0
+"11
+[v _inital inital `(v  1 e 1 0 ]
+{
+"21
+} 0
+"26 D:\A_WorkSt\Aworkst\99-以往项目\Y--英洲\新建文件夹\main.c
+[v _DelayMs DelayMs `(v  1 e 1 0 ]
+{
+[v DelayMs@t t `ui  1 p 2 1 ]
+"35
+} 0
+"17
+[v _DelayUs2x DelayUs2x `(v  1 e 1 0 ]
+{
+[v DelayUs2x@t t `uc  1 a 1 wreg ]
+[v DelayUs2x@t t `uc  1 a 1 wreg ]
+[v DelayUs2x@t t `uc  1 a 1 0 ]
+"20
+} 0

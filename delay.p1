@@ -1,0 +1,126 @@
+Version 3.2 HI-TECH Software Intermediate Code
+[; ;Delay.h: 14: void DelayUs2x(unsigned char t);
+[; ;Delay.h: 15: void DelayMs(unsigned int t);
+[; ;Delay.h: 16: void ramInitial(void);
+[; ;Delay.h: 17: void inital(void);
+"12 delay.c
+[v _DelayUs2x `(v ~T0 @X0 1 ef1`uc ]
+"13
+{
+[; ;delay.c: 12: void DelayUs2x(unsigned char t)
+[; ;delay.c: 13: {
+[e :U _DelayUs2x ]
+"12
+[v _t `uc ~T0 @X0 1 r1 ]
+"13
+[f ]
+[; ;delay.c: 14: while(--t);
+"14
+[e $U 2  ]
+[e :U 3 ]
+[e :U 2 ]
+[e $ != -> =- _t -> -> 1 `i `uc `i -> -> -> 0 `i `uc `i 3  ]
+[e :U 4 ]
+[; ;delay.c: 15: }
+"15
+[e :UE 1 ]
+}
+"21
+[v _DelayMs `(v ~T0 @X0 1 ef1`ui ]
+"22
+{
+[; ;delay.c: 21: void DelayMs(unsigned int t)
+[; ;delay.c: 22: {
+[e :U _DelayMs ]
+"21
+[v _t `ui ~T0 @X0 1 r1 ]
+"22
+[f ]
+[; ;delay.c: 24: while(t--)
+"24
+[e $U 6  ]
+[e :U 7 ]
+[; ;delay.c: 25: {
+"25
+{
+[; ;delay.c: 27: DelayUs2x(120);
+"27
+[e ( _DelayUs2x (1 -> -> 120 `i `uc ]
+[; ;delay.c: 28: DelayUs2x(125);
+"28
+[e ( _DelayUs2x (1 -> -> 125 `i `uc ]
+"29
+}
+[e :U 6 ]
+"24
+[e $ != -- _t -> -> 1 `i `ui -> -> 0 `i `ui 7  ]
+[e :U 8 ]
+[; ;delay.c: 29: }
+[; ;delay.c: 30: }
+"30
+[e :UE 5 ]
+}
+"32
+[v _inital `(v ~T0 @X0 1 ef ]
+"33
+{
+[; ;delay.c: 32: void inital(void)
+[; ;delay.c: 33: {
+[e :U _inital ]
+[f ]
+[; ;delay.c: 34: PORTB=0X00;
+"34
+[v _PORTB `i ~T0 @X0 1 s ]
+[e = _PORTB -> 0 `i ]
+[; ;delay.c: 35: TRISB=0X00;
+"35
+[v _TRISB `i ~T0 @X0 1 s ]
+[e = _TRISB -> 0 `i ]
+[; ;delay.c: 37: PHCON =0XFF;
+"37
+[v _PHCON `i ~T0 @X0 1 s ]
+[e = _PHCON -> 255 `i ]
+[; ;delay.c: 39: PDCON =0XFF;
+"39
+[v _PDCON `i ~T0 @X0 1 s ]
+[e = _PDCON -> 255 `i ]
+[; ;delay.c: 41: ODCON =0X00;
+"41
+[v _ODCON `i ~T0 @X0 1 s ]
+[e = _ODCON -> 0 `i ]
+[; ;delay.c: 42: }
+"42
+[e :UE 9 ]
+}
+"44
+[v _ramInitial `(v ~T0 @X0 1 ef ]
+"45
+{
+[; ;delay.c: 44: void ramInitial(void)
+[; ;delay.c: 45: {
+[e :U _ramInitial ]
+[f ]
+[; ;delay.c: 46: FSR=0X3f;
+"46
+[v _FSR `i ~T0 @X0 1 s ]
+[e = _FSR -> 63 `i ]
+[; ;delay.c: 47: do{
+"47
+[e :U 13 ]
+{
+[; ;delay.c: 48: INDF=0;
+"48
+[v _INDF `i ~T0 @X0 1 s ]
+[e = _INDF -> 0 `i ]
+[; ;delay.c: 49: FSR--;
+"49
+[e -- _FSR -> 1 `i ]
+"50
+}
+[; ;delay.c: 50: }while(FSR != 0x0f);
+[e $ != _FSR -> 15 `i 13  ]
+[e :U 12 ]
+[; ;delay.c: 51: }
+"51
+[e :UE 10 ]
+}

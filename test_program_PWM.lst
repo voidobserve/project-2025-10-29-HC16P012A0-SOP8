@@ -1,0 +1,2544 @@
+
+
+Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408 
+                                                                                               Thu Nov 06 11:38:45 2025
+
+
+     1                           	processor	16p012a0
+     2                           	opt	pw 120
+     3                           	opt	pm
+     4                           	psect	text0,local,class=CODE,merge=1,delta=2
+     5                           	psect	cinit,global,class=CODE,merge=1,delta=2
+     6                           	psect	bssBANK0,global,class=BANK0,space=1,delta=1
+     7                           	psect	cstackCOMMON,global,class=COMMON,space=1,delta=1
+     8                           	psect	cstackBANK0,global,class=BANK0,space=1,delta=1
+     9                           	psect	maintext,global,class=CODE,split=1,delta=2
+    10                           	psect	text1,local,class=CODE,merge=1,delta=2
+    11                           	psect	text2,local,class=CODE,merge=1,delta=2
+    12                           	psect	text3,local,class=CODE,merge=1,delta=2
+    13                           	psect	text4,local,class=CODE,merge=1,delta=2
+    14                           	psect	text5,local,class=CODE,merge=1,delta=2
+    15                           	psect	text6,local,class=CODE,merge=1,delta=2
+    16                           	psect	text7,local,class=CODE,merge=1,delta=2
+    17                           	psect	text8,local,class=CODE,merge=1,delta=2
+    18                           	psect	text9,local,class=CODE,merge=1,delta=2
+    19                           	psect	text10,local,class=CODE,merge=1,delta=2
+    20                           	psect	text11,local,class=CODE,merge=1,delta=2
+    21                           	psect	text12,local,class=CODE,merge=1,delta=2
+    22                           	psect	text13,local,class=CODE,merge=1,delta=2
+    23                           	psect	text14,local,class=CODE,merge=1,delta=2
+    24                           	psect	text15,local,class=CODE,merge=1,delta=2
+    25                           	psect	text16,local,class=CODE,merge=1,delta=2
+    26                           	psect	text17,local,class=CODE,merge=1,delta=2
+    27                           	psect	text18,local,class=CODE,merge=1,delta=2
+    28                           	psect	text19,local,class=CODE,merge=1,delta=2
+    29                           	psect	text20,local,class=CODE,merge=1,delta=2
+    30                           	psect	text21,local,class=CODE,merge=1,delta=2
+    31                           	psect	text22,local,class=CODE,merge=1,delta=2
+    32                           	psect	intentry,global,class=CODE,delta=2
+    33                           	psect	pa_nodes0,global,class=CODE,delta=2
+    34                           	psect	pa_nodes0,global,class=CODE,delta=2
+    35                           	dabs	1,0x58,1,_Driv_Cap_Typ2
+    36                           	dabs	1,0x57,1,_Driv_Cap_Typ1
+    37                           	dabs	1,0x56,1,_TKCNTL
+    38                           	dabs	1,0x55,1,_TKCNTH
+    39                           	dabs	1,0x54,1,_TKCR0
+    40                           	dabs	1,0x53,1,_CMPCR
+    41                           	dabs	1,0x52,1,_PWMS
+    42                           	dabs	1,0x51,1,_PWM2P
+    43                           	dabs	1,0x50,1,_PWM1P
+    44                           	dabs	1,0x4F,1,_PWM0P
+    45                           	dabs	1,0x4E,1,_T1LOAD
+    46                           	dabs	1,0x4D,1,_T1
+    47                           	dabs	1,0x4C,1,_T1CON
+    48                           	dabs	1,0x4B,1,_T1CR_AUXR
+    49                           	dabs	1,0x46,1,_TRISB
+    50                           	dabs	1,0x45,1,_occupy3
+    51                           	dabs	1,0x44,1,_occupy2
+    52                           	dabs	1,0x43,1,_occupy1
+    53                           	dabs	1,0x42,1,_occupy0
+    54                           	dabs	1,0x41,1,_OPTION
+    55                           	dabs	1,0x2C2,0,_DREN8
+    56                           	dabs	1,0x58,1
+    57                           	dabs	1,0x2C1,0,_DREN7
+    58                           	dabs	1,0x58,1
+    59                           	dabs	1,0x2C0,0,_DREN6
+    60                           	dabs	1,0x58,1
+    61                           	dabs	1,0x2BF,0,_CMPPOL
+    62                           	dabs	1,0x57,1
+    63                           	dabs	1,0x2BE,0,_CMPDBC
+    64                           	dabs	1,0x57,1
+    65                           	dabs	1,0x2BD,0,_DREN5
+    66                           	dabs	1,0x57,1
+    67                           	dabs	1,0x2BC,0,_DREN4
+    68                           	dabs	1,0x57,1
+    69                           	dabs	1,0x2BB,0,_DREN3
+    70                           	dabs	1,0x57,1
+    71                           	dabs	1,0x2BA,0,_DREN2
+    72                           	dabs	1,0x57,1
+    73                           	dabs	1,0x2B9,0,_DREN1
+    74                           	dabs	1,0x57,1
+    75                           	dabs	1,0x2B8,0,_DREN0
+    76                           	dabs	1,0x57,1
+    77                           	dabs	1,0x2B7,0,_TKCNT7
+    78                           	dabs	1,0x56,1
+    79                           	dabs	1,0x2B6,0,_TKCNT6
+    80                           	dabs	1,0x56,1
+    81                           	dabs	1,0x2B5,0,_TKCNT5
+    82                           	dabs	1,0x56,1
+    83                           	dabs	1,0x2B4,0,_TKCNT4
+    84                           	dabs	1,0x56,1
+    85                           	dabs	1,0x2B3,0,_TKCNT3
+    86                           	dabs	1,0x56,1
+    87                           	dabs	1,0x2B2,0,_TKCNT2
+    88                           	dabs	1,0x56,1
+    89                           	dabs	1,0x2B1,0,_TKCNT1
+    90                           	dabs	1,0x56,1
+    91                           	dabs	1,0x2B0,0,_TKCNT0
+    92                           	dabs	1,0x56,1
+    93                           	dabs	1,0x2AF,0,_TKCNT15
+    94                           	dabs	1,0x55,1
+    95                           	dabs	1,0x2AE,0,_TKCNT14
+    96                           	dabs	1,0x55,1
+    97                           	dabs	1,0x2AD,0,_TKCNT13
+    98                           	dabs	1,0x55,1
+    99                           	dabs	1,0x2AC,0,_TKCNT12
+   100                           	dabs	1,0x55,1
+   101                           	dabs	1,0x2AB,0,_TKCNT11
+   102                           	dabs	1,0x55,1
+   103                           	dabs	1,0x2AA,0,_TKCNT10
+   104                           	dabs	1,0x55,1
+   105                           	dabs	1,0x2A9,0,_TKCNT9
+   106                           	dabs	1,0x55,1
+   107                           	dabs	1,0x2A8,0,_TKCNT8
+   108                           	dabs	1,0x55,1
+   109                           	dabs	1,0x2A7,0,_TKEN
+   110                           	dabs	1,0x54,1
+   111                           	dabs	1,0x2A6,0,_TKCON
+   112                           	dabs	1,0x54,1
+   113                           	dabs	1,0x2A5,0,_TKCHS1
+   114                           	dabs	1,0x54,1
+   115                           	dabs	1,0x2A4,0,_TKCHS0
+   116                           	dabs	1,0x54,1
+   117                           	dabs	1,0x2A2,0,_TKFS2
+   118                           	dabs	1,0x54,1
+   119                           	dabs	1,0x2A1,0,_TKFS1
+   120                           	dabs	1,0x54,1
+   121                           	dabs	1,0x2A0,0,_TKFS0
+   122                           	dabs	1,0x54,1
+   123                           	dabs	1,0x29E,0,_CPPIS1
+   124                           	dabs	1,0x53,1
+   125                           	dabs	1,0x29D,0,_CPPIS0
+   126                           	dabs	1,0x53,1
+   127                           	dabs	1,0x29C,0,_COEN
+   128                           	dabs	1,0x53,1
+   129                           	dabs	1,0x29B,0,_CMPWK
+   130                           	dabs	1,0x53,1
+   131                           	dabs	1,0x29A,0,_CMPIE
+   132                           	dabs	1,0x53,1
+   133                           	dabs	1,0x299,0,_CMPIES
+   134                           	dabs	1,0x53,1
+   135                           	dabs	1,0x298,0,_CPNIS
+   136                           	dabs	1,0x53,1
+   137                           	dabs	1,0x296,0,_PWM_OFF
+   138                           	dabs	1,0x52,1
+   139                           	dabs	1,0x295,0,_RTCSEL
+   140                           	dabs	1,0x52,1
+   141                           	dabs	1,0x294,0,_PWM2S
+   142                           	dabs	1,0x52,1
+   143                           	dabs	1,0x293,0,_PWM1S
+   144                           	dabs	1,0x52,1
+   145                           	dabs	1,0x292,0,_PWM0S
+   146                           	dabs	1,0x52,1
+   147                           	dabs	1,0x291,0,_PWM2E
+   148                           	dabs	1,0x52,1
+   149                           	dabs	1,0x290,0,_PWM1E
+   150                           	dabs	1,0x52,1
+   151                           	dabs	1,0x267,0,_T1EN
+   152                           	dabs	1,0x4C,1
+   153                           	dabs	1,0x266,0,_PWM0E
+   154                           	dabs	1,0x4C,1
+   155                           	dabs	1,0x265,0,_LSCSEL
+   156                           	dabs	1,0x4C,1
+   157                           	dabs	1,0x264,0,_T1CK1
+   158                           	dabs	1,0x4C,1
+   159                           	dabs	1,0x263,0,_T1CK0
+   160                           	dabs	1,0x4C,1
+   161                           	dabs	1,0x262,0,_T1PR2
+   162                           	dabs	1,0x4C,1
+   163                           	dabs	1,0x261,0,_T1PR1
+   164                           	dabs	1,0x4C,1
+   165                           	dabs	1,0x260,0,_T1PR0
+   166                           	dabs	1,0x4C,1
+   167                           	dabs	1,0x25F,0,_T0CK
+   168                           	dabs	1,0x4B,1
+   169                           	dabs	1,0x25E,0,_RTCK_OK
+   170                           	dabs	1,0x4B,1
+   171                           	dabs	1,0x25D,0,_T0_PDEN
+   172                           	dabs	1,0x4B,1
+   173                           	dabs	1,0x25C,0,_POR
+   174                           	dabs	1,0x4B,1
+   175                           	dabs	1,0x25B,0,_BOR
+   176                           	dabs	1,0x4B,1
+   177                           	dabs	1,0x25A,0,_BOREN
+   178                           	dabs	1,0x4B,1
+   179                           	dabs	1,0x259,0,_T1IE
+   180                           	dabs	1,0x4B,1
+   181                           	dabs	1,0x258,0,_T1IF
+   182                           	dabs	1,0x4B,1
+   183                           	dabs	1,0x235,0,_TRISB5
+   184                           	dabs	1,0x46,1
+   185                           	dabs	1,0x234,0,_TRISB4
+   186                           	dabs	1,0x46,1
+   187                           	dabs	1,0x233,0,_TRISB3
+   188                           	dabs	1,0x46,1
+   189                           	dabs	1,0x232,0,_TRISB2
+   190                           	dabs	1,0x46,1
+   191                           	dabs	1,0x231,0,_TRISB1
+   192                           	dabs	1,0x46,1
+   193                           	dabs	1,0x230,0,_TRISB0
+   194                           	dabs	1,0x46,1
+   195                           	dabs	1,0x20F,0,_WDTEN
+   196                           	dabs	1,0x41,1
+   197                           	dabs	1,0x20E,0,_INTEDG
+   198                           	dabs	1,0x41,1
+   199                           	dabs	1,0x20D,0,_T0CS
+   200                           	dabs	1,0x41,1
+   201                           	dabs	1,0x20C,0,_T0SE
+   202                           	dabs	1,0x41,1
+   203                           	dabs	1,0x20B,0,_PSA
+   204                           	dabs	1,0x41,1
+   205                           	dabs	1,0x20A,0,_PS2
+   206                           	dabs	1,0x41,1
+   207                           	dabs	1,0x209,0,_PS1
+   208                           	dabs	1,0x41,1
+   209                           	dabs	1,0x208,0,_PS0
+   210                           	dabs	1,0x41,1
+   211                           	dabs	1,0x3E,2
+   212  0017                     
+   213                           	psect	text0
+   214  0000                     __ptext0:	
+   215                           ; Version 1.45
+   216                           ; Generated 16/11/2017 GMT
+   217                           ; 
+   218                           ; Copyright © 2017, Microchip Technology Inc. and its subsidiaries ("Microchip")
+   219                           ; All rights reserved.
+   220                           ; 
+   221                           ; This software is developed by Microchip Technology Inc. and its subsidiaries ("Microch
+      +                          ip").
+   222                           ; 
+   223                           ; Redistribution and use in source and binary forms, with or without modification, are
+   224                           ; permitted provided that the following conditions are met:
+   225                           ; 
+   226                           ;     1. Redistributions of source code must retain the above copyright notice, this lis
+      +                          t of
+   227                           ;        conditions and the following disclaimer.
+   228                           ; 
+   229                           ;     2. Redistributions in binary form must reproduce the above copyright notice, this 
+      +                          list
+   230                           ;        of conditions and the following disclaimer in the documentation and/or other
+   231                           ;        materials provided with the distribution.
+   232                           ; 
+   233                           ;     3. Microchips name may not be used to endorse or promote products derived from thi
+      +                          s
+   234                           ;        software without specific prior written permission.
+   235                           ; 
+   236                           ; THIS SOFTWARE IS PROVIDED BY MICROCHIP "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES,
+   237                           ; INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS F
+      +                          OR
+   238                           ; PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL MICROCHIP BE LIABLE FOR ANY DIRECT, INDIREC
+      +                          T,
+   239                           ; INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING BUT NOT LIMITED TO
+   240                           ; PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA OR PROFITS; OR BUSINESS
+   241                           ; INTERRUPTION) HOWSOEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, ST
+      +                          RICT
+   242                           ; LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE U
+      +                          SE OF
+   243                           ; THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+   244                           ; 
+   245                           ; 
+   246                           ; Code-generator required, PIC16F887 Definitions
+   247                           ; 
+   248                           ; SFR Addresses
+   249                           	;_PS0
+   250  000E                     _INTECON	set	14
+   251  000D                     _PHCON	set	13
+   252  000C                     _ODCON	set	12
+   253  000B                     _PDCON	set	11
+   254  0009                     _IOCB	set	9
+   255  0008                     _PCON	set	8
+   256  0006                     _PORTB	set	6
+   257  0004                     _FSR	set	4
+   258  0001                     _T0	set	1
+   259  0000                     _INDF	set	0
+   260  0077                     _GIE	set	119
+   261  0074                     _PBIF	set	116
+   262  0073                     _T0IF	set	115
+   263  0071                     _PBIE	set	113
+   264  0070                     _T0IE	set	112
+   265  0040                     _CMPEN	set	64
+   266  0035                     _PORTB5	set	53
+   267  0034                     _PORTB4	set	52
+   268  0033                     _PORTB3	set	51
+   269  0032                     _PORTB2	set	50
+   270  0031                     _PORTB1	set	49
+   271  0030                     _PORTB0	set	48
+   272                           
+   273                           	psect	cinit
+   274  0015                     start_initialization:	
+   275  0015                     __initialization:	
+   276                           ; #config settings
+   277                           
+   278  0015                     end_of_initialization:	
+   279  0015                     __end_of__initialization:	
+   280                           ;End of C runtime variable initialization code
+   281                           
+   282  0015  0183               	clrf	3
+   283  0016  28DF               	ljmp	_main	;jump to C main() function
+   284                           
+   285                           	psect	bssBANK0
+   286  0010                     __pbssBANK0:	
+   287  0010                     _power_off_cnt:	
+   288  0010                     	ds	4
+   289  0014                     _longpress_cnt:	
+   290  0014                     	ds	2
+   291  0016                     _SleepCount:	
+   292  0016                     	ds	2
+   293  0018                     _holdOn_f:	
+   294  0018                     	ds	1
+   295  0019                     _long_f:	
+   296  0019                     	ds	1
+   297  001A                     _clink_event:	
+   298  001A                     	ds	1
+   299  001B                     _flag_is_device_open:	
+   300  001B                     	ds	1
+   301  001C                     _flag_is_blue_tooth_open:	
+   302  001C                     	ds	1
+   303  001D                     _IsMotor:	
+   304  001D                     	ds	1
+   305  001E                     _IsLight:	
+   306  001E                     	ds	1
+   307  001F                     _BIT_TIMER_10MS:	
+   308  001F                     	ds	1
+   309  0020                     _g_ucTimerWorkCount:	
+   310  0020                     	ds	1
+   311  0021                     _g_ucTimer10msCount:	
+   312  0021                     	ds	1
+   313                           
+   314                           	psect	cstackCOMMON
+   315  0000                     __pcstackCOMMON:	
+   316  0000                     ??_LedOn:	
+   317  0000                     ??_LedOff:	
+   318  0000                     ??_inital:	
+   319                           ; 1 bytes @ 0x0
+   320                           
+   321  0000                     ??_ramInitial:	
+   322                           ; 1 bytes @ 0x0
+   323                           
+   324  0000                     ??_DelayUs2x:	
+   325                           ; 1 bytes @ 0x0
+   326                           
+   327  0000                     ??_DelayMs:	
+   328                           ; 1 bytes @ 0x0
+   329                           
+   330  0000                     ??_user_init:	
+   331                           ; 1 bytes @ 0x0
+   332                           
+   333  0000                     ??_timer0_config:	
+   334                           ; 1 bytes @ 0x0
+   335                           
+   336  0000                     ??_InitRam:	
+   337                           ; 1 bytes @ 0x0
+   338                           
+   339  0000                     ??_LedSwitch:	
+   340                           ; 1 bytes @ 0x0
+   341                           
+   342  0000                     ??_LedDisplay:	
+   343                           ; 1 bytes @ 0x0
+   344                           
+   345  0000                     ??_MotoSwitch:	
+   346                           ; 1 bytes @ 0x0
+   347                           
+   348  0000                     ??_MotoOn:	
+   349                           ; 1 bytes @ 0x0
+   350                           
+   351  0000                     ??_MotoOff:	
+   352                           ; 1 bytes @ 0x0
+   353                           
+   354  0000                     ??_MotoDisplay:	
+   355                           ; 1 bytes @ 0x0
+   356                           
+   357  0000                     ??_PowOn:	
+   358                           ; 1 bytes @ 0x0
+   359                           
+   360  0000                     ??_bt_off:	
+   361                           ; 1 bytes @ 0x0
+   362                           
+   363  0000                     ??_PowOff:	
+   364                           ; 1 bytes @ 0x0
+   365                           
+   366  0000                     ??_CountdownDisplay:	
+   367                           ; 1 bytes @ 0x0
+   368                           
+   369  0000                     ??_ScanKey:	
+   370                           ; 1 bytes @ 0x0
+   371                           
+   372  0000                     ??_CheckSleep:	
+   373                           ; 1 bytes @ 0x0
+   374                           
+   375  0000                     ??_main:	
+   376                           ; 1 bytes @ 0x0
+   377                           
+   378                           
+   379                           	psect	cstackBANK0
+   380  0022                     __pcstackBANK0:	
+   381                           ; 1 bytes @ 0x0
+   382                           
+   383  0022                     ?_LedOn:	
+   384                           ; 1 bytes @ 0x0
+   385                           
+   386  0022                     ?_LedOff:	
+   387  0022                     ?_inital:	
+   388                           ; 1 bytes @ 0x0
+   389                           
+   390  0022                     ?_ramInitial:	
+   391                           ; 1 bytes @ 0x0
+   392                           
+   393  0022                     ?_DelayUs2x:	
+   394                           ; 1 bytes @ 0x0
+   395                           
+   396  0022                     ?_user_init:	
+   397                           ; 1 bytes @ 0x0
+   398                           
+   399  0022                     ?_timer0_config:	
+   400                           ; 1 bytes @ 0x0
+   401                           
+   402  0022                     ?_InitRam:	
+   403                           ; 1 bytes @ 0x0
+   404                           
+   405  0022                     ?_LedSwitch:	
+   406                           ; 1 bytes @ 0x0
+   407                           
+   408  0022                     ?_LedDisplay:	
+   409                           ; 1 bytes @ 0x0
+   410                           
+   411  0022                     ?_MotoSwitch:	
+   412                           ; 1 bytes @ 0x0
+   413                           
+   414  0022                     ?_MotoOn:	
+   415                           ; 1 bytes @ 0x0
+   416                           
+   417  0022                     ?_MotoOff:	
+   418                           ; 1 bytes @ 0x0
+   419                           
+   420  0022                     ?_MotoDisplay:	
+   421                           ; 1 bytes @ 0x0
+   422                           
+   423  0022                     ?_PowOn:	
+   424                           ; 1 bytes @ 0x0
+   425                           
+   426  0022                     ?_bt_off:	
+   427                           ; 1 bytes @ 0x0
+   428                           
+   429  0022                     ?_PowOff:	
+   430                           ; 1 bytes @ 0x0
+   431                           
+   432  0022                     ?_CountdownDisplay:	
+   433                           ; 1 bytes @ 0x0
+   434                           
+   435  0022                     ?_ScanKey:	
+   436                           ; 1 bytes @ 0x0
+   437                           
+   438  0022                     ?_interrupt_handle:	
+   439                           ; 1 bytes @ 0x0
+   440                           
+   441  0022                     ??_interrupt_handle:	
+   442                           ; 1 bytes @ 0x0
+   443                           
+   444  0022                     ?_CheckSleep:	
+   445                           ; 1 bytes @ 0x0
+   446                           
+   447  0022                     ?_main:	
+   448                           ; 1 bytes @ 0x0
+   449                           
+   450                           
+   451                           ; 1 bytes @ 0x0
+   452                           ; 1 bytes @ 0x0
+   453  0022                     	ds	2
+   454  0024                     DelayUs2x@t:	
+   455                           
+   456                           ; 1 bytes @ 0x2
+   457  0024                     	ds	1
+   458  0025                     ?_DelayMs:	
+   459  0025                     DelayMs@t:	
+   460                           
+   461                           ; 1 bytes @ 0x3
+   462                           ; 2 bytes @ 0x3
+   463  0025                     	ds	2
+   464                           
+   465                           	psect	maintext
+   466  00DF                     __pmaintext:	
+   467  00DF                     _main:	
+   468 ;;
+   469 ;;Main: autosize = 0, tempsize = 0, incstack = 0, save=0
+   470 ;;
+   471 ;; *************** function _main *****************
+   472 ;; Defined at:
+   473 ;;		line 556 in file "main.c"
+   474 ;; Parameters:    Size  Location     Type
+   475 ;;		None
+   476 ;; Auto vars:     Size  Location     Type
+   477 ;;		None
+   478 ;; Return value:  Size  Location     Type
+   479 ;;                  1    wreg      void 
+   480 ;; Registers used:
+   481 ;;		wreg, status,2, status,0, pclath, cstack
+   482 ;; Tracked objects:
+   483 ;;		On entry : B00/0
+   484 ;;		On exit  : 0/0
+   485 ;;		Unchanged: 0/0
+   486 ;; Data sizes:     COMMON   BANK0
+   487 ;;      Params:         0       0
+   488 ;;      Locals:         0       0
+   489 ;;      Temps:          0       0
+   490 ;;      Totals:         0       0
+   491 ;;Total ram usage:        0 bytes
+   492 ;; Hardware stack levels required when called:    5
+   493 ;; This function calls:
+   494 ;;		_CheckSleep
+   495 ;;		_CountdownDisplay
+   496 ;;		_DelayMs
+   497 ;;		_InitRam
+   498 ;;		_LedDisplay
+   499 ;;		_MotoDisplay
+   500 ;;		_ScanKey
+   501 ;;		_inital
+   502 ;;		_ramInitial
+   503 ;;		_timer0_config
+   504 ;;		_user_init
+   505 ;; This function is called by:
+   506 ;;		Startup code after reset
+   507 ;; This function uses a non-reentrant model
+   508 ;;
+   509                           ;psect for function _main
+   510                           
+   511                           
+   512                           ;main.c: 558: ramInitial();
+   513                           ;incstack = 0
+   514                           ; Regs used in _main: [wreg+status,2+status,0+pclath+cstack]
+   515  00DF  2140               	fcall	_ramInitial
+   516                           
+   517                           ;main.c: 559: inital();
+   518  00E0  2171               	fcall	_inital
+   519                           
+   520                           ;main.c: 561: user_init();
+   521  00E1  2103               	fcall	_user_init
+   522                           
+   523                           ;main.c: 562: timer0_config();
+   524  00E2  216A               	fcall	_timer0_config
+   525                           
+   526                           ;main.c: 563: InitRam();
+   527  00E3  2162               	fcall	_InitRam
+   528                           
+   529                           ;main.c: 565: T0IE = 1;
+   530  00E4  140E               	bsf	14,0	;volatile
+   531                           
+   532                           ;main.c: 566: GIE = 1;
+   533  00E5  178E               	bsf	14,7	;volatile
+   534  00E6  0064               	clrwdt	; ;# 
+   535                           
+   536                           ;main.c: 572: DelayMs(500);
+   537  00E7  30F4               	movlw	244
+   538  00E8  00A5               	movwf	DelayMs@t
+   539  00E9  3001               	movlw	1
+   540  00EA  00A6               	movwf	DelayMs@t+1
+   541  00EB  2130               	fcall	_DelayMs
+   542  00EC                     l474:	
+   543                           
+   544                           ;main.c: 574: while (1)
+   545  00EC  0064               	clrwdt	; ;# 
+   546                           
+   547                           ;main.c: 581: if (BIT_TIMER_10MS)
+   548  00ED  081F               	movf	_BIT_TIMER_10MS,w	;volatile
+   549  00EE  1903               	btfsc	3,2
+   550  00EF  28F4               	goto	l1440
+   551                           
+   552                           ;main.c: 582: {
+   553                           ;main.c: 583: BIT_TIMER_10MS = 0;
+   554  00F0  019F               	clrf	_BIT_TIMER_10MS	;volatile
+   555                           
+   556                           ;main.c: 585: ScanKey();
+   557  00F1  2017               	fcall	_ScanKey
+   558                           
+   559                           ;main.c: 586: CountdownDisplay();
+   560  00F2  20B5               	fcall	_CountdownDisplay
+   561                           
+   562                           ;main.c: 587: CheckSleep();
+   563  00F3  207B               	fcall	_CheckSleep
+   564  00F4                     l1440:	
+   565                           
+   566                           ;main.c: 588: }
+   567                           ;main.c: 590: LedDisplay();
+   568  00F4  2182               	fcall	_LedDisplay
+   569                           
+   570                           ;main.c: 591: MotoDisplay();
+   571  00F5  217E               	fcall	_MotoDisplay
+   572                           
+   573                           ;main.c: 593: if (flag_is_blue_tooth_open || IsLight || IsMotor)
+   574  00F6  081C               	movf	_flag_is_blue_tooth_open,w	;volatile
+   575  00F7  1D03               	btfss	3,2
+   576  00F8  28FE               	goto	l1450
+   577  00F9  081E               	movf	_IsLight,w	;volatile
+   578  00FA  1903               	btfsc	3,2
+   579  00FB  081D               	movf	_IsMotor,w	;volatile
+   580  00FC  1903               	btfsc	3,2
+   581  00FD  2901               	goto	l1452
+   582  00FE                     l1450:	
+   583                           
+   584                           ;main.c: 594: {
+   585                           ;main.c: 595: flag_is_device_open = 1;
+   586  00FE  3001               	movlw	1
+   587  00FF  009B               	movwf	_flag_is_device_open	;volatile
+   588                           
+   589                           ;main.c: 596: }
+   590  0100  28EC               	goto	l474
+   591  0101                     l1452:	
+   592                           
+   593                           ;main.c: 597: else
+   594                           ;main.c: 598: {
+   595                           ;main.c: 599: flag_is_device_open = 0;
+   596  0101  019B               	clrf	_flag_is_device_open	;volatile
+   597  0102  28EC               	goto	l474
+   598  0103                     __end_of_main:	
+   599                           
+   600                           	psect	text1
+   601  016A                     __ptext1:	
+   602  016A                     _timer0_config:	
+   603 ;; *************** function _timer0_config *****************
+   604 ;; Defined at:
+   605 ;;		line 144 in file "main.c"
+   606 ;; Parameters:    Size  Location     Type
+   607 ;;		None
+   608 ;; Auto vars:     Size  Location     Type
+   609 ;;		None
+   610 ;; Return value:  Size  Location     Type
+   611 ;;                  1    wreg      void 
+   612 ;; Registers used:
+   613 ;;		wreg, status,2, status,0
+   614 ;; Tracked objects:
+   615 ;;		On entry : 0/0
+   616 ;;		On exit  : 0/0
+   617 ;;		Unchanged: 0/0
+   618 ;; Data sizes:     COMMON   BANK0
+   619 ;;      Params:         0       0
+   620 ;;      Locals:         0       0
+   621 ;;      Temps:          0       0
+   622 ;;      Totals:         0       0
+   623 ;;Total ram usage:        0 bytes
+   624 ;; Hardware stack levels used:    1
+   625 ;; Hardware stack levels required when called:    1
+   626 ;; This function calls:
+   627 ;;		Nothing
+   628 ;; This function is called by:
+   629 ;;		_main
+   630 ;; This function uses a non-reentrant model
+   631 ;;
+   632                           ;psect for function _timer0_config
+   633                           
+   634                           
+   635                           ;main.c: 146: T0 = 255 - 200 + 1;
+   636                           ;incstack = 0
+   637                           ; Regs used in _timer0_config: [wreg+status,2+status,0]
+   638  016A  3038               	movlw	56
+   639  016B  0081               	movwf	1	;volatile
+   640                           
+   641                           ;main.c: 154: OPTION = 0x00;
+   642  016C  01C1               	clrf	65	;volatile
+   643                           
+   644                           ;main.c: 155: PCON |= 0x90;
+   645  016D  3090               	movlw	144
+   646  016E  0488               	iorwf	8,f	;volatile
+   647                           
+   648                           ;main.c: 156: T0IF = 0;
+   649  016F  118E               	bcf	14,3	;volatile
+   650  0170  0008               	return
+   651  0171                     __end_of_timer0_config:	
+   652                           
+   653                           	psect	text2
+   654  0140                     __ptext2:	
+   655  0140                     _ramInitial:	
+   656 ;; *************** function _ramInitial *****************
+   657 ;; Defined at:
+   658 ;;		line 47 in file "main.c"
+   659 ;; Parameters:    Size  Location     Type
+   660 ;;		None
+   661 ;; Auto vars:     Size  Location     Type
+   662 ;;		None
+   663 ;; Return value:  Size  Location     Type
+   664 ;;                  1    wreg      void 
+   665 ;; Registers used:
+   666 ;;		wreg, status,2, status,0
+   667 ;; Tracked objects:
+   668 ;;		On entry : B00/0
+   669 ;;		On exit  : B00/0
+   670 ;;		Unchanged: B00/0
+   671 ;; Data sizes:     COMMON   BANK0
+   672 ;;      Params:         0       0
+   673 ;;      Locals:         0       0
+   674 ;;      Temps:          0       0
+   675 ;;      Totals:         0       0
+   676 ;;Total ram usage:        0 bytes
+   677 ;; Hardware stack levels used:    1
+   678 ;; Hardware stack levels required when called:    1
+   679 ;; This function calls:
+   680 ;;		Nothing
+   681 ;; This function is called by:
+   682 ;;		_main
+   683 ;; This function uses a non-reentrant model
+   684 ;;
+   685                           ;psect for function _ramInitial
+   686                           
+   687                           
+   688                           ;main.c: 49: FSR = 0X3f;
+   689                           ;incstack = 0
+   690                           ; Regs used in _ramInitial: [wreg+status,2+status,0]
+   691  0140  303F               	movlw	63
+   692  0141  0084               	movwf	4	;volatile
+   693  0142                     l1220:	
+   694                           
+   695                           ;main.c: 51: {
+   696                           ;main.c: 52: INDF = 0;
+   697  0142  0180               	clrf	0	;volatile
+   698                           
+   699                           ;main.c: 53: FSR--;
+   700  0143  0384               	decf	4,f	;volatile
+   701                           
+   702                           ;main.c: 54: } while (FSR != 0x0f);
+   703  0144  300F               	movlw	15
+   704  0145  0604               	xorwf	4,w	;volatile
+   705  0146  1903               	btfsc	3,2
+   706  0147  0008               	return
+   707  0148  2942               	goto	l1220
+   708  0149                     __end_of_ramInitial:	
+   709                           
+   710                           	psect	text3
+   711  0171                     __ptext3:	
+   712  0171                     _inital:	
+   713 ;; *************** function _inital *****************
+   714 ;; Defined at:
+   715 ;;		line 35 in file "main.c"
+   716 ;; Parameters:    Size  Location     Type
+   717 ;;		None
+   718 ;; Auto vars:     Size  Location     Type
+   719 ;;		None
+   720 ;; Return value:  Size  Location     Type
+   721 ;;                  1    wreg      void 
+   722 ;; Registers used:
+   723 ;;		wreg, status,2
+   724 ;; Tracked objects:
+   725 ;;		On entry : B00/0
+   726 ;;		On exit  : B00/0
+   727 ;;		Unchanged: B00/0
+   728 ;; Data sizes:     COMMON   BANK0
+   729 ;;      Params:         0       0
+   730 ;;      Locals:         0       0
+   731 ;;      Temps:          0       0
+   732 ;;      Totals:         0       0
+   733 ;;Total ram usage:        0 bytes
+   734 ;; Hardware stack levels used:    1
+   735 ;; Hardware stack levels required when called:    1
+   736 ;; This function calls:
+   737 ;;		Nothing
+   738 ;; This function is called by:
+   739 ;;		_main
+   740 ;; This function uses a non-reentrant model
+   741 ;;
+   742                           ;psect for function _inital
+   743                           
+   744                           
+   745                           ;main.c: 37: PORTB = 0X00;
+   746                           ;incstack = 0
+   747                           ; Regs used in _inital: [wreg+status,2]
+   748  0171  0186               	clrf	6	;volatile
+   749                           
+   750                           ;main.c: 38: TRISB = 0X00;
+   751  0172  01C6               	clrf	70	;volatile
+   752                           
+   753                           ;main.c: 40: PHCON = 0XFF;
+   754  0173  30FF               	movlw	255
+   755  0174  008D               	movwf	13	;volatile
+   756                           
+   757                           ;main.c: 42: PDCON = 0XFF;
+   758  0175  008B               	movwf	11	;volatile
+   759                           
+   760                           ;main.c: 44: ODCON = 0X00;
+   761  0176  018C               	clrf	12	;volatile
+   762  0177  0008               	return
+   763  0178                     __end_of_inital:	
+   764                           
+   765                           	psect	text4
+   766  0017                     __ptext4:	
+   767  0017                     _ScanKey:	
+   768 ;; *************** function _ScanKey *****************
+   769 ;; Defined at:
+   770 ;;		line 310 in file "main.c"
+   771 ;; Parameters:    Size  Location     Type
+   772 ;;		None
+   773 ;; Auto vars:     Size  Location     Type
+   774 ;;		None
+   775 ;; Return value:  Size  Location     Type
+   776 ;;                  1    wreg      void 
+   777 ;; Registers used:
+   778 ;;		wreg, status,2, status,0, pclath, cstack
+   779 ;; Tracked objects:
+   780 ;;		On entry : 0/0
+   781 ;;		On exit  : 0/0
+   782 ;;		Unchanged: 0/0
+   783 ;; Data sizes:     COMMON   BANK0
+   784 ;;      Params:         0       0
+   785 ;;      Locals:         0       0
+   786 ;;      Temps:          0       0
+   787 ;;      Totals:         0       0
+   788 ;;Total ram usage:        0 bytes
+   789 ;; Hardware stack levels used:    1
+   790 ;; Hardware stack levels required when called:    2
+   791 ;; This function calls:
+   792 ;;		_LedSwitch
+   793 ;;		_MotoSwitch
+   794 ;;		_PowOff
+   795 ;;		_PowOn
+   796 ;; This function is called by:
+   797 ;;		_main
+   798 ;; This function uses a non-reentrant model
+   799 ;;
+   800                           ;psect for function _ScanKey
+   801                           
+   802                           
+   803                           ;main.c: 313: if (PORTB5 == 0 ||
+   804                           ;main.c: 314: PORTB4 == 0 ||
+   805                           ;main.c: 315: PORTB3 == 1)
+   806                           ;incstack = 0
+   807                           ; Regs used in _ScanKey: [wreg+status,2+status,0+pclath+cstack]
+   808  0017  1A86               	btfsc	6,5	;volatile
+   809  0018  1E06               	btfss	6,4	;volatile
+   810  0019  281C               	goto	l433
+   811  001A  1D86               	btfss	6,3	;volatile
+   812  001B  284C               	goto	l1298
+   813  001C                     l433:	
+   814                           
+   815                           ;main.c: 316: {
+   816                           ;main.c: 317: power_off_cnt = 0;
+   817  001C  0190               	clrf	_power_off_cnt	;volatile
+   818  001D  0191               	clrf	_power_off_cnt+1	;volatile
+   819  001E  0192               	clrf	_power_off_cnt+2	;volatile
+   820  001F  0193               	clrf	_power_off_cnt+3	;volatile
+   821                           
+   822                           ;main.c: 318: SleepCount = 0;
+   823  0020  0196               	clrf	_SleepCount	;volatile
+   824  0021  0197               	clrf	_SleepCount+1	;volatile
+   825                           
+   826                           ;main.c: 320: if (longpress_cnt < 0xffff)
+   827  0022  0F14               	incfsz	_longpress_cnt,w	;volatile
+   828  0023  2827               	goto	l1274
+   829  0024  0A15               	incf	_longpress_cnt+1,w	;volatile
+   830  0025  1903               	btfsc	3,2
+   831  0026  282A               	goto	l1276
+   832  0027                     l1274:	
+   833                           
+   834                           ;main.c: 321: {
+   835                           ;main.c: 322: longpress_cnt++;
+   836  0027  0A94               	incf	_longpress_cnt,f	;volatile
+   837  0028  1903               	btfsc	3,2
+   838  0029  0A95               	incf	_longpress_cnt+1,f	;volatile
+   839  002A                     l1276:	
+   840                           
+   841                           ;main.c: 323: }
+   842                           ;main.c: 325: if (longpress_cnt < 80)
+   843  002A  3000               	movlw	0
+   844  002B  0215               	subwf	_longpress_cnt+1,w	;volatile
+   845  002C  3050               	movlw	80
+   846  002D  1903               	btfsc	3,2
+   847  002E  0214               	subwf	_longpress_cnt,w	;volatile
+   848  002F  1803               	btfsc	3,0
+   849  0030  283D               	goto	l435
+   850                           
+   851                           ;main.c: 326: {
+   852                           ;main.c: 328: if (PORTB5 == 0)
+   853  0031  1A86               	btfsc	6,5	;volatile
+   854  0032  2835               	goto	l436
+   855                           
+   856                           ;main.c: 329: {
+   857                           ;main.c: 331: clink_event = 1;
+   858  0033  3001               	movlw	1
+   859  0034  283C               	goto	L1
+   860  0035                     l436:	
+   861                           
+   862                           ;main.c: 332: }
+   863                           ;main.c: 333: else if (PORTB4 == 0)
+   864  0035  1A06               	btfsc	6,4	;volatile
+   865  0036  2839               	goto	l438
+   866                           
+   867                           ;main.c: 334: {
+   868                           ;main.c: 336: clink_event = 2;
+   869  0037  3002               	movlw	2
+   870  0038  283C               	goto	L1
+   871  0039                     l438:	
+   872                           
+   873                           ;main.c: 337: }
+   874                           ;main.c: 338: else if (PORTB3 == 1)
+   875  0039  1D86               	btfss	6,3	;volatile
+   876  003A  283D               	goto	l435
+   877                           
+   878                           ;main.c: 339: {
+   879                           ;main.c: 341: clink_event = 3;
+   880  003B  3003               	movlw	3
+   881  003C                     L1:	
+   882  003C  009A               	movwf	_clink_event	;volatile
+   883  003D                     l435:	
+   884                           
+   885                           ;main.c: 342: }
+   886                           ;main.c: 343: }
+   887                           ;main.c: 345: if (longpress_cnt >= 100)
+   888  003D  3000               	movlw	0
+   889  003E  0215               	subwf	_longpress_cnt+1,w	;volatile
+   890  003F  3064               	movlw	100
+   891  0040  1903               	btfsc	3,2
+   892  0041  0214               	subwf	_longpress_cnt,w	;volatile
+   893  0042  1C03               	btfss	3,0
+   894  0043  0008               	return
+   895                           
+   896                           ;main.c: 346: {
+   897                           ;main.c: 348: clink_event = 0;
+   898  0044  019A               	clrf	_clink_event	;volatile
+   899                           
+   900                           ;main.c: 350: if (PORTB3 == 1)
+   901  0045  1D86               	btfss	6,3	;volatile
+   902  0046  0008               	return
+   903                           
+   904                           ;main.c: 351: {
+   905                           ;main.c: 352: long_f = 1;
+   906  0047  3001               	movlw	1
+   907  0048  0099               	movwf	_long_f	;volatile
+   908                           
+   909                           ;main.c: 354: if (g_ucTimerWorkCount < 0xff)
+   910  0049  0F20               	incfsz	_g_ucTimerWorkCount,w	;volatile
+   911                           
+   912                           ;main.c: 355: {
+   913                           ;main.c: 356: g_ucTimerWorkCount++;
+   914  004A  0AA0               	incf	_g_ucTimerWorkCount,f	;volatile
+   915                           
+   916                           ;main.c: 357: }
+   917                           ;main.c: 358: PowOn();
+   918  004B  2978               	ljmp	l1202
+   919  004C                     l1298:	
+   920                           
+   921                           ;main.c: 364: else
+   922                           ;main.c: 365: {
+   923                           ;main.c: 367: longpress_cnt = 0;
+   924  004C  0194               	clrf	_longpress_cnt	;volatile
+   925  004D  0195               	clrf	_longpress_cnt+1	;volatile
+   926                           
+   927                           ;main.c: 369: if (clink_event == 1)
+   928  004E  0B1A               	decfsz	_clink_event,w	;volatile
+   929  004F  2853               	goto	l1306
+   930                           
+   931                           ;main.c: 370: {
+   932                           ;main.c: 372: clink_event = 0;
+   933  0050  019A               	clrf	_clink_event	;volatile
+   934                           
+   935                           ;main.c: 374: MotoSwitch();
+   936  0051  2152               	fcall	_MotoSwitch
+   937                           
+   938                           ;main.c: 375: }
+   939  0052  2863               	goto	l1322
+   940  0053                     l1306:	
+   941                           
+   942                           ;main.c: 376: else if (clink_event == 2)
+   943  0053  3002               	movlw	2
+   944  0054  061A               	xorwf	_clink_event,w	;volatile
+   945  0055  1D03               	btfss	3,2
+   946  0056  285A               	goto	l1312
+   947                           
+   948                           ;main.c: 377: {
+   949                           ;main.c: 378: clink_event = 0;
+   950  0057  019A               	clrf	_clink_event	;volatile
+   951                           
+   952                           ;main.c: 380: LedSwitch();
+   953  0058  215A               	fcall	_LedSwitch
+   954                           
+   955                           ;main.c: 381: }
+   956  0059  2863               	goto	l1322
+   957  005A                     l1312:	
+   958                           
+   959                           ;main.c: 382: else if (clink_event == 3)
+   960  005A  3003               	movlw	3
+   961  005B  061A               	xorwf	_clink_event,w	;volatile
+   962  005C  1D03               	btfss	3,2
+   963  005D  2863               	goto	l1322
+   964                           
+   965                           ;main.c: 383: {
+   966                           ;main.c: 385: clink_event = 0;
+   967  005E  019A               	clrf	_clink_event	;volatile
+   968                           
+   969                           ;main.c: 387: PowOn();
+   970  005F  2178               	fcall	_PowOn
+   971                           
+   972                           ;main.c: 389: g_ucTimerWorkCount++;
+   973  0060  0AA0               	incf	_g_ucTimerWorkCount,f	;volatile
+   974                           
+   975                           ;main.c: 390: holdOn_f = 1;
+   976  0061  3001               	movlw	1
+   977  0062  0098               	movwf	_holdOn_f	;volatile
+   978  0063                     l1322:	
+   979                           
+   980                           ;main.c: 391: }
+   981                           ;main.c: 393: if (holdOn_f)
+   982  0063  0818               	movf	_holdOn_f,w	;volatile
+   983  0064  1903               	btfsc	3,2
+   984  0065  286F               	goto	l1332
+   985                           
+   986                           ;main.c: 394: {
+   987                           ;main.c: 396: if (g_ucTimerWorkCount < 60)
+   988  0066  303C               	movlw	60
+   989  0067  0220               	subwf	_g_ucTimerWorkCount,w	;volatile
+   990  0068  1803               	btfsc	3,0
+   991  0069  286C               	goto	l1328
+   992                           
+   993                           ;main.c: 397: {
+   994                           ;main.c: 398: g_ucTimerWorkCount++;
+   995  006A  0AA0               	incf	_g_ucTimerWorkCount,f	;volatile
+   996                           
+   997                           ;main.c: 399: }
+   998  006B  286F               	goto	l1332
+   999  006C                     l1328:	
+  1000                           
+  1001                           ;main.c: 400: else
+  1002                           ;main.c: 401: {
+  1003                           ;main.c: 402: holdOn_f = 0;
+  1004  006C  0198               	clrf	_holdOn_f	;volatile
+  1005                           
+  1006                           ;main.c: 403: g_ucTimerWorkCount = 0;
+  1007  006D  01A0               	clrf	_g_ucTimerWorkCount	;volatile
+  1008                           
+  1009                           ;main.c: 404: PowOff();
+  1010  006E  218A               	fcall	_PowOff
+  1011  006F                     l1332:	
+  1012                           
+  1013                           ;main.c: 405: }
+  1014                           ;main.c: 406: }
+  1015                           ;main.c: 408: if (long_f)
+  1016  006F  0819               	movf	_long_f,w	;volatile
+  1017  0070  1903               	btfsc	3,2
+  1018  0071  0008               	return
+  1019                           
+  1020                           ;main.c: 409: {
+  1021                           ;main.c: 411: if (g_ucTimerWorkCount < 60)
+  1022  0072  303C               	movlw	60
+  1023  0073  0220               	subwf	_g_ucTimerWorkCount,w	;volatile
+  1024  0074  1803               	btfsc	3,0
+  1025  0075  2878               	goto	l1338
+  1026                           
+  1027                           ;main.c: 412: {
+  1028                           ;main.c: 414: g_ucTimerWorkCount++;
+  1029  0076  0AA0               	incf	_g_ucTimerWorkCount,f	;volatile
+  1030                           
+  1031                           ;main.c: 415: }
+  1032  0077  0008               	return
+  1033  0078                     l1338:	
+  1034                           
+  1035                           ;main.c: 416: else
+  1036                           ;main.c: 417: {
+  1037                           ;main.c: 419: long_f = 0;
+  1038  0078  0199               	clrf	_long_f	;volatile
+  1039                           
+  1040                           ;main.c: 420: g_ucTimerWorkCount = 0;
+  1041  0079  01A0               	clrf	_g_ucTimerWorkCount	;volatile
+  1042                           
+  1043                           ;main.c: 421: PowOff();
+  1044  007A  298A               	ljmp	l1210
+  1045  007B                     __end_of_ScanKey:	
+  1046                           
+  1047                           	psect	text5
+  1048  0178                     __ptext5:	
+  1049  0178                     _PowOn:	
+  1050 ;; *************** function _PowOn *****************
+  1051 ;; Defined at:
+  1052 ;;		line 230 in file "main.c"
+  1053 ;; Parameters:    Size  Location     Type
+  1054 ;;		None
+  1055 ;; Auto vars:     Size  Location     Type
+  1056 ;;		None
+  1057 ;; Return value:  Size  Location     Type
+  1058 ;;                  1    wreg      void 
+  1059 ;; Registers used:
+  1060 ;;		wreg
+  1061 ;; Tracked objects:
+  1062 ;;		On entry : 0/0
+  1063 ;;		On exit  : 0/0
+  1064 ;;		Unchanged: 0/0
+  1065 ;; Data sizes:     COMMON   BANK0
+  1066 ;;      Params:         0       0
+  1067 ;;      Locals:         0       0
+  1068 ;;      Temps:          0       0
+  1069 ;;      Totals:         0       0
+  1070 ;;Total ram usage:        0 bytes
+  1071 ;; Hardware stack levels used:    1
+  1072 ;; Hardware stack levels required when called:    1
+  1073 ;; This function calls:
+  1074 ;;		Nothing
+  1075 ;; This function is called by:
+  1076 ;;		_ScanKey
+  1077 ;; This function uses a non-reentrant model
+  1078 ;;
+  1079                           ;psect for function _PowOn
+  1080                           
+  1081  0178                     l1202:	
+  1082                           
+  1083                           ;incstack = 0
+  1084                           ; Regs used in _PowOn: [wreg]
+  1085                           ;main.c: 233: ODCON &= ~(0x01 << 2);
+  1086  0178  110C               	bcf	12,2	;volatile
+  1087                           
+  1088                           ;main.c: 234: TRISB |= 0x01 << 2;
+  1089  0179  1546               	bsf	70,2	;volatile
+  1090                           
+  1091                           ;main.c: 235: PHCON &= ~(0x01 << 2);
+  1092  017A  110D               	bcf	13,2	;volatile
+  1093                           
+  1094                           ;main.c: 237: flag_is_blue_tooth_open = 1;
+  1095  017B  3001               	movlw	1
+  1096  017C  009C               	movwf	_flag_is_blue_tooth_open	;volatile
+  1097  017D  0008               	return
+  1098  017E                     __end_of_PowOn:	
+  1099                           
+  1100                           	psect	text6
+  1101  018A                     __ptext6:	
+  1102  018A                     _PowOff:	
+  1103 ;; *************** function _PowOff *****************
+  1104 ;; Defined at:
+  1105 ;;		line 256 in file "main.c"
+  1106 ;; Parameters:    Size  Location     Type
+  1107 ;;		None
+  1108 ;; Auto vars:     Size  Location     Type
+  1109 ;;		None
+  1110 ;; Return value:  Size  Location     Type
+  1111 ;;                  1    wreg      void 
+  1112 ;; Registers used:
+  1113 ;;		None
+  1114 ;; Tracked objects:
+  1115 ;;		On entry : 0/0
+  1116 ;;		On exit  : 0/0
+  1117 ;;		Unchanged: 0/0
+  1118 ;; Data sizes:     COMMON   BANK0
+  1119 ;;      Params:         0       0
+  1120 ;;      Locals:         0       0
+  1121 ;;      Temps:          0       0
+  1122 ;;      Totals:         0       0
+  1123 ;;Total ram usage:        0 bytes
+  1124 ;; Hardware stack levels used:    1
+  1125 ;; Hardware stack levels required when called:    1
+  1126 ;; This function calls:
+  1127 ;;		Nothing
+  1128 ;; This function is called by:
+  1129 ;;		_ScanKey
+  1130 ;; This function uses a non-reentrant model
+  1131 ;;
+  1132                           ;psect for function _PowOff
+  1133                           
+  1134  018A                     l1210:	
+  1135                           
+  1136                           ;incstack = 0
+  1137                           ; Regs used in _PowOff: []
+  1138                           ;main.c: 259: TRISB |= 0x01 << 2;
+  1139  018A  1546               	bsf	70,2	;volatile
+  1140                           
+  1141                           ;main.c: 260: PHCON |= 0x01 << 2;
+  1142  018B  150D               	bsf	13,2	;volatile
+  1143  018C  0008               	return
+  1144  018D                     __end_of_PowOff:	
+  1145                           
+  1146                           	psect	text7
+  1147  0152                     __ptext7:	
+  1148  0152                     _MotoSwitch:	
+  1149 ;; *************** function _MotoSwitch *****************
+  1150 ;; Defined at:
+  1151 ;;		line 202 in file "main.c"
+  1152 ;; Parameters:    Size  Location     Type
+  1153 ;;		None
+  1154 ;; Auto vars:     Size  Location     Type
+  1155 ;;		None
+  1156 ;; Return value:  Size  Location     Type
+  1157 ;;                  1    wreg      void 
+  1158 ;; Registers used:
+  1159 ;;		wreg, status,2, status,0
+  1160 ;; Tracked objects:
+  1161 ;;		On entry : 0/0
+  1162 ;;		On exit  : 0/0
+  1163 ;;		Unchanged: 0/0
+  1164 ;; Data sizes:     COMMON   BANK0
+  1165 ;;      Params:         0       0
+  1166 ;;      Locals:         0       0
+  1167 ;;      Temps:          0       0
+  1168 ;;      Totals:         0       0
+  1169 ;;Total ram usage:        0 bytes
+  1170 ;; Hardware stack levels used:    1
+  1171 ;; Hardware stack levels required when called:    1
+  1172 ;; This function calls:
+  1173 ;;		Nothing
+  1174 ;; This function is called by:
+  1175 ;;		_ScanKey
+  1176 ;; This function uses a non-reentrant model
+  1177 ;;
+  1178                           ;psect for function _MotoSwitch
+  1179                           
+  1180                           
+  1181                           ;main.c: 204: IsMotor = !IsMotor;
+  1182                           ;incstack = 0
+  1183                           ; Regs used in _MotoSwitch: [wreg+status,2+status,0]
+  1184  0152  081D               	movf	_IsMotor,w	;volatile
+  1185  0153  1D03               	btfss	3,2
+  1186  0154  2957               	goto	u430
+  1187  0155  3001               	movlw	1
+  1188  0156  2958               	goto	u440
+  1189  0157                     u430:	
+  1190  0157  3000               	movlw	0
+  1191  0158                     u440:	
+  1192  0158  009D               	movwf	_IsMotor	;volatile
+  1193  0159  0008               	return
+  1194  015A                     __end_of_MotoSwitch:	
+  1195                           
+  1196                           	psect	text8
+  1197  015A                     __ptext8:	
+  1198  015A                     _LedSwitch:	
+  1199 ;; *************** function _LedSwitch *****************
+  1200 ;; Defined at:
+  1201 ;;		line 172 in file "main.c"
+  1202 ;; Parameters:    Size  Location     Type
+  1203 ;;		None
+  1204 ;; Auto vars:     Size  Location     Type
+  1205 ;;		None
+  1206 ;; Return value:  Size  Location     Type
+  1207 ;;                  1    wreg      void 
+  1208 ;; Registers used:
+  1209 ;;		wreg, status,2, status,0
+  1210 ;; Tracked objects:
+  1211 ;;		On entry : 0/0
+  1212 ;;		On exit  : 0/0
+  1213 ;;		Unchanged: 0/0
+  1214 ;; Data sizes:     COMMON   BANK0
+  1215 ;;      Params:         0       0
+  1216 ;;      Locals:         0       0
+  1217 ;;      Temps:          0       0
+  1218 ;;      Totals:         0       0
+  1219 ;;Total ram usage:        0 bytes
+  1220 ;; Hardware stack levels used:    1
+  1221 ;; Hardware stack levels required when called:    1
+  1222 ;; This function calls:
+  1223 ;;		Nothing
+  1224 ;; This function is called by:
+  1225 ;;		_ScanKey
+  1226 ;; This function uses a non-reentrant model
+  1227 ;;
+  1228                           ;psect for function _LedSwitch
+  1229                           
+  1230                           
+  1231                           ;main.c: 175: IsLight = !IsLight;
+  1232                           ;incstack = 0
+  1233                           ; Regs used in _LedSwitch: [wreg+status,2+status,0]
+  1234  015A  081E               	movf	_IsLight,w	;volatile
+  1235  015B  1D03               	btfss	3,2
+  1236  015C  295F               	goto	u410
+  1237  015D  3001               	movlw	1
+  1238  015E  2960               	goto	u420
+  1239  015F                     u410:	
+  1240  015F  3000               	movlw	0
+  1241  0160                     u420:	
+  1242  0160  009E               	movwf	_IsLight	;volatile
+  1243  0161  0008               	return
+  1244  0162                     __end_of_LedSwitch:	
+  1245                           
+  1246                           	psect	text9
+  1247  017E                     __ptext9:	
+  1248  017E                     _MotoDisplay:	
+  1249 ;; *************** function _MotoDisplay *****************
+  1250 ;; Defined at:
+  1251 ;;		line 219 in file "main.c"
+  1252 ;; Parameters:    Size  Location     Type
+  1253 ;;		None
+  1254 ;; Auto vars:     Size  Location     Type
+  1255 ;;		None
+  1256 ;; Return value:  Size  Location     Type
+  1257 ;;                  1    wreg      void 
+  1258 ;; Registers used:
+  1259 ;;		wreg, status,2, status,0, pclath, cstack
+  1260 ;; Tracked objects:
+  1261 ;;		On entry : 0/0
+  1262 ;;		On exit  : 0/0
+  1263 ;;		Unchanged: 0/0
+  1264 ;; Data sizes:     COMMON   BANK0
+  1265 ;;      Params:         0       0
+  1266 ;;      Locals:         0       0
+  1267 ;;      Temps:          0       0
+  1268 ;;      Totals:         0       0
+  1269 ;;Total ram usage:        0 bytes
+  1270 ;; Hardware stack levels used:    1
+  1271 ;; Hardware stack levels required when called:    2
+  1272 ;; This function calls:
+  1273 ;;		_MotoOff
+  1274 ;;		_MotoOn
+  1275 ;; This function is called by:
+  1276 ;;		_main
+  1277 ;; This function uses a non-reentrant model
+  1278 ;;
+  1279                           ;psect for function _MotoDisplay
+  1280                           
+  1281                           
+  1282                           ;main.c: 221: if (IsMotor == 1)
+  1283                           ;incstack = 0
+  1284                           ; Regs used in _MotoDisplay: [wreg+status,2+status,0+pclath+cstack]
+  1285  017E  0B1D               	decfsz	_IsMotor,w	;volatile
+  1286  017F  2981               	goto	l1246
+  1287                           
+  1288                           ;main.c: 222: {
+  1289                           ;main.c: 223: MotoOn();
+  1290  0180  298D               	ljmp	l1198
+  1291  0181                     l1246:	
+  1292                           
+  1293                           ;main.c: 224: }
+  1294                           ;main.c: 225: else
+  1295                           ;main.c: 226: {
+  1296                           ;main.c: 227: MotoOff();
+  1297  0181  298F               	ljmp	l1200
+  1298  0182                     __end_of_MotoDisplay:	
+  1299                           
+  1300                           	psect	text10
+  1301  018D                     __ptext10:	
+  1302  018D                     _MotoOn:	
+  1303 ;; *************** function _MotoOn *****************
+  1304 ;; Defined at:
+  1305 ;;		line 207 in file "main.c"
+  1306 ;; Parameters:    Size  Location     Type
+  1307 ;;		None
+  1308 ;; Auto vars:     Size  Location     Type
+  1309 ;;		None
+  1310 ;; Return value:  Size  Location     Type
+  1311 ;;                  1    wreg      void 
+  1312 ;; Registers used:
+  1313 ;;		None
+  1314 ;; Tracked objects:
+  1315 ;;		On entry : 0/0
+  1316 ;;		On exit  : 0/0
+  1317 ;;		Unchanged: 0/0
+  1318 ;; Data sizes:     COMMON   BANK0
+  1319 ;;      Params:         0       0
+  1320 ;;      Locals:         0       0
+  1321 ;;      Temps:          0       0
+  1322 ;;      Totals:         0       0
+  1323 ;;Total ram usage:        0 bytes
+  1324 ;; Hardware stack levels used:    1
+  1325 ;; Hardware stack levels required when called:    1
+  1326 ;; This function calls:
+  1327 ;;		Nothing
+  1328 ;; This function is called by:
+  1329 ;;		_MotoDisplay
+  1330 ;; This function uses a non-reentrant model
+  1331 ;;
+  1332                           ;psect for function _MotoOn
+  1333                           
+  1334  018D                     l1198:	
+  1335                           
+  1336                           ;incstack = 0
+  1337                           ; Regs used in _MotoOn: []
+  1338                           ;main.c: 209: PORTB1 = 0;
+  1339  018D  1086               	bcf	6,1	;volatile
+  1340  018E  0008               	return
+  1341  018F                     __end_of_MotoOn:	
+  1342                           
+  1343                           	psect	text11
+  1344  018F                     __ptext11:	
+  1345  018F                     _MotoOff:	
+  1346 ;; *************** function _MotoOff *****************
+  1347 ;; Defined at:
+  1348 ;;		line 213 in file "main.c"
+  1349 ;; Parameters:    Size  Location     Type
+  1350 ;;		None
+  1351 ;; Auto vars:     Size  Location     Type
+  1352 ;;		None
+  1353 ;; Return value:  Size  Location     Type
+  1354 ;;                  1    wreg      void 
+  1355 ;; Registers used:
+  1356 ;;		None
+  1357 ;; Tracked objects:
+  1358 ;;		On entry : 0/0
+  1359 ;;		On exit  : 0/0
+  1360 ;;		Unchanged: 0/0
+  1361 ;; Data sizes:     COMMON   BANK0
+  1362 ;;      Params:         0       0
+  1363 ;;      Locals:         0       0
+  1364 ;;      Temps:          0       0
+  1365 ;;      Totals:         0       0
+  1366 ;;Total ram usage:        0 bytes
+  1367 ;; Hardware stack levels used:    1
+  1368 ;; Hardware stack levels required when called:    1
+  1369 ;; This function calls:
+  1370 ;;		Nothing
+  1371 ;; This function is called by:
+  1372 ;;		_MotoDisplay
+  1373 ;; This function uses a non-reentrant model
+  1374 ;;
+  1375                           ;psect for function _MotoOff
+  1376                           
+  1377  018F                     l1200:	
+  1378                           
+  1379                           ;incstack = 0
+  1380                           ; Regs used in _MotoOff: []
+  1381                           ;main.c: 215: PORTB1 = 1;
+  1382  018F  1486               	bsf	6,1	;volatile
+  1383  0190  0008               	return
+  1384  0191                     __end_of_MotoOff:	
+  1385                           
+  1386                           	psect	text12
+  1387  0182                     __ptext12:	
+  1388  0182                     _LedDisplay:	
+  1389 ;; *************** function _LedDisplay *****************
+  1390 ;; Defined at:
+  1391 ;;		line 178 in file "main.c"
+  1392 ;; Parameters:    Size  Location     Type
+  1393 ;;		None
+  1394 ;; Auto vars:     Size  Location     Type
+  1395 ;;		None
+  1396 ;; Return value:  Size  Location     Type
+  1397 ;;                  1    wreg      void 
+  1398 ;; Registers used:
+  1399 ;;		wreg, status,2, status,0, pclath, cstack
+  1400 ;; Tracked objects:
+  1401 ;;		On entry : 0/0
+  1402 ;;		On exit  : 0/0
+  1403 ;;		Unchanged: 0/0
+  1404 ;; Data sizes:     COMMON   BANK0
+  1405 ;;      Params:         0       0
+  1406 ;;      Locals:         0       0
+  1407 ;;      Temps:          0       0
+  1408 ;;      Totals:         0       0
+  1409 ;;Total ram usage:        0 bytes
+  1410 ;; Hardware stack levels used:    1
+  1411 ;; Hardware stack levels required when called:    2
+  1412 ;; This function calls:
+  1413 ;;		_LedOff
+  1414 ;;		_LedOn
+  1415 ;; This function is called by:
+  1416 ;;		_main
+  1417 ;; This function uses a non-reentrant model
+  1418 ;;
+  1419                           ;psect for function _LedDisplay
+  1420                           
+  1421                           
+  1422                           ;main.c: 180: if (IsLight == 1)
+  1423                           ;incstack = 0
+  1424                           ; Regs used in _LedDisplay: [wreg+status,2+status,0+pclath+cstack]
+  1425  0182  0B1E               	decfsz	_IsLight,w	;volatile
+  1426  0183  2985               	goto	l1240
+  1427                           
+  1428                           ;main.c: 181: {
+  1429                           ;main.c: 182: LedOn();
+  1430  0184  2991               	ljmp	l1192
+  1431  0185                     l1240:	
+  1432                           
+  1433                           ;main.c: 183: }
+  1434                           ;main.c: 184: else
+  1435                           ;main.c: 185: {
+  1436                           ;main.c: 186: LedOff();
+  1437  0185  2993               	ljmp	l1194
+  1438  0186                     __end_of_LedDisplay:	
+  1439                           
+  1440                           	psect	text13
+  1441  0191                     __ptext13:	
+  1442  0191                     _LedOn:	
+  1443 ;; *************** function _LedOn *****************
+  1444 ;; Defined at:
+  1445 ;;		line 190 in file "main.c"
+  1446 ;; Parameters:    Size  Location     Type
+  1447 ;;		None
+  1448 ;; Auto vars:     Size  Location     Type
+  1449 ;;		None
+  1450 ;; Return value:  Size  Location     Type
+  1451 ;;                  1    wreg      void 
+  1452 ;; Registers used:
+  1453 ;;		None
+  1454 ;; Tracked objects:
+  1455 ;;		On entry : 0/0
+  1456 ;;		On exit  : 0/0
+  1457 ;;		Unchanged: 0/0
+  1458 ;; Data sizes:     COMMON   BANK0
+  1459 ;;      Params:         0       0
+  1460 ;;      Locals:         0       0
+  1461 ;;      Temps:          0       0
+  1462 ;;      Totals:         0       0
+  1463 ;;Total ram usage:        0 bytes
+  1464 ;; Hardware stack levels used:    1
+  1465 ;; Hardware stack levels required when called:    1
+  1466 ;; This function calls:
+  1467 ;;		Nothing
+  1468 ;; This function is called by:
+  1469 ;;		_LedDisplay
+  1470 ;; This function uses a non-reentrant model
+  1471 ;;
+  1472                           ;psect for function _LedOn
+  1473                           
+  1474  0191                     l1192:	
+  1475                           
+  1476                           ;incstack = 0
+  1477                           ; Regs used in _LedOn: []
+  1478                           ;main.c: 192: PORTB0 = 0;
+  1479  0191  1006               	bcf	6,0	;volatile
+  1480  0192  0008               	return
+  1481  0193                     __end_of_LedOn:	
+  1482                           
+  1483                           	psect	text14
+  1484  0193                     __ptext14:	
+  1485  0193                     _LedOff:	
+  1486 ;; *************** function _LedOff *****************
+  1487 ;; Defined at:
+  1488 ;;		line 196 in file "main.c"
+  1489 ;; Parameters:    Size  Location     Type
+  1490 ;;		None
+  1491 ;; Auto vars:     Size  Location     Type
+  1492 ;;		None
+  1493 ;; Return value:  Size  Location     Type
+  1494 ;;                  1    wreg      void 
+  1495 ;; Registers used:
+  1496 ;;		None
+  1497 ;; Tracked objects:
+  1498 ;;		On entry : 0/0
+  1499 ;;		On exit  : 0/0
+  1500 ;;		Unchanged: 0/0
+  1501 ;; Data sizes:     COMMON   BANK0
+  1502 ;;      Params:         0       0
+  1503 ;;      Locals:         0       0
+  1504 ;;      Temps:          0       0
+  1505 ;;      Totals:         0       0
+  1506 ;;Total ram usage:        0 bytes
+  1507 ;; Hardware stack levels used:    1
+  1508 ;; Hardware stack levels required when called:    1
+  1509 ;; This function calls:
+  1510 ;;		Nothing
+  1511 ;; This function is called by:
+  1512 ;;		_LedDisplay
+  1513 ;; This function uses a non-reentrant model
+  1514 ;;
+  1515                           ;psect for function _LedOff
+  1516                           
+  1517  0193                     l1194:	
+  1518                           
+  1519                           ;incstack = 0
+  1520                           ; Regs used in _LedOff: []
+  1521                           ;main.c: 198: PORTB0 = 1;
+  1522  0193  1406               	bsf	6,0	;volatile
+  1523  0194  0008               	return
+  1524  0195                     __end_of_LedOff:	
+  1525                           
+  1526                           	psect	text15
+  1527  0162                     __ptext15:	
+  1528  0162                     _InitRam:	
+  1529 ;; *************** function _InitRam *****************
+  1530 ;; Defined at:
+  1531 ;;		line 161 in file "main.c"
+  1532 ;; Parameters:    Size  Location     Type
+  1533 ;;		None
+  1534 ;; Auto vars:     Size  Location     Type
+  1535 ;;		None
+  1536 ;; Return value:  Size  Location     Type
+  1537 ;;                  1    wreg      void 
+  1538 ;; Registers used:
+  1539 ;;		status,2
+  1540 ;; Tracked objects:
+  1541 ;;		On entry : 0/0
+  1542 ;;		On exit  : 0/0
+  1543 ;;		Unchanged: 0/0
+  1544 ;; Data sizes:     COMMON   BANK0
+  1545 ;;      Params:         0       0
+  1546 ;;      Locals:         0       0
+  1547 ;;      Temps:          0       0
+  1548 ;;      Totals:         0       0
+  1549 ;;Total ram usage:        0 bytes
+  1550 ;; Hardware stack levels used:    1
+  1551 ;; Hardware stack levels required when called:    1
+  1552 ;; This function calls:
+  1553 ;;		Nothing
+  1554 ;; This function is called by:
+  1555 ;;		_main
+  1556 ;; This function uses a non-reentrant model
+  1557 ;;
+  1558                           ;psect for function _InitRam
+  1559                           
+  1560                           
+  1561                           ;main.c: 163: BIT_TIMER_10MS = 0;
+  1562                           ;incstack = 0
+  1563                           ; Regs used in _InitRam: [status,2]
+  1564  0162  019F               	clrf	_BIT_TIMER_10MS	;volatile
+  1565                           
+  1566                           ;main.c: 164: IsLight = 0;
+  1567  0163  019E               	clrf	_IsLight	;volatile
+  1568                           
+  1569                           ;main.c: 165: IsMotor = 0;
+  1570  0164  019D               	clrf	_IsMotor	;volatile
+  1571                           
+  1572                           ;main.c: 167: SleepCount = 0;
+  1573  0165  0196               	clrf	_SleepCount	;volatile
+  1574  0166  0197               	clrf	_SleepCount+1	;volatile
+  1575                           
+  1576                           ;main.c: 168: flag_is_blue_tooth_open = 0;
+  1577  0167  019C               	clrf	_flag_is_blue_tooth_open	;volatile
+  1578                           
+  1579                           ;main.c: 169: flag_is_device_open = 0;
+  1580  0168  019B               	clrf	_flag_is_device_open	;volatile
+  1581  0169  0008               	return
+  1582  016A                     __end_of_InitRam:	
+  1583                           
+  1584                           	psect	text16
+  1585  00B5                     __ptext16:	
+  1586  00B5                     _CountdownDisplay:	
+  1587 ;; *************** function _CountdownDisplay *****************
+  1588 ;; Defined at:
+  1589 ;;		line 263 in file "main.c"
+  1590 ;; Parameters:    Size  Location     Type
+  1591 ;;		None
+  1592 ;; Auto vars:     Size  Location     Type
+  1593 ;;		None
+  1594 ;; Return value:  Size  Location     Type
+  1595 ;;                  1    wreg      void 
+  1596 ;; Registers used:
+  1597 ;;		wreg, status,2, status,0, pclath, cstack
+  1598 ;; Tracked objects:
+  1599 ;;		On entry : 0/0
+  1600 ;;		On exit  : 0/0
+  1601 ;;		Unchanged: 0/0
+  1602 ;; Data sizes:     COMMON   BANK0
+  1603 ;;      Params:         0       0
+  1604 ;;      Locals:         0       0
+  1605 ;;      Temps:          0       0
+  1606 ;;      Totals:         0       0
+  1607 ;;Total ram usage:        0 bytes
+  1608 ;; Hardware stack levels used:    1
+  1609 ;; Hardware stack levels required when called:    4
+  1610 ;; This function calls:
+  1611 ;;		_bt_off
+  1612 ;; This function is called by:
+  1613 ;;		_main
+  1614 ;; This function uses a non-reentrant model
+  1615 ;;
+  1616                           ;psect for function _CountdownDisplay
+  1617                           
+  1618                           
+  1619                           ;main.c: 267: if (flag_is_device_open)
+  1620                           ;incstack = 0
+  1621                           ; Regs used in _CountdownDisplay: [wreg+status,2+status,0+pclath+cstack]
+  1622  00B5  081B               	movf	_flag_is_device_open,w	;volatile
+  1623  00B6  1903               	btfsc	3,2
+  1624  00B7  28DA               	goto	l425
+  1625                           
+  1626                           ;main.c: 268: {
+  1627                           ;main.c: 270: power_off_cnt++;
+  1628  00B8  0A90               	incf	_power_off_cnt,f	;volatile
+  1629  00B9  1903               	btfsc	3,2
+  1630  00BA  0A91               	incf	_power_off_cnt+1,f	;volatile
+  1631  00BB  1903               	btfsc	3,2
+  1632  00BC  0A92               	incf	_power_off_cnt+2,f	;volatile
+  1633  00BD  1903               	btfsc	3,2
+  1634  00BE  0A93               	incf	_power_off_cnt+3,f	;volatile
+  1635                           
+  1636                           ;main.c: 286: if (power_off_cnt >= (u32)113042)
+  1637  00BF  0813               	movf	_power_off_cnt+3,w	;volatile
+  1638  00C0  1D03               	btfss	3,2
+  1639  00C1  28CE               	goto	l1254
+  1640  00C2  3001               	movlw	1
+  1641  00C3  0212               	subwf	_power_off_cnt+2,w	;volatile
+  1642  00C4  1D03               	btfss	3,2
+  1643  00C5  28CC               	goto	u493
+  1644  00C6  30B9               	movlw	185
+  1645  00C7  0211               	subwf	_power_off_cnt+1,w	;volatile
+  1646  00C8  1D03               	btfss	3,2
+  1647  00C9  28CC               	goto	u493
+  1648  00CA  3092               	movlw	146
+  1649  00CB  0210               	subwf	_power_off_cnt,w	;volatile
+  1650  00CC                     u493:	
+  1651  00CC  1C03               	btfss	3,0
+  1652  00CD  0008               	return
+  1653  00CE                     l1254:	
+  1654                           
+  1655                           ;main.c: 291: {
+  1656                           ;main.c: 292: power_off_cnt = 0;
+  1657  00CE  0190               	clrf	_power_off_cnt	;volatile
+  1658  00CF  0191               	clrf	_power_off_cnt+1	;volatile
+  1659  00D0  0192               	clrf	_power_off_cnt+2	;volatile
+  1660  00D1  0193               	clrf	_power_off_cnt+3	;volatile
+  1661                           
+  1662                           ;main.c: 295: PORTB0 = 1;
+  1663  00D2  1406               	bsf	6,0	;volatile
+  1664                           
+  1665                           ;main.c: 296: PORTB1 = 1;
+  1666  00D3  1486               	bsf	6,1	;volatile
+  1667                           
+  1668                           ;main.c: 297: IsLight = 0;
+  1669  00D4  019E               	clrf	_IsLight	;volatile
+  1670                           
+  1671                           ;main.c: 298: IsMotor = 0;
+  1672  00D5  019D               	clrf	_IsMotor	;volatile
+  1673                           
+  1674                           ;main.c: 299: bt_off();
+  1675  00D6  2149               	fcall	_bt_off
+  1676                           
+  1677                           ;main.c: 300: flag_is_blue_tooth_open = 0;
+  1678  00D7  019C               	clrf	_flag_is_blue_tooth_open	;volatile
+  1679                           
+  1680                           ;main.c: 301: flag_is_device_open = 0;
+  1681  00D8  019B               	clrf	_flag_is_device_open	;volatile
+  1682  00D9  0008               	return
+  1683  00DA                     l425:	
+  1684                           
+  1685                           ;main.c: 304: else
+  1686                           ;main.c: 305: {
+  1687                           ;main.c: 307: power_off_cnt = 0;
+  1688  00DA  0190               	clrf	_power_off_cnt	;volatile
+  1689  00DB  0191               	clrf	_power_off_cnt+1	;volatile
+  1690  00DC  0192               	clrf	_power_off_cnt+2	;volatile
+  1691  00DD  0193               	clrf	_power_off_cnt+3	;volatile
+  1692  00DE  0008               	return
+  1693  00DF                     __end_of_CountdownDisplay:	
+  1694                           
+  1695                           	psect	text17
+  1696  007B                     __ptext17:	
+  1697  007B                     _CheckSleep:	
+  1698 ;; *************** function _CheckSleep *****************
+  1699 ;; Defined at:
+  1700 ;;		line 451 in file "main.c"
+  1701 ;; Parameters:    Size  Location     Type
+  1702 ;;		None
+  1703 ;; Auto vars:     Size  Location     Type
+  1704 ;;		None
+  1705 ;; Return value:  Size  Location     Type
+  1706 ;;                  1    wreg      void 
+  1707 ;; Registers used:
+  1708 ;;		wreg, status,2, status,0, pclath, cstack
+  1709 ;; Tracked objects:
+  1710 ;;		On entry : 0/0
+  1711 ;;		On exit  : 0/0
+  1712 ;;		Unchanged: 0/0
+  1713 ;; Data sizes:     COMMON   BANK0
+  1714 ;;      Params:         0       0
+  1715 ;;      Locals:         0       0
+  1716 ;;      Temps:          0       0
+  1717 ;;      Totals:         0       0
+  1718 ;;Total ram usage:        0 bytes
+  1719 ;; Hardware stack levels used:    1
+  1720 ;; Hardware stack levels required when called:    4
+  1721 ;; This function calls:
+  1722 ;;		_bt_off
+  1723 ;;		_user_init
+  1724 ;; This function is called by:
+  1725 ;;		_main
+  1726 ;; This function uses a non-reentrant model
+  1727 ;;
+  1728                           ;psect for function _CheckSleep
+  1729                           
+  1730                           
+  1731                           ;main.c: 454: if (flag_is_device_open)
+  1732                           ;incstack = 0
+  1733                           ; Regs used in _CheckSleep: [wreg+status,2+status,0+pclath+cstack]
+  1734  007B  081B               	movf	_flag_is_device_open,w	;volatile
+  1735  007C  1903               	btfsc	3,2
+  1736  007D  2881               	goto	l1348
+  1737  007E                     l1344:	
+  1738                           
+  1739                           ;main.c: 455: {
+  1740                           ;main.c: 457: SleepCount = 0;
+  1741  007E  0196               	clrf	_SleepCount	;volatile
+  1742  007F  0197               	clrf	_SleepCount+1	;volatile
+  1743  0080  0008               	return
+  1744  0081                     l1348:	
+  1745                           
+  1746                           ;main.c: 459: }
+  1747                           ;main.c: 461: if (SleepCount < 500)
+  1748  0081  3001               	movlw	1
+  1749  0082  0217               	subwf	_SleepCount+1,w	;volatile
+  1750  0083  30F4               	movlw	244
+  1751  0084  1903               	btfsc	3,2
+  1752  0085  0216               	subwf	_SleepCount,w	;volatile
+  1753  0086  1803               	btfsc	3,0
+  1754  0087  288C               	goto	l469
+  1755                           
+  1756                           ;main.c: 462: {
+  1757                           ;main.c: 463: SleepCount++;
+  1758  0088  0A96               	incf	_SleepCount,f	;volatile
+  1759  0089  1903               	btfsc	3,2
+  1760  008A  0A97               	incf	_SleepCount+1,f	;volatile
+  1761  008B  0008               	return
+  1762  008C                     l469:	
+  1763                           
+  1764                           ;main.c: 465: }
+  1765                           ;main.c: 485: PORTB0 = 1;
+  1766  008C  1406               	bsf	6,0	;volatile
+  1767                           
+  1768                           ;main.c: 486: PORTB1 = 1;
+  1769  008D  1486               	bsf	6,1	;volatile
+  1770                           
+  1771                           ;main.c: 488: TRISB |= (0x01 << 1);
+  1772  008E  14C6               	bsf	70,1	;volatile
+  1773                           
+  1774                           ;main.c: 489: TRISB |= (0x01 << 0);
+  1775  008F  1446               	bsf	70,0	;volatile
+  1776                           
+  1777                           ;main.c: 490: IsLight = 0;
+  1778  0090  019E               	clrf	_IsLight	;volatile
+  1779                           
+  1780                           ;main.c: 491: IsMotor = 0;
+  1781  0091  019D               	clrf	_IsMotor	;volatile
+  1782                           
+  1783                           ;main.c: 492: bt_off();
+  1784  0092  2149               	fcall	_bt_off
+  1785                           
+  1786                           ;main.c: 493: flag_is_blue_tooth_open = 0;
+  1787  0093  019C               	clrf	_flag_is_blue_tooth_open	;volatile
+  1788                           
+  1789                           ;main.c: 495: T1CON = 0;
+  1790  0094  01CC               	clrf	76	;volatile
+  1791                           
+  1792                           ;main.c: 496: PCON = 0;
+  1793  0095  0188               	clrf	8	;volatile
+  1794                           
+  1795                           ;main.c: 498: CMPCR = 0;
+  1796  0096  01D3               	clrf	83	;volatile
+  1797                           
+  1798                           ;main.c: 499: CMPEN = 0;
+  1799  0097  1008               	bcf	8,0	;volatile
+  1800                           
+  1801                           ;main.c: 502: WDTEN = 0;
+  1802  0098  13C1               	bcf	65,7	;volatile
+  1803                           
+  1804                           ;main.c: 503: T0IE = 0;
+  1805  0099  100E               	bcf	14,0	;volatile
+  1806                           
+  1807                           ;main.c: 505: INTECON = 0;
+  1808  009A  018E               	clrf	14	;volatile
+  1809                           
+  1810                           ;main.c: 506: TRISB |= (0x01 << 2);
+  1811  009B  1546               	bsf	70,2	;volatile
+  1812                           
+  1813                           ;main.c: 509: PDCON = 0xFF;
+  1814  009C  30FF               	movlw	255
+  1815  009D  008B               	movwf	11	;volatile
+  1816                           
+  1817                           ;main.c: 511: PHCON = 0XFF;
+  1818  009E  008D               	movwf	13	;volatile
+  1819                           
+  1820                           ;main.c: 513: PHCON &= ~((0x01 << 5) |
+  1821                           ;main.c: 514: (0x01 << 4));
+  1822  009F  30CF               	movlw	207
+  1823  00A0  058D               	andwf	13,f	;volatile
+  1824                           
+  1825                           ;main.c: 517: IOCB = 0X00;
+  1826  00A1  0189               	clrf	9	;volatile
+  1827                           
+  1828                           ;main.c: 518: IOCB |= (0x01 << 5) |
+  1829                           ;main.c: 519: (0x01 << 4) |
+  1830                           ;main.c: 520: (0x01 << 3);
+  1831  00A2  3038               	movlw	56
+  1832  00A3  0489               	iorwf	9,f	;volatile
+  1833                           
+  1834                           ;main.c: 526: PBIF = 0;
+  1835  00A4  120E               	bcf	14,4	;volatile
+  1836                           
+  1837                           ;main.c: 527: PBIE = 1;
+  1838  00A5  148E               	bsf	14,1	;volatile
+  1839                           
+  1840                           ;main.c: 528: GIE = 0;
+  1841  00A6  138E               	bcf	14,7	;volatile
+  1842  00A7  0063               	sleep	; ;# 
+  1843  00A8  0000               	nop	; ;# 
+  1844  00A9  0000               	nop	; ;# 
+  1845  00AA  0000               	nop	; ;# 
+  1846  00AB  0000               	nop	; ;# 
+  1847  00AC  0806               	movf	6,w	; ;# 
+  1848                           
+  1849                           ;main.c: 542: PBIE = 0;
+  1850  00AD  108E               	bcf	14,1	;volatile
+  1851                           
+  1852                           ;main.c: 543: IOCB = 0;
+  1853  00AE  0189               	clrf	9	;volatile
+  1854  00AF  0064               	clrwdt	; ;# 
+  1855                           
+  1856                           ;main.c: 548: WDTEN = 1;
+  1857  00B0  17C1               	bsf	65,7	;volatile
+  1858                           
+  1859                           ;main.c: 549: GIE = 1;
+  1860  00B1  178E               	bsf	14,7	;volatile
+  1861                           
+  1862                           ;main.c: 550: T0IE = 1;
+  1863  00B2  140E               	bsf	14,0	;volatile
+  1864                           
+  1865                           ;main.c: 552: user_init();
+  1866  00B3  2103               	fcall	_user_init
+  1867  00B4  287E               	goto	l1344
+  1868  00B5                     __end_of_CheckSleep:	
+  1869                           
+  1870                           	psect	text18
+  1871  0103                     __ptext18:	
+  1872  0103                     _user_init:	
+  1873 ;; *************** function _user_init *****************
+  1874 ;; Defined at:
+  1875 ;;		line 83 in file "main.c"
+  1876 ;; Parameters:    Size  Location     Type
+  1877 ;;		None
+  1878 ;; Auto vars:     Size  Location     Type
+  1879 ;;		None
+  1880 ;; Return value:  Size  Location     Type
+  1881 ;;                  1    wreg      void 
+  1882 ;; Registers used:
+  1883 ;;		wreg, status,2, status,0
+  1884 ;; Tracked objects:
+  1885 ;;		On entry : 0/0
+  1886 ;;		On exit  : 0/0
+  1887 ;;		Unchanged: 0/0
+  1888 ;; Data sizes:     COMMON   BANK0
+  1889 ;;      Params:         0       0
+  1890 ;;      Locals:         0       0
+  1891 ;;      Temps:          0       0
+  1892 ;;      Totals:         0       0
+  1893 ;;Total ram usage:        0 bytes
+  1894 ;; Hardware stack levels used:    1
+  1895 ;; Hardware stack levels required when called:    1
+  1896 ;; This function calls:
+  1897 ;;		Nothing
+  1898 ;; This function is called by:
+  1899 ;;		_CheckSleep
+  1900 ;;		_main
+  1901 ;; This function uses a non-reentrant model
+  1902 ;;
+  1903                           ;psect for function _user_init
+  1904                           
+  1905                           
+  1906                           ;main.c: 85: T1CR_AUXR = 0;
+  1907                           ;incstack = 0
+  1908                           ; Regs used in _user_init: [wreg+status,2+status,0]
+  1909  0103  01CB               	clrf	75	;volatile
+  1910                           
+  1911                           ;main.c: 87: PORTB = 0;
+  1912  0104  0186               	clrf	6	;volatile
+  1913                           
+  1914                           ;main.c: 92: TRISB = 0;
+  1915  0105  01C6               	clrf	70	;volatile
+  1916                           
+  1917                           ;main.c: 94: TRISB |= (0x01 << 5) |
+  1918                           ;main.c: 95: (0x01 << 4) |
+  1919                           ;main.c: 96: (0x01 << 3) |
+  1920                           ;main.c: 97: (0x01 << 2);
+  1921  0106  303C               	movlw	60
+  1922  0107  04C6               	iorwf	70,f	;volatile
+  1923                           
+  1924                           ;main.c: 101: PHCON = 0XFF;
+  1925  0108  30FF               	movlw	255
+  1926  0109  008D               	movwf	13	;volatile
+  1927                           
+  1928                           ;main.c: 103: PHCON &= ~((0x01 << 5) |
+  1929                           ;main.c: 104: (0x01 << 4) |
+  1930                           ;main.c: 105: (0x01 << 1) |
+  1931                           ;main.c: 106: (0x01 << 0));
+  1932  010A  30CC               	movlw	204
+  1933  010B  058D               	andwf	13,f	;volatile
+  1934                           
+  1935                           ;main.c: 111: PDCON = 0xFF;
+  1936  010C  30FF               	movlw	255
+  1937  010D  008B               	movwf	11	;volatile
+  1938                           
+  1939                           ;main.c: 114: PDCON &= ~(0x01 << 3);
+  1940  010E  118B               	bcf	11,3	;volatile
+  1941                           
+  1942                           ;main.c: 118: IOCB = 0X00;
+  1943  010F  0189               	clrf	9	;volatile
+  1944                           
+  1945                           ;main.c: 121: IOCB |= (0x01 << 5) |
+  1946                           ;main.c: 122: (0x01 << 4) |
+  1947                           ;main.c: 123: (0x01 << 3);
+  1948  0110  3038               	movlw	56
+  1949  0111  0489               	iorwf	9,f	;volatile
+  1950                           
+  1951                           ;main.c: 125: PBIE = 0;
+  1952  0112  108E               	bcf	14,1	;volatile
+  1953                           
+  1954                           ;main.c: 130: ODCON = 0;
+  1955  0113  018C               	clrf	12	;volatile
+  1956                           
+  1957                           ;main.c: 133: ODCON |= (0x01 << 1) |
+  1958                           ;main.c: 134: (0x01 << 0);
+  1959  0114  3003               	movlw	3
+  1960  0115  048C               	iorwf	12,f	;volatile
+  1961                           
+  1962                           ;main.c: 139: PORTB2 = 0;
+  1963  0116  1106               	bcf	6,2	;volatile
+  1964                           
+  1965                           ;main.c: 140: PORTB1 = 1;
+  1966  0117  1486               	bsf	6,1	;volatile
+  1967                           
+  1968                           ;main.c: 141: PORTB0 = 1;
+  1969  0118  1406               	bsf	6,0	;volatile
+  1970  0119  0008               	return
+  1971  011A                     __end_of_user_init:	
+  1972                           
+  1973                           	psect	text19
+  1974  0149                     __ptext19:	
+  1975  0149                     _bt_off:	
+  1976 ;; *************** function _bt_off *****************
+  1977 ;; Defined at:
+  1978 ;;		line 240 in file "main.c"
+  1979 ;; Parameters:    Size  Location     Type
+  1980 ;;		None
+  1981 ;; Auto vars:     Size  Location     Type
+  1982 ;;		None
+  1983 ;; Return value:  Size  Location     Type
+  1984 ;;                  1    wreg      void 
+  1985 ;; Registers used:
+  1986 ;;		wreg, status,2, status,0, pclath, cstack
+  1987 ;; Tracked objects:
+  1988 ;;		On entry : 0/0
+  1989 ;;		On exit  : 0/0
+  1990 ;;		Unchanged: 0/0
+  1991 ;; Data sizes:     COMMON   BANK0
+  1992 ;;      Params:         0       0
+  1993 ;;      Locals:         0       0
+  1994 ;;      Temps:          0       0
+  1995 ;;      Totals:         0       0
+  1996 ;;Total ram usage:        0 bytes
+  1997 ;; Hardware stack levels used:    1
+  1998 ;; Hardware stack levels required when called:    3
+  1999 ;; This function calls:
+  2000 ;;		_DelayMs
+  2001 ;; This function is called by:
+  2002 ;;		_CountdownDisplay
+  2003 ;;		_CheckSleep
+  2004 ;; This function uses a non-reentrant model
+  2005 ;;
+  2006                           ;psect for function _bt_off
+  2007                           
+  2008                           
+  2009                           ;main.c: 243: PHCON |= 0x01 << 2;
+  2010                           ;incstack = 0
+  2011                           ; Regs used in _bt_off: [wreg+status,2+status,0+pclath+cstack]
+  2012  0149  150D               	bsf	13,2	;volatile
+  2013                           
+  2014                           ;main.c: 244: TRISB &= ~(0x01 << 2);
+  2015  014A  1146               	bcf	70,2	;volatile
+  2016                           
+  2017                           ;main.c: 245: ODCON |= 0x01 << 2;
+  2018  014B  150C               	bsf	12,2	;volatile
+  2019                           
+  2020                           ;main.c: 246: PORTB2 = 0;
+  2021  014C  1106               	bcf	6,2	;volatile
+  2022                           
+  2023                           ;main.c: 253: DelayMs((u16)1000);
+  2024  014D  30E8               	movlw	232
+  2025  014E  00A5               	movwf	DelayMs@t
+  2026  014F  3003               	movlw	3
+  2027  0150  00A6               	movwf	DelayMs@t+1
+  2028  0151  2930               	ljmp	l1164
+  2029  0152                     __end_of_bt_off:	
+  2030                           
+  2031                           	psect	text20
+  2032  0130                     __ptext20:	
+  2033  0130                     _DelayMs:	
+  2034 ;; *************** function _DelayMs *****************
+  2035 ;; Defined at:
+  2036 ;;		line 72 in file "main.c"
+  2037 ;; Parameters:    Size  Location     Type
+  2038 ;;  t               2    3[BANK0 ] unsigned int 
+  2039 ;; Auto vars:     Size  Location     Type
+  2040 ;;		None
+  2041 ;; Return value:  Size  Location     Type
+  2042 ;;                  1    wreg      void 
+  2043 ;; Registers used:
+  2044 ;;		wreg, status,2, status,0, pclath, cstack
+  2045 ;; Tracked objects:
+  2046 ;;		On entry : 0/0
+  2047 ;;		On exit  : 0/0
+  2048 ;;		Unchanged: 0/0
+  2049 ;; Data sizes:     COMMON   BANK0
+  2050 ;;      Params:         0       2
+  2051 ;;      Locals:         0       0
+  2052 ;;      Temps:          0       0
+  2053 ;;      Totals:         0       2
+  2054 ;;Total ram usage:        2 bytes
+  2055 ;; Hardware stack levels used:    1
+  2056 ;; Hardware stack levels required when called:    2
+  2057 ;; This function calls:
+  2058 ;;		_DelayUs2x
+  2059 ;; This function is called by:
+  2060 ;;		_bt_off
+  2061 ;;		_main
+  2062 ;; This function uses a non-reentrant model
+  2063 ;;
+  2064                           ;psect for function _DelayMs
+  2065                           
+  2066  0130                     l1164:	
+  2067                           
+  2068                           ;main.c: 75: while (t--)
+  2069                           ;incstack = 0
+  2070                           ; Regs used in _DelayMs: [wreg+status,2+status,0+pclath+cstack]
+  2071  0130  3001               	movlw	1
+  2072  0131  02A5               	subwf	DelayMs@t,f
+  2073  0132  3000               	movlw	0
+  2074  0133  1C03               	btfss	3,0
+  2075  0134  03A6               	decf	DelayMs@t+1,f
+  2076  0135  02A6               	subwf	DelayMs@t+1,f
+  2077  0136  0F25               	incfsz	DelayMs@t,w
+  2078  0137  293B               	goto	l1162
+  2079  0138  0A26               	incf	DelayMs@t+1,w
+  2080  0139  1903               	btfsc	3,2
+  2081  013A  0008               	return
+  2082  013B                     l1162:	
+  2083                           
+  2084                           ;main.c: 76: {
+  2085                           ;main.c: 78: DelayUs2x(120);
+  2086  013B  3078               	movlw	120
+  2087  013C  2186               	fcall	_DelayUs2x
+  2088                           
+  2089                           ;main.c: 79: DelayUs2x(125);
+  2090  013D  307D               	movlw	125
+  2091  013E  2186               	fcall	_DelayUs2x
+  2092  013F  2930               	goto	l1164
+  2093  0140                     __end_of_DelayMs:	
+  2094                           
+  2095                           	psect	text21
+  2096  0186                     __ptext21:	
+  2097  0186                     _DelayUs2x:	
+  2098 ;; *************** function _DelayUs2x *****************
+  2099 ;; Defined at:
+  2100 ;;		line 62 in file "main.c"
+  2101 ;; Parameters:    Size  Location     Type
+  2102 ;;  t               1    wreg     unsigned char 
+  2103 ;; Auto vars:     Size  Location     Type
+  2104 ;;  t               1    2[BANK0 ] unsigned char 
+  2105 ;; Return value:  Size  Location     Type
+  2106 ;;                  1    wreg      void 
+  2107 ;; Registers used:
+  2108 ;;		wreg
+  2109 ;; Tracked objects:
+  2110 ;;		On entry : 0/0
+  2111 ;;		On exit  : 0/0
+  2112 ;;		Unchanged: 0/0
+  2113 ;; Data sizes:     COMMON   BANK0
+  2114 ;;      Params:         0       0
+  2115 ;;      Locals:         0       1
+  2116 ;;      Temps:          0       0
+  2117 ;;      Totals:         0       1
+  2118 ;;Total ram usage:        1 bytes
+  2119 ;; Hardware stack levels used:    1
+  2120 ;; Hardware stack levels required when called:    1
+  2121 ;; This function calls:
+  2122 ;;		Nothing
+  2123 ;; This function is called by:
+  2124 ;;		_DelayMs
+  2125 ;; This function uses a non-reentrant model
+  2126 ;;
+  2127                           ;psect for function _DelayUs2x
+  2128                           
+  2129                           
+  2130                           ;incstack = 0
+  2131                           ; Regs used in _DelayUs2x: [wreg]
+  2132                           ;DelayUs2x@t stored from wreg
+  2133  0186  00A4               	movwf	DelayUs2x@t
+  2134  0187                     l1158:	
+  2135                           
+  2136                           ;main.c: 64: while (--t)
+  2137  0187  0BA4               	decfsz	DelayUs2x@t,f
+  2138  0188  2987               	goto	l1158
+  2139  0189  0008               	return
+  2140  018A                     __end_of_DelayUs2x:	
+  2141                           
+  2142                           	psect	text22
+  2143  011A                     __ptext22:	
+  2144  011A                     _interrupt_handle:	
+  2145 ;; *************** function _interrupt_handle *****************
+  2146 ;; Defined at:
+  2147 ;;		line 427 in file "main.c"
+  2148 ;; Parameters:    Size  Location     Type
+  2149 ;;		None
+  2150 ;; Auto vars:     Size  Location     Type
+  2151 ;;		None
+  2152 ;; Return value:  Size  Location     Type
+  2153 ;;                  1    wreg      void 
+  2154 ;; Registers used:
+  2155 ;;		wreg, status,2, status,0
+  2156 ;; Tracked objects:
+  2157 ;;		On entry : 0/0
+  2158 ;;		On exit  : 0/0
+  2159 ;;		Unchanged: 0/0
+  2160 ;; Data sizes:     COMMON   BANK0
+  2161 ;;      Params:         0       0
+  2162 ;;      Locals:         0       0
+  2163 ;;      Temps:          0       2
+  2164 ;;      Totals:         0       2
+  2165 ;;Total ram usage:        2 bytes
+  2166 ;; Hardware stack levels used:    1
+  2167 ;; This function calls:
+  2168 ;;		Nothing
+  2169 ;; This function is called by:
+  2170 ;;		Interrupt level 1
+  2171 ;; This function uses a non-reentrant model
+  2172 ;;
+  2173                           ;psect for function _interrupt_handle
+  2174                           
+  2175                           
+  2176                           ;main.c: 429: if (PBIF)
+  2177  011A  1A0E               	btfsc	14,4	;volatile
+  2178                           
+  2179                           ;main.c: 430: {
+  2180                           ;main.c: 431: PBIF = 0;
+  2181  011B  120E               	bcf	14,4	;volatile
+  2182                           
+  2183                           ;main.c: 432: }
+  2184                           ;main.c: 434: if (T0IF)
+  2185  011C  1D8E               	btfss	14,3	;volatile
+  2186  011D  2921               	goto	i1l1412
+  2187                           
+  2188                           ;main.c: 435: {
+  2189                           ;main.c: 436: T0IF = 0;
+  2190  011E  118E               	bcf	14,3	;volatile
+  2191                           
+  2192                           ;main.c: 437: T0 = 255 - 200 + 1;
+  2193  011F  3038               	movlw	56
+  2194  0120  0081               	movwf	1	;volatile
+  2195  0121                     i1l1412:	
+  2196                           
+  2197                           ;main.c: 439: }
+  2198                           ;main.c: 441: g_ucTimer10msCount++;
+  2199  0121  0AA1               	incf	_g_ucTimer10msCount,f	;volatile
+  2200                           
+  2201                           ;main.c: 444: if (g_ucTimer10msCount >= (100))
+  2202  0122  3064               	movlw	100
+  2203  0123  0221               	subwf	_g_ucTimer10msCount,w	;volatile
+  2204  0124  1C03               	btfss	3,0
+  2205  0125  2929               	goto	i1l464
+  2206                           
+  2207                           ;main.c: 445: {
+  2208                           ;main.c: 446: g_ucTimer10msCount = 0;
+  2209  0126  01A1               	clrf	_g_ucTimer10msCount	;volatile
+  2210                           
+  2211                           ;main.c: 447: BIT_TIMER_10MS = 1;
+  2212  0127  3001               	movlw	1
+  2213  0128  009F               	movwf	_BIT_TIMER_10MS	;volatile
+  2214  0129                     i1l464:	
+  2215  0129  0823               	movf	??_interrupt_handle+1,w
+  2216  012A  008A               	movwf	10
+  2217  012B  0E22               	swapf	??_interrupt_handle^0,w
+  2218  012C  0083               	movwf	3
+  2219  012D  0EBE               	swapf	62,f
+  2220  012E  0E3E               	swapf	62,w
+  2221  012F  0009               	retfie
+  2222  0130                     __end_of_interrupt_handle:	
+  2223  003E                     btemp	set	62	;btemp
+  2224  003E                     wtemp0	set	62
+  2225                           
+  2226                           	psect	intentry
+  2227  0008                     __pintentry:	
+  2228  0008                     interrupt_function:	
+  2229                           ;incstack = 0
+  2230                           ; Regs used in _interrupt_handle: [wreg+status,2+status,0]
+  2231                           
+  2232  003E                     saved_w	set	62
+  2233  0008  1A83               	btfsc	3,5
+  2234  0009  280C               	goto	SAVE_BANK1
+  2235  000A  00BE               	movwf	62
+  2236  000B  280F               	goto	EXIT_BANK_SAVE
+  2237  000C                     SAVE_BANK1:	
+  2238  000C  1283               	bcf	3,5
+  2239  000D  00BE               	movwf	62
+  2240  000E  1683               	bsf	3,5
+  2241  000F                     EXIT_BANK_SAVE:	
+  2242  000F  0E03               	swapf	3,w
+  2243  0010  00A2               	movwf	??_interrupt_handle
+  2244  0011  080A               	movf	10,w
+  2245  0012  00A3               	movwf	??_interrupt_handle+1
+  2246  0013  291A               	ljmp	_interrupt_handle
+
+
+Data Sizes:
+    Strings     0
+    Constant    0
+    Data        0
+    BSS         18
+    Persistent  0
+    Stack       0
+
+Auto Spaces:
+    Space          Size  Autos    Used
+    COMMON            0      0       0
+    BANK0            46      5      23
+
+Pointer List with Targets:
+
+    None.
+
+Critical Paths under _main in COMMON
+
+    None.
+
+Critical Paths under _interrupt_handle in COMMON
+
+    None.
+
+Critical Paths under _main in BANK0
+
+    _main->_DelayMs
+    _bt_off->_DelayMs
+    _DelayMs->_DelayUs2x
+
+Critical Paths under _interrupt_handle in BANK0
+
+    None.
+
+Call Graph Tables:
+
+ ---------------------------------------------------------------------------------
+ (Depth) Function   	        Calls       Base Space   Used Autos Params    Refs
+ ---------------------------------------------------------------------------------
+ (0) _main                                                 0     0      0     390
+                         _CheckSleep
+                   _CountdownDisplay
+                            _DelayMs
+                            _InitRam
+                         _LedDisplay
+                        _MotoDisplay
+                            _ScanKey
+                             _inital
+                         _ramInitial
+                      _timer0_config
+                          _user_init
+ ---------------------------------------------------------------------------------
+ (1) _timer0_config                                        0     0      0       0
+ ---------------------------------------------------------------------------------
+ (1) _ramInitial                                           0     0      0       0
+ ---------------------------------------------------------------------------------
+ (1) _inital                                               0     0      0       0
+ ---------------------------------------------------------------------------------
+ (1) _ScanKey                                              0     0      0       0
+                          _LedSwitch
+                         _MotoSwitch
+                             _PowOff
+                              _PowOn
+ ---------------------------------------------------------------------------------
+ (2) _PowOn                                                0     0      0       0
+ ---------------------------------------------------------------------------------
+ (2) _PowOff                                               0     0      0       0
+ ---------------------------------------------------------------------------------
+ (2) _MotoSwitch                                           0     0      0       0
+ ---------------------------------------------------------------------------------
+ (2) _LedSwitch                                            0     0      0       0
+ ---------------------------------------------------------------------------------
+ (1) _MotoDisplay                                          0     0      0       0
+                            _MotoOff
+                             _MotoOn
+ ---------------------------------------------------------------------------------
+ (2) _MotoOn                                               0     0      0       0
+ ---------------------------------------------------------------------------------
+ (2) _MotoOff                                              0     0      0       0
+ ---------------------------------------------------------------------------------
+ (1) _LedDisplay                                           0     0      0       0
+                             _LedOff
+                              _LedOn
+ ---------------------------------------------------------------------------------
+ (2) _LedOn                                                0     0      0       0
+ ---------------------------------------------------------------------------------
+ (2) _LedOff                                               0     0      0       0
+ ---------------------------------------------------------------------------------
+ (1) _InitRam                                              0     0      0       0
+ ---------------------------------------------------------------------------------
+ (1) _CountdownDisplay                                     0     0      0     130
+                             _bt_off
+ ---------------------------------------------------------------------------------
+ (1) _CheckSleep                                           0     0      0     130
+                             _bt_off
+                          _user_init
+ ---------------------------------------------------------------------------------
+ (1) _user_init                                            0     0      0       0
+ ---------------------------------------------------------------------------------
+ (2) _bt_off                                               0     0      0     130
+                            _DelayMs
+ ---------------------------------------------------------------------------------
+ (1) _DelayMs                                              2     0      2     130
+                                              3 BANK0      2     0      2
+                          _DelayUs2x
+ ---------------------------------------------------------------------------------
+ (2) _DelayUs2x                                            1     1      0      22
+                                              2 BANK0      1     1      0
+ ---------------------------------------------------------------------------------
+ Estimated maximum stack depth 2
+ ---------------------------------------------------------------------------------
+ (Depth) Function   	        Calls       Base Space   Used Autos Params    Refs
+ ---------------------------------------------------------------------------------
+ (5) _interrupt_handle                                     2     2      0       0
+                                              0 BANK0      2     2      0
+ ---------------------------------------------------------------------------------
+ Estimated maximum stack depth 5
+ ---------------------------------------------------------------------------------
+
+ Call Graph Graphs:
+
+ _main (ROOT)
+   _CheckSleep
+     _bt_off
+       _DelayMs
+         _DelayUs2x
+     _user_init
+   _CountdownDisplay
+     _bt_off
+       _DelayMs
+         _DelayUs2x
+   _DelayMs
+     _DelayUs2x
+   _InitRam
+   _LedDisplay
+     _LedOff
+     _LedOn
+   _MotoDisplay
+     _MotoOff
+     _MotoOn
+   _ScanKey
+     _LedSwitch
+     _MotoSwitch
+     _PowOff
+     _PowOn
+   _inital
+   _ramInitial
+   _timer0_config
+   _user_init
+
+ _interrupt_handle (ROOT)
+
+ Address spaces:
+Name               Size   Autos  Total    Cost      Usage
+BITCOMMON            0      0       0       0        0.0%
+NULL                 0      0       0       0        0.0%
+CODE                 0      0       0       0        0.0%
+BITSFR0              0      0       0       1        0.0%
+SFR0                 0      0       0       1        0.0%
+COMMON               0      0       0       1        0.0%
+STACK                0      0       0       2        0.0%
+BANK0               2E      5      17       3       50.0%
+ABS                  0      0      17       4        0.0%
+BITBANK0            2E      0       0       5        0.0%
+DATA                 0      0      17       6        0.0%
+
+
+Microchip Technology PIC Macro Assembler V1.45 build -152302408 
+Symbol Table                                                                                   Thu Nov 06 11:38:45 2025
+
+                        L1 003C                         _T0 0001                         _T1 004D  
+                      l425 00DA                        l433 001C                        l435 003D  
+                      l436 0035                        l438 0039                        l474 00EC  
+                      l469 008C                        _GIE 0077                        _BOR 025B  
+                      _FSR 0004                        u410 015F                        u420 0160  
+                      u430 0157                        _PS0 0208                        _PS1 0209  
+                      u440 0158                        _PS2 020A                        u493 00CC  
+                      _PSA 020B                        _POR 025C                 _CheckSleep 007B  
+                     l1200 018F                       l1210 018A                       l1202 0178  
+                     l1220 0142                       l1240 0185                       l1312 005A  
+                     l1162 013B                       l1322 0063                       l1306 0053  
+                     l1164 0130                       l1332 006F                       l1158 0187  
+                     l1254 00CE                       l1246 0181                       l1344 007E  
+                     l1192 0191                       l1328 006C                       l1440 00F4  
+                     l1194 0193                       l1338 0078                       l1274 0027  
+                     l1450 00FE                       l1348 0081                       l1276 002A  
+                     l1452 0101                       l1198 018D                       l1298 004C  
+                     _COEN 029C                       _T0CK 025F                       _T0IE 0070  
+                     _T0IF 0073                       _T0CS 020D                       _T1IE 0259  
+                     _T1IF 0258                       _T1EN 0267                       _T0SE 020C  
+                     _IOCB 0009                       _INDF 0000                       _PBIE 0071  
+                     _PBIF 0074                       _PCON 0008                       _TKEN 02A7  
+                     _PWMS 0052           _CountdownDisplay 00B5                       _main 00DF  
+                     btemp 003E                       start 0014            __end_of_DelayMs 0140  
+          __end_of_InitRam 016A            __end_of_ScanKey 007B                 _LedDisplay 0182  
+          __end_of_MotoOff 0191   __end_of_interrupt_handle 0130                      ?_main 0022  
+                    _T1CK0 0263                      _T1CK1 0264                      _CMPIE 029A  
+                    _DREN0 02B8                      _CMPEN 0040                      _CMPCR 0053  
+                    _DREN1 02B9                      _DREN2 02BA                      _DREN3 02BB  
+                    _DREN4 02BC                      _DREN5 02BD                      _DREN6 02C0  
+                    _DREN7 02C1                      _DREN8 02C2                      _BOREN 025A  
+                    _T1CON 004C                      _CPNIS 0298                      _CMPWK 029B  
+                    _T1PR0 0260                      _T1PR1 0261                      _T1PR2 0262  
+                    _ODCON 000C                      _PDCON 000B                      i1l464 0129  
+                    _PHCON 000D                      _TKCR0 0054                      _TKFS0 02A0  
+                    _TKFS1 02A1                      _TKFS2 02A2                      _TKCON 02A6  
+                    _PWM0E 0266                      _PWM1E 0290                      _PWM2E 0291  
+                    _PWM0P 004F                      _PWM1P 0050                      _PWM0S 0292  
+                    _PWM2P 0051                      _PWM1S 0293                      _PWM2S 0294  
+                    _PORTB 0006                      _WDTEN 020F                      _TRISB 0046  
+                    _LedOn 0191                      _PowOn 0178                      wtemp0 003E  
+          __initialization 0015               __end_of_main 0103         __size_of_DelayUs2x 0004  
+                   ??_main 0000                     ?_LedOn 0022                     ?_PowOn 0022  
+       __size_of_LedSwitch 0008              ??_MotoDisplay 0000                ?_CheckSleep 0022  
+                   _CMPDBC 02BE                     _CMPIES 0299                     _CPPIS0 029D  
+                   _CMPPOL 02BF                     _CPPIS1 029E                     _T1LOAD 004E  
+                   i1l1412 0121                     _INTEDG 020E                  ??_DelayMs 0000  
+                   _LSCSEL 0265                     _TKCHS0 02A4                     _TKCHS1 02A5  
+                   _TKCNT0 02B0                     _TKCNT1 02B1                     _TKCNT2 02B2  
+                   _TKCNT3 02B3                     _TKCNT4 02B4                     _TKCNT5 02B5  
+                   _TKCNT6 02B6                     _TKCNT7 02B7                     _TKCNT8 02A8  
+                   _TKCNT9 02A9                     _TKCNTH 0055                     _TKCNTL 0056  
+                   _PORTB0 0030                     _PORTB1 0031                     _PORTB2 0032  
+                   _PORTB3 0033                     _PORTB4 0034                     _PORTB5 0035  
+                   _OPTION 0041                     _RTCSEL 0295                     _TRISB0 0230  
+                   _TRISB1 0231                     _TRISB2 0232                     _TRISB3 0233  
+                   _TRISB4 0234                     _TRISB5 0235                  ??_InitRam 0000  
+                   _LedOff 0193                  ??_ScanKey 0000                 _SleepCount 0016  
+               _MotoSwitch 0152                  ??_MotoOff 0000                     _MotoOn 018D  
+                   _PowOff 018A                     _bt_off 0149                ?_LedDisplay 0022  
+                   _inital 0171                     _long_f 0019                     saved_w 003E  
+        __end_of_DelayUs2x 018A    __end_of__initialization 0015        __end_of_MotoDisplay 0182  
+            __end_of_LedOn 0193             __pcstackCOMMON 0000          __end_of_LedSwitch 0162  
+            __end_of_PowOn 017E        __size_of_CheckSleep 003A   __end_of_CountdownDisplay 00DF  
+                  ??_LedOn 0000      __end_of_timer0_config 0171                    ??_PowOn 0000  
+               __pbssBANK0 0010        __size_of_LedDisplay 0004                  SAVE_BANK1 000C  
+                  ?_LedOff 0022                ?_MotoSwitch 0022                    ?_MotoOn 0022  
+                  ?_PowOff 0022                 __pmaintext 00DF                 __pintentry 0008  
+                  ?_bt_off 0022         _g_ucTimer10msCount 0021                    ?_inital 0022  
+        ?_interrupt_handle 0022         ??_interrupt_handle 0022                    _T0_PDEN 025D  
+                  _INTECON 000E                    _TKCNT10 02AA                    _TKCNT11 02AB  
+                  _TKCNT12 02AC                    _TKCNT13 02AD                    _TKCNT14 02AE  
+                  _TKCNT15 02AF                    _RTCK_OK 025E                _MotoDisplay 017E  
+                  _PWM_OFF 0296    _flag_is_blue_tooth_open 001C         __size_of_user_init 0017  
+                  _DelayMs 0130                    _IsLight 001E                    _IsMotor 001D  
+                  _InitRam 0162                    _ScanKey 0017            __size_of_LedOff 0002  
+                  _MotoOff 018F            __size_of_MotoOn 0002             _BIT_TIMER_10MS 001F  
+          __size_of_PowOff 0003                 _ramInitial 0140            __size_of_bt_off 0009  
+          __size_of_inital 0007                    __ptext0 0000                    __ptext1 016A  
+                  __ptext2 0140                    __ptext3 0171                    __ptext4 0017  
+                  __ptext5 0178                    __ptext6 018A                    __ptext7 0152  
+                  __ptext8 015A                    __ptext9 017E                  _T1CR_AUXR 004B  
+                  _occupy0 0042                    _occupy1 0043                    _occupy2 0044  
+                  _occupy3 0045        __size_of_MotoSwitch 0008               ??_CheckSleep 0000  
+     end_of_initialization 0015               ??_LedDisplay 0000         __end_of_CheckSleep 00B5  
+        __end_of_user_init 011A         __end_of_LedDisplay 0186                  _DelayUs2x 0186  
+           __end_of_LedOff 0195                ?_ramInitial 0022             __end_of_MotoOn 018F  
+           __end_of_PowOff 018D                  _LedSwitch 015A             __end_of_bt_off 0152  
+           __end_of_inital 0178          ?_CountdownDisplay 0022         ??_CountdownDisplay 0000  
+      start_initialization 0015              EXIT_BANK_SAVE 000F                   ??_LedOff 0000  
+               ?_DelayUs2x 0022               ??_MotoSwitch 0000                   ??_MotoOn 0000  
+                 ??_PowOff 0000              _longpress_cnt 0014                   ??_bt_off 0000  
+                 ??_inital 0000                 ?_LedSwitch 0022                  ___latbits 0000  
+            __pcstackBANK0 0022         __end_of_MotoSwitch 015A               ?_MotoDisplay 0022  
+       _g_ucTimerWorkCount 0020        __size_of_ramInitial 0009  __size_of_interrupt_handle 0016  
+                 ?_DelayMs 0025                   ?_InitRam 0022                   ?_ScanKey 0022  
+                 ?_MotoOff 0022     __size_of_timer0_config 0007        _flag_is_device_open 001B  
+           __size_of_LedOn 0002             __size_of_PowOn 0006                _clink_event 001A  
+        interrupt_function 0008                   DelayMs@t 0025                ??_DelayUs2x 0000  
+              ??_LedSwitch 0000                  _user_init 0103              _timer0_config 016A  
+         __size_of_DelayMs 0010           __size_of_InitRam 0008           __size_of_ScanKey 0064  
+         __size_of_MotoOff 0002               ??_ramInitial 0000                 ?_user_init 0022  
+           ?_timer0_config 0022                   __ptext10 018D                   __ptext11 018F  
+                 __ptext20 0130                   __ptext12 0182                   __ptext21 0186  
+                 __ptext13 0191                   __ptext22 011A                   __ptext14 0193  
+                 __ptext15 0162                   __ptext16 00B5                   __ptext17 007B  
+                 __ptext18 0103                   __ptext19 0149           _interrupt_handle 011A  
+     __size_of_MotoDisplay 0004                   _holdOn_f 0018         __end_of_ramInitial 0149  
+__size_of_CountdownDisplay 002A              __size_of_main 0024              _Driv_Cap_Typ1 0057  
+            _Driv_Cap_Typ2 0058                 DelayUs2x@t 0024                   intlevel1 0000  
+          ??_timer0_config 0000                ??_user_init 0000              _power_off_cnt 0010  

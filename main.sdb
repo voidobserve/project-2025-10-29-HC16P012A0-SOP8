@@ -1,0 +1,440 @@
+[p PRO_MODE GLOBOPT AUTOSTATIC PIC14 PICREGULAR PICMID SPACEOPT ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16p012a0 ]
+[d frameptr 6 ]
+"62 D:\app\picc_compiler\sources\common\float.c
+[v ___ftpack __ftpack `(f  1 e 3 0 ]
+"86 D:\app\picc_compiler\sources\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 3 0 ]
+"35 D:\A_WorkSt\Aworkst\99-“‘Õ˘œÓƒø\Y--”¢÷ﬁ\2025-10-29-”¢÷ﬁ-HC16P012A0-SOP8\code\project-2025-10-29-HC16P012A0-SOP8\main.c
+[v _inital inital `(v  1 e 1 0 ]
+"47
+[v _ramInitial ramInitial `(v  1 e 1 0 ]
+"62
+[v _DelayUs2x DelayUs2x `(v  1 e 1 0 ]
+"72
+[v _DelayMs DelayMs `(v  1 e 1 0 ]
+"83
+[v _user_init user_init `(v  1 e 1 0 ]
+"144
+[v _timer0_config timer0_config `(v  1 e 1 0 ]
+"161
+[v _InitRam InitRam `(v  1 e 1 0 ]
+"172
+[v _LedSwitch LedSwitch `(v  1 e 1 0 ]
+"178
+[v _LedDisplay LedDisplay `(v  1 e 1 0 ]
+"190
+[v _LedOn LedOn `(v  1 e 1 0 ]
+"196
+[v _LedOff LedOff `(v  1 e 1 0 ]
+"202
+[v _MotoSwitch MotoSwitch `(v  1 e 1 0 ]
+"207
+[v _MotoOn MotoOn `(v  1 e 1 0 ]
+"213
+[v _MotoOff MotoOff `(v  1 e 1 0 ]
+"219
+[v _MotoDisplay MotoDisplay `(v  1 e 1 0 ]
+"230
+[v _PowOn PowOn `(v  1 e 1 0 ]
+"240
+[v _bt_off bt_off `(v  1 e 1 0 ]
+"256
+[v _PowOff PowOff `(v  1 e 1 0 ]
+"263
+[v _CountdownDisplay CountdownDisplay `(v  1 e 1 0 ]
+"310
+[v _ScanKey ScanKey `(v  1 e 1 0 ]
+"427
+[v _interrupt_handle interrupt_handle `II(v  1 e 1 0 ]
+"451
+[v _CheckSleep CheckSleep `(v  1 e 1 0 ]
+"556
+[v _main main `(v  1 e 1 0 ]
+"12 D:\app\picc_compiler\include\HC16P012A0.h
+[v _INDF INDF `VEuc  1 e 1 @0 ]
+"13
+[v _T0 T0 `VEuc  1 e 1 @1 ]
+"16
+[v _FSR FSR `VEuc  1 e 1 @4 ]
+"17
+[v _PORTB PORTB `VEuc  1 e 1 @6 ]
+"19
+[v _PCON PCON `VEuc  1 e 1 @8 ]
+"20
+[v _IOCB IOCB `VEuc  1 e 1 @9 ]
+"22
+[v _PDCON PDCON `VEuc  1 e 1 @11 ]
+"23
+[v _ODCON ODCON `VEuc  1 e 1 @12 ]
+"24
+[v _PHCON PHCON `VEuc  1 e 1 @13 ]
+"25
+[v _INTECON INTECON `VEuc  1 e 1 @14 ]
+"27
+[v _OPTION OPTION `VEuc  1 e 1 @65 ]
+"28
+[v _occupy0 occupy0 `VEuc  1 e 1 @66 ]
+"29
+[v _occupy1 occupy1 `VEuc  1 e 1 @67 ]
+"30
+[v _occupy2 occupy2 `VEuc  1 e 1 @68 ]
+"31
+[v _occupy3 occupy3 `VEuc  1 e 1 @69 ]
+"32
+[v _TRISB TRISB `VEuc  1 e 1 @70 ]
+"34
+[v _T1CR_AUXR T1CR_AUXR `VEuc  1 e 1 @75 ]
+"35
+[v _T1CON T1CON `VEuc  1 e 1 @76 ]
+"36
+[v _T1 T1 `VEuc  1 e 1 @77 ]
+"37
+[v _T1LOAD T1LOAD `VEuc  1 e 1 @78 ]
+"38
+[v _PWM0P PWM0P `VEuc  1 e 1 @79 ]
+"40
+[v _PWM1P PWM1P `VEuc  1 e 1 @80 ]
+"41
+[v _PWM2P PWM2P `VEuc  1 e 1 @81 ]
+"42
+[v _PWMS PWMS `VEuc  1 e 1 @82 ]
+"43
+[v _CMPCR CMPCR `VEuc  1 e 1 @83 ]
+"44
+[v _TKCR0 TKCR0 `VEuc  1 e 1 @84 ]
+"45
+[v _TKCNTH TKCNTH `VEuc  1 e 1 @85 ]
+"46
+[v _TKCNTL TKCNTL `VEuc  1 e 1 @86 ]
+"47
+[v _Driv_Cap_Typ1 Driv_Cap_Typ1 `VEuc  1 e 1 @87 ]
+"48
+[v _Driv_Cap_Typ2 Driv_Cap_Typ2 `VEuc  1 e 1 @88 ]
+"59
+[v _PORTB0 PORTB0 `VEb  1 e 0 @48 ]
+"60
+[v _PORTB1 PORTB1 `VEb  1 e 0 @49 ]
+"61
+[v _PORTB2 PORTB2 `VEb  1 e 0 @50 ]
+"62
+[v _PORTB3 PORTB3 `VEb  1 e 0 @51 ]
+"63
+[v _PORTB4 PORTB4 `VEb  1 e 0 @52 ]
+"64
+[v _PORTB5 PORTB5 `VEb  1 e 0 @53 ]
+"67
+[v _CMPEN CMPEN `VEb  1 e 0 @64 ]
+"109
+[v _T0IE T0IE `VEb  1 e 0 @112 ]
+"110
+[v _PBIE PBIE `VEb  1 e 0 @113 ]
+"112
+[v _T0IF T0IF `VEb  1 e 0 @115 ]
+"113
+[v _PBIF PBIF `VEb  1 e 0 @116 ]
+"116
+[v _GIE GIE `VEb  1 e 0 @119 ]
+"120
+[v _PS0 PS0 `VEb  1 e 0 @520 ]
+"121
+[v _PS1 PS1 `VEb  1 e 0 @521 ]
+"122
+[v _PS2 PS2 `VEb  1 e 0 @522 ]
+"123
+[v _PSA PSA `VEb  1 e 0 @523 ]
+"124
+[v _T0SE T0SE `VEb  1 e 0 @524 ]
+"125
+[v _T0CS T0CS `VEb  1 e 0 @525 ]
+"126
+[v _INTEDG INTEDG `VEb  1 e 0 @526 ]
+"127
+[v _WDTEN WDTEN `VEb  1 e 0 @527 ]
+"130
+[v _TRISB0 TRISB0 `VEb  1 e 0 @560 ]
+"131
+[v _TRISB1 TRISB1 `VEb  1 e 0 @561 ]
+"132
+[v _TRISB2 TRISB2 `VEb  1 e 0 @562 ]
+"133
+[v _TRISB3 TRISB3 `VEb  1 e 0 @563 ]
+"134
+[v _TRISB4 TRISB4 `VEb  1 e 0 @564 ]
+"135
+[v _TRISB5 TRISB5 `VEb  1 e 0 @565 ]
+"138
+[v _T1IF T1IF `VEb  1 e 0 @600 ]
+"139
+[v _T1IE T1IE `VEb  1 e 0 @601 ]
+"140
+[v _BOREN BOREN `VEb  1 e 0 @602 ]
+"141
+[v _BOR BOR `VEb  1 e 0 @603 ]
+"142
+[v _POR POR `VEb  1 e 0 @604 ]
+"143
+[v _T0_PDEN T0_PDEN `VEb  1 e 0 @605 ]
+"144
+[v _RTCK_OK RTCK_OK `VEb  1 e 0 @606 ]
+"145
+[v _T0CK T0CK `VEb  1 e 0 @607 ]
+"148
+[v _T1PR0 T1PR0 `VEb  1 e 0 @608 ]
+"149
+[v _T1PR1 T1PR1 `VEb  1 e 0 @609 ]
+"150
+[v _T1PR2 T1PR2 `VEb  1 e 0 @610 ]
+"151
+[v _T1CK0 T1CK0 `VEb  1 e 0 @611 ]
+"152
+[v _T1CK1 T1CK1 `VEb  1 e 0 @612 ]
+"153
+[v _LSCSEL LSCSEL `VEb  1 e 0 @613 ]
+"154
+[v _PWM0E PWM0E `VEb  1 e 0 @614 ]
+"155
+[v _T1EN T1EN `VEb  1 e 0 @615 ]
+"158
+[v _PWM1E PWM1E `VEb  1 e 0 @656 ]
+"159
+[v _PWM2E PWM2E `VEb  1 e 0 @657 ]
+"160
+[v _PWM0S PWM0S `VEb  1 e 0 @658 ]
+"161
+[v _PWM1S PWM1S `VEb  1 e 0 @659 ]
+"162
+[v _PWM2S PWM2S `VEb  1 e 0 @660 ]
+"163
+[v _RTCSEL RTCSEL `VEb  1 e 0 @661 ]
+"164
+[v _PWM_OFF PWM_OFF `VEb  1 e 0 @662 ]
+"167
+[v _CPNIS CPNIS `VEb  1 e 0 @664 ]
+"168
+[v _CMPIES CMPIES `VEb  1 e 0 @665 ]
+"169
+[v _CMPIE CMPIE `VEb  1 e 0 @666 ]
+"170
+[v _CMPWK CMPWK `VEb  1 e 0 @667 ]
+"171
+[v _COEN COEN `VEb  1 e 0 @668 ]
+"172
+[v _CPPIS0 CPPIS0 `VEb  1 e 0 @669 ]
+"173
+[v _CPPIS1 CPPIS1 `VEb  1 e 0 @670 ]
+"176
+[v _TKFS0 TKFS0 `VEb  1 e 0 @672 ]
+"177
+[v _TKFS1 TKFS1 `VEb  1 e 0 @673 ]
+"178
+[v _TKFS2 TKFS2 `VEb  1 e 0 @674 ]
+"179
+[v _TKCHS0 TKCHS0 `VEb  1 e 0 @676 ]
+"180
+[v _TKCHS1 TKCHS1 `VEb  1 e 0 @677 ]
+"181
+[v _TKCON TKCON `VEb  1 e 0 @678 ]
+"182
+[v _TKEN TKEN `VEb  1 e 0 @679 ]
+"187
+[v _TKCNT8 TKCNT8 `VEb  1 e 0 @680 ]
+"188
+[v _TKCNT9 TKCNT9 `VEb  1 e 0 @681 ]
+"189
+[v _TKCNT10 TKCNT10 `VEb  1 e 0 @682 ]
+"190
+[v _TKCNT11 TKCNT11 `VEb  1 e 0 @683 ]
+"191
+[v _TKCNT12 TKCNT12 `VEb  1 e 0 @684 ]
+"192
+[v _TKCNT13 TKCNT13 `VEb  1 e 0 @685 ]
+"193
+[v _TKCNT14 TKCNT14 `VEb  1 e 0 @686 ]
+"194
+[v _TKCNT15 TKCNT15 `VEb  1 e 0 @687 ]
+"197
+[v _TKCNT0 TKCNT0 `VEb  1 e 0 @688 ]
+"198
+[v _TKCNT1 TKCNT1 `VEb  1 e 0 @689 ]
+"199
+[v _TKCNT2 TKCNT2 `VEb  1 e 0 @690 ]
+"200
+[v _TKCNT3 TKCNT3 `VEb  1 e 0 @691 ]
+"201
+[v _TKCNT4 TKCNT4 `VEb  1 e 0 @692 ]
+"202
+[v _TKCNT5 TKCNT5 `VEb  1 e 0 @693 ]
+"203
+[v _TKCNT6 TKCNT6 `VEb  1 e 0 @694 ]
+"204
+[v _TKCNT7 TKCNT7 `VEb  1 e 0 @695 ]
+"207
+[v _DREN0 DREN0 `VEb  1 e 0 @696 ]
+"208
+[v _DREN1 DREN1 `VEb  1 e 0 @697 ]
+"209
+[v _DREN2 DREN2 `VEb  1 e 0 @698 ]
+"210
+[v _DREN3 DREN3 `VEb  1 e 0 @699 ]
+"211
+[v _DREN4 DREN4 `VEb  1 e 0 @700 ]
+"212
+[v _DREN5 DREN5 `VEb  1 e 0 @701 ]
+"213
+[v _CMPDBC CMPDBC `VEb  1 e 0 @702 ]
+"214
+[v _CMPPOL CMPPOL `VEb  1 e 0 @703 ]
+"217
+[v _DREN6 DREN6 `VEb  1 e 0 @704 ]
+"218
+[v _DREN7 DREN7 `VEb  1 e 0 @705 ]
+"219
+[v _DREN8 DREN8 `VEb  1 e 0 @706 ]
+"15 D:\A_WorkSt\Aworkst\99-“‘Õ˘œÓƒø\Y--”¢÷ﬁ\2025-10-29-”¢÷ﬁ-HC16P012A0-SOP8\code\project-2025-10-29-HC16P012A0-SOP8\main.c
+[v _g_ucTimer10msCount g_ucTimer10msCount `VEuc  1 e 1 0 ]
+"16
+[v _g_ucTimerWorkCount g_ucTimerWorkCount `VEuc  1 e 1 0 ]
+"18
+[v _SleepCount SleepCount `VEus  1 e 2 0 ]
+"19
+[v _BIT_TIMER_10MS BIT_TIMER_10MS `VEuc  1 e 1 0 ]
+"21
+[v _IsLight IsLight `VEuc  1 e 1 0 ]
+"22
+[v _IsMotor IsMotor `VEuc  1 e 1 0 ]
+"24
+[v _flag_is_blue_tooth_open flag_is_blue_tooth_open `VEuc  1 e 1 0 ]
+"26
+[v _flag_is_device_open flag_is_device_open `VEuc  1 e 1 0 ]
+"28
+[v _power_off_cnt power_off_cnt `VEul  1 e 4 0 ]
+"30
+[v _longpress_cnt longpress_cnt `VEus  1 e 2 0 ]
+"31
+[v _clink_event clink_event `VEuc  1 e 1 0 ]
+"32
+[v _long_f long_f `VEuc  1 e 1 0 ]
+"33
+[v _holdOn_f holdOn_f `VEuc  1 e 1 0 ]
+"556
+[v _main main `(v  1 e 1 0 ]
+{
+"602
+} 0
+"144
+[v _timer0_config timer0_config `(v  1 e 1 0 ]
+{
+"159
+} 0
+"47
+[v _ramInitial ramInitial `(v  1 e 1 0 ]
+{
+"55
+} 0
+"35
+[v _inital inital `(v  1 e 1 0 ]
+{
+"45
+} 0
+"310
+[v _ScanKey ScanKey `(v  1 e 1 0 ]
+{
+"425
+} 0
+"230
+[v _PowOn PowOn `(v  1 e 1 0 ]
+{
+"238
+} 0
+"256
+[v _PowOff PowOff `(v  1 e 1 0 ]
+{
+"261
+} 0
+"202
+[v _MotoSwitch MotoSwitch `(v  1 e 1 0 ]
+{
+"205
+} 0
+"172
+[v _LedSwitch LedSwitch `(v  1 e 1 0 ]
+{
+"176
+} 0
+"219
+[v _MotoDisplay MotoDisplay `(v  1 e 1 0 ]
+{
+"229
+} 0
+"207
+[v _MotoOn MotoOn `(v  1 e 1 0 ]
+{
+"211
+} 0
+"213
+[v _MotoOff MotoOff `(v  1 e 1 0 ]
+{
+"217
+} 0
+"178
+[v _LedDisplay LedDisplay `(v  1 e 1 0 ]
+{
+"188
+} 0
+"190
+[v _LedOn LedOn `(v  1 e 1 0 ]
+{
+"194
+} 0
+"196
+[v _LedOff LedOff `(v  1 e 1 0 ]
+{
+"200
+} 0
+"161
+[v _InitRam InitRam `(v  1 e 1 0 ]
+{
+"170
+} 0
+"263
+[v _CountdownDisplay CountdownDisplay `(v  1 e 1 0 ]
+{
+"309
+} 0
+"451
+[v _CheckSleep CheckSleep `(v  1 e 1 0 ]
+{
+"554
+} 0
+"83
+[v _user_init user_init `(v  1 e 1 0 ]
+{
+"142
+} 0
+"240
+[v _bt_off bt_off `(v  1 e 1 0 ]
+{
+"254
+} 0
+"72
+[v _DelayMs DelayMs `(v  1 e 1 0 ]
+{
+[v DelayMs@t t `ui  1 p 2 3 ]
+"81
+} 0
+"62
+[v _DelayUs2x DelayUs2x `(v  1 e 1 0 ]
+{
+[v DelayUs2x@t t `uc  1 a 1 wreg ]
+[v DelayUs2x@t t `uc  1 a 1 wreg ]
+[v DelayUs2x@t t `uc  1 a 1 2 ]
+"66
+} 0
+"427
+[v _interrupt_handle interrupt_handle `II(v  1 e 1 0 ]
+{
+"449
+} 0

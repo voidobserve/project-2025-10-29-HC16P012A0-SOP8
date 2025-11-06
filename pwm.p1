@@ -1,0 +1,531 @@
+Version 3.2 HI-TECH Software Intermediate Code
+"12 D:\app\picc_compiler\include\HC16P012A0.h
+[v _INDF `Vuc ~T0 @X0 1 e@0 ]
+[; ;HC16P012A0.h: 12: volatile unsigned char INDF @ 0x000;
+"13
+[v _T0 `Vuc ~T0 @X0 1 e@1 ]
+[; ;HC16P012A0.h: 13: volatile unsigned char T0 @ 0x001;
+"14
+[v _PCL `Vuc ~T0 @X0 1 e@2 ]
+[; ;HC16P012A0.h: 14: volatile unsigned char PCL @ 0x002;
+"15
+[v _STATUS `Vuc ~T0 @X0 1 e@3 ]
+[; ;HC16P012A0.h: 15: volatile unsigned char STATUS @ 0x003;
+"16
+[v _FSR `Vuc ~T0 @X0 1 e@4 ]
+[; ;HC16P012A0.h: 16: volatile unsigned char FSR @ 0x004;
+"17
+[v _PORTB `Vuc ~T0 @X0 1 e@6 ]
+[; ;HC16P012A0.h: 17: volatile unsigned char PORTB @ 0x006;
+"19
+[v _PCON `Vuc ~T0 @X0 1 e@8 ]
+[; ;HC16P012A0.h: 19: volatile unsigned char PCON @ 0x008;
+"20
+[v _IOCB `Vuc ~T0 @X0 1 e@9 ]
+[; ;HC16P012A0.h: 20: volatile unsigned char IOCB @ 0x009;
+"21
+[v _PCLATH `Vuc ~T0 @X0 1 e@10 ]
+[; ;HC16P012A0.h: 21: volatile unsigned char PCLATH @ 0x00A;
+"22
+[v _PDCON `Vuc ~T0 @X0 1 e@11 ]
+[; ;HC16P012A0.h: 22: volatile unsigned char PDCON @ 0x00B;
+"23
+[v _ODCON `Vuc ~T0 @X0 1 e@12 ]
+[; ;HC16P012A0.h: 23: volatile unsigned char ODCON @ 0x00C;
+"24
+[v _PHCON `Vuc ~T0 @X0 1 e@13 ]
+[; ;HC16P012A0.h: 24: volatile unsigned char PHCON @ 0x00D;
+"25
+[v _INTECON `Vuc ~T0 @X0 1 e@14 ]
+[; ;HC16P012A0.h: 25: volatile unsigned char INTECON @ 0x00E;
+"27
+[v _OPTION `Vuc ~T0 @X0 1 e@65 ]
+[; ;HC16P012A0.h: 27: volatile unsigned char OPTION @ 0x041;
+"28
+[v _occupy0 `Vuc ~T0 @X0 1 e@66 ]
+[; ;HC16P012A0.h: 28: volatile unsigned char occupy0 @ 0x042;
+"29
+[v _occupy1 `Vuc ~T0 @X0 1 e@67 ]
+[; ;HC16P012A0.h: 29: volatile unsigned char occupy1 @ 0x043;
+"30
+[v _occupy2 `Vuc ~T0 @X0 1 e@68 ]
+[; ;HC16P012A0.h: 30: volatile unsigned char occupy2 @ 0x044;
+"31
+[v _occupy3 `Vuc ~T0 @X0 1 e@69 ]
+[; ;HC16P012A0.h: 31: volatile unsigned char occupy3 @ 0x045;
+"32
+[v _TRISB `Vuc ~T0 @X0 1 e@70 ]
+[; ;HC16P012A0.h: 32: volatile unsigned char TRISB @ 0x046;
+"34
+[v _T1CR_AUXR `Vuc ~T0 @X0 1 e@75 ]
+[; ;HC16P012A0.h: 34: volatile unsigned char T1CR_AUXR @ 0x04B;
+"35
+[v _T1CON `Vuc ~T0 @X0 1 e@76 ]
+[; ;HC16P012A0.h: 35: volatile unsigned char T1CON @ 0x04C;
+"36
+[v _T1 `Vuc ~T0 @X0 1 e@77 ]
+[; ;HC16P012A0.h: 36: volatile unsigned char T1 @ 0x04D;
+"37
+[v _T1LOAD `Vuc ~T0 @X0 1 e@78 ]
+[; ;HC16P012A0.h: 37: volatile unsigned char T1LOAD @ 0x04E;
+"38
+[v _PWM0P `Vuc ~T0 @X0 1 e@79 ]
+[; ;HC16P012A0.h: 38: volatile unsigned char PWM0P @ 0x04F;
+"40
+[v _PWM1P `Vuc ~T0 @X0 1 e@80 ]
+[; ;HC16P012A0.h: 40: volatile unsigned char PWM1P @ 0x050;
+"41
+[v _PWM2P `Vuc ~T0 @X0 1 e@81 ]
+[; ;HC16P012A0.h: 41: volatile unsigned char PWM2P @ 0x051;
+"42
+[v _PWMS `Vuc ~T0 @X0 1 e@82 ]
+[; ;HC16P012A0.h: 42: volatile unsigned char PWMS @ 0x052;
+"43
+[v _CMPCR `Vuc ~T0 @X0 1 e@83 ]
+[; ;HC16P012A0.h: 43: volatile unsigned char CMPCR @ 0x053;
+"44
+[v _TKCR0 `Vuc ~T0 @X0 1 e@84 ]
+[; ;HC16P012A0.h: 44: volatile unsigned char TKCR0 @ 0x054;
+"45
+[v _TKCNTH `Vuc ~T0 @X0 1 e@85 ]
+[; ;HC16P012A0.h: 45: volatile unsigned char TKCNTH @ 0x055;
+"46
+[v _TKCNTL `Vuc ~T0 @X0 1 e@86 ]
+[; ;HC16P012A0.h: 46: volatile unsigned char TKCNTL @ 0x056;
+"47
+[v _Driv_Cap_Typ1 `Vuc ~T0 @X0 1 e@87 ]
+[; ;HC16P012A0.h: 47: volatile unsigned char Driv_Cap_Typ1 @ 0x057;
+"48
+[v _Driv_Cap_Typ2 `Vuc ~T0 @X0 1 e@88 ]
+[; ;HC16P012A0.h: 48: volatile unsigned char Driv_Cap_Typ2 @ 0x058;
+"51
+[v _C `Vb ~T0 @X0 1 e@24 ]
+[; ;HC16P012A0.h: 51: volatile bit C @ ((unsigned)&STATUS*8)+0;
+"52
+[v _DC `Vb ~T0 @X0 1 e@25 ]
+[; ;HC16P012A0.h: 52: volatile bit DC @ ((unsigned)&STATUS*8)+1;
+"53
+[v _Z `Vb ~T0 @X0 1 e@26 ]
+[; ;HC16P012A0.h: 53: volatile bit Z @ ((unsigned)&STATUS*8)+2;
+"54
+[v _PD `Vb ~T0 @X0 1 e@27 ]
+[; ;HC16P012A0.h: 54: volatile bit PD @ ((unsigned)&STATUS*8)+3;
+"55
+[v _TO `Vb ~T0 @X0 1 e@28 ]
+[; ;HC16P012A0.h: 55: volatile bit TO @ ((unsigned)&STATUS*8)+4;
+"56
+[v _RST `Vb ~T0 @X0 1 e@31 ]
+[; ;HC16P012A0.h: 56: volatile bit RST @ ((unsigned)&STATUS*8)+7;
+"59
+[v _PORTB0 `Vb ~T0 @X0 1 e@48 ]
+[; ;HC16P012A0.h: 59: volatile bit PORTB0 @ ((unsigned)&PORTB*8)+0;
+"60
+[v _PORTB1 `Vb ~T0 @X0 1 e@49 ]
+[; ;HC16P012A0.h: 60: volatile bit PORTB1 @ ((unsigned)&PORTB*8)+1;
+"61
+[v _PORTB2 `Vb ~T0 @X0 1 e@50 ]
+[; ;HC16P012A0.h: 61: volatile bit PORTB2 @ ((unsigned)&PORTB*8)+2;
+"62
+[v _PORTB3 `Vb ~T0 @X0 1 e@51 ]
+[; ;HC16P012A0.h: 62: volatile bit PORTB3 @ ((unsigned)&PORTB*8)+3;
+"63
+[v _PORTB4 `Vb ~T0 @X0 1 e@52 ]
+[; ;HC16P012A0.h: 63: volatile bit PORTB4 @ ((unsigned)&PORTB*8)+4;
+"64
+[v _PORTB5 `Vb ~T0 @X0 1 e@53 ]
+[; ;HC16P012A0.h: 64: volatile bit PORTB5 @ ((unsigned)&PORTB*8)+5;
+"67
+[v _CMPEN `Vb ~T0 @X0 1 e@64 ]
+[; ;HC16P012A0.h: 67: volatile bit CMPEN @ ((unsigned)&PCON*8)+0;
+"68
+[v _LVDSEL0 `Vb ~T0 @X0 1 e@65 ]
+[; ;HC16P012A0.h: 68: volatile bit LVDSEL0 @ ((unsigned)&PCON*8)+1;
+"69
+[v _LVDSEL1 `Vb ~T0 @X0 1 e@66 ]
+[; ;HC16P012A0.h: 69: volatile bit LVDSEL1 @ ((unsigned)&PCON*8)+2;
+"70
+[v _LVDSEL2 `Vb ~T0 @X0 1 e@67 ]
+[; ;HC16P012A0.h: 70: volatile bit LVDSEL2 @ ((unsigned)&PCON*8)+3;
+"71
+[v _LVDSEL3 `Vb ~T0 @X0 1 e@68 ]
+[; ;HC16P012A0.h: 71: volatile bit LVDSEL3 @ ((unsigned)&PCON*8)+4;
+"72
+[v _XTALEN `Vb ~T0 @X0 1 e@69 ]
+[; ;HC16P012A0.h: 72: volatile bit XTALEN @ ((unsigned)&PCON*8)+5;
+"73
+[v _XTAL_CHECK `Vb ~T0 @X0 1 e@70 ]
+[; ;HC16P012A0.h: 73: volatile bit XTAL_CHECK @ ((unsigned)&PCON*8)+6;
+"74
+[v _CMPOF `Vb ~T0 @X0 1 e@71 ]
+[; ;HC16P012A0.h: 74: volatile bit CMPOF @ ((unsigned)&PCON*8)+7;
+"77
+[v _IOCB0 `Vb ~T0 @X0 1 e@72 ]
+[; ;HC16P012A0.h: 77: volatile bit IOCB0 @ ((unsigned)&IOCB*8)+0;
+"78
+[v _IOCB1 `Vb ~T0 @X0 1 e@73 ]
+[; ;HC16P012A0.h: 78: volatile bit IOCB1 @ ((unsigned)&IOCB*8)+1;
+"79
+[v _IOCB2 `Vb ~T0 @X0 1 e@74 ]
+[; ;HC16P012A0.h: 79: volatile bit IOCB2 @ ((unsigned)&IOCB*8)+2;
+"80
+[v _IOCB3 `Vb ~T0 @X0 1 e@75 ]
+[; ;HC16P012A0.h: 80: volatile bit IOCB3 @ ((unsigned)&IOCB*8)+3;
+"81
+[v _IOCB4 `Vb ~T0 @X0 1 e@76 ]
+[; ;HC16P012A0.h: 81: volatile bit IOCB4 @ ((unsigned)&IOCB*8)+4;
+"82
+[v _IOCB5 `Vb ~T0 @X0 1 e@77 ]
+[; ;HC16P012A0.h: 82: volatile bit IOCB5 @ ((unsigned)&IOCB*8)+5;
+"85
+[v _PDB0 `Vb ~T0 @X0 1 e@88 ]
+[; ;HC16P012A0.h: 85: volatile bit PDB0 @ ((unsigned)&PDCON*8)+0;
+"86
+[v _PDB1 `Vb ~T0 @X0 1 e@89 ]
+[; ;HC16P012A0.h: 86: volatile bit PDB1 @ ((unsigned)&PDCON*8)+1;
+"87
+[v _PDB2 `Vb ~T0 @X0 1 e@90 ]
+[; ;HC16P012A0.h: 87: volatile bit PDB2 @ ((unsigned)&PDCON*8)+2;
+"88
+[v _PDB3 `Vb ~T0 @X0 1 e@91 ]
+[; ;HC16P012A0.h: 88: volatile bit PDB3 @ ((unsigned)&PDCON*8)+3;
+"89
+[v _PDB4 `Vb ~T0 @X0 1 e@92 ]
+[; ;HC16P012A0.h: 89: volatile bit PDB4 @ ((unsigned)&PDCON*8)+4;
+"90
+[v _PDB5 `Vb ~T0 @X0 1 e@93 ]
+[; ;HC16P012A0.h: 90: volatile bit PDB5 @ ((unsigned)&PDCON*8)+5;
+"93
+[v _ODB0 `Vb ~T0 @X0 1 e@96 ]
+[; ;HC16P012A0.h: 93: volatile bit ODB0 @ ((unsigned)&ODCON*8)+0;
+"94
+[v _ODB1 `Vb ~T0 @X0 1 e@97 ]
+[; ;HC16P012A0.h: 94: volatile bit ODB1 @ ((unsigned)&ODCON*8)+1;
+"95
+[v _ODB2 `Vb ~T0 @X0 1 e@98 ]
+[; ;HC16P012A0.h: 95: volatile bit ODB2 @ ((unsigned)&ODCON*8)+2;
+"96
+[v _ODB3 `Vb ~T0 @X0 1 e@99 ]
+[; ;HC16P012A0.h: 96: volatile bit ODB3 @ ((unsigned)&ODCON*8)+3;
+"97
+[v _ODB4 `Vb ~T0 @X0 1 e@100 ]
+[; ;HC16P012A0.h: 97: volatile bit ODB4 @ ((unsigned)&ODCON*8)+4;
+"98
+[v _ODB5 `Vb ~T0 @X0 1 e@101 ]
+[; ;HC16P012A0.h: 98: volatile bit ODB5 @ ((unsigned)&ODCON*8)+5;
+"101
+[v _PHB0 `Vb ~T0 @X0 1 e@104 ]
+[; ;HC16P012A0.h: 101: volatile bit PHB0 @ ((unsigned)&PHCON*8)+0;
+"102
+[v _PHB1 `Vb ~T0 @X0 1 e@105 ]
+[; ;HC16P012A0.h: 102: volatile bit PHB1 @ ((unsigned)&PHCON*8)+1;
+"103
+[v _PHB2 `Vb ~T0 @X0 1 e@106 ]
+[; ;HC16P012A0.h: 103: volatile bit PHB2 @ ((unsigned)&PHCON*8)+2;
+"104
+[v _PHB3 `Vb ~T0 @X0 1 e@107 ]
+[; ;HC16P012A0.h: 104: volatile bit PHB3 @ ((unsigned)&PHCON*8)+3;
+"105
+[v _PHB4 `Vb ~T0 @X0 1 e@108 ]
+[; ;HC16P012A0.h: 105: volatile bit PHB4 @ ((unsigned)&PHCON*8)+4;
+"106
+[v _PHB5 `Vb ~T0 @X0 1 e@109 ]
+[; ;HC16P012A0.h: 106: volatile bit PHB5 @ ((unsigned)&PHCON*8)+5;
+"109
+[v _T0IE `Vb ~T0 @X0 1 e@112 ]
+[; ;HC16P012A0.h: 109: volatile bit T0IE @ ((unsigned)&INTECON*8)+0;
+"110
+[v _PBIE `Vb ~T0 @X0 1 e@113 ]
+[; ;HC16P012A0.h: 110: volatile bit PBIE @ ((unsigned)&INTECON*8)+1;
+"111
+[v _INTE `Vb ~T0 @X0 1 e@114 ]
+[; ;HC16P012A0.h: 111: volatile bit INTE @ ((unsigned)&INTECON*8)+2;
+"112
+[v _T0IF `Vb ~T0 @X0 1 e@115 ]
+[; ;HC16P012A0.h: 112: volatile bit T0IF @ ((unsigned)&INTECON*8)+3;
+"113
+[v _PBIF `Vb ~T0 @X0 1 e@116 ]
+[; ;HC16P012A0.h: 113: volatile bit PBIF @ ((unsigned)&INTECON*8)+4;
+"114
+[v _INTF `Vb ~T0 @X0 1 e@117 ]
+[; ;HC16P012A0.h: 114: volatile bit INTF @ ((unsigned)&INTECON*8)+5;
+"115
+[v _CMPF `Vb ~T0 @X0 1 e@118 ]
+[; ;HC16P012A0.h: 115: volatile bit CMPF @ ((unsigned)&INTECON*8)+6;
+"116
+[v _GIE `Vb ~T0 @X0 1 e@119 ]
+[; ;HC16P012A0.h: 116: volatile bit GIE @ ((unsigned)&INTECON*8)+7;
+"120
+[v _PS0 `Vb ~T0 @X0 1 e@520 ]
+[; ;HC16P012A0.h: 120: volatile bit PS0 @ ((unsigned)&OPTION*8)+0;
+"121
+[v _PS1 `Vb ~T0 @X0 1 e@521 ]
+[; ;HC16P012A0.h: 121: volatile bit PS1 @ ((unsigned)&OPTION*8)+1;
+"122
+[v _PS2 `Vb ~T0 @X0 1 e@522 ]
+[; ;HC16P012A0.h: 122: volatile bit PS2 @ ((unsigned)&OPTION*8)+2;
+"123
+[v _PSA `Vb ~T0 @X0 1 e@523 ]
+[; ;HC16P012A0.h: 123: volatile bit PSA @ ((unsigned)&OPTION*8)+3;
+"124
+[v _T0SE `Vb ~T0 @X0 1 e@524 ]
+[; ;HC16P012A0.h: 124: volatile bit T0SE @ ((unsigned)&OPTION*8)+4;
+"125
+[v _T0CS `Vb ~T0 @X0 1 e@525 ]
+[; ;HC16P012A0.h: 125: volatile bit T0CS @ ((unsigned)&OPTION*8)+5;
+"126
+[v _INTEDG `Vb ~T0 @X0 1 e@526 ]
+[; ;HC16P012A0.h: 126: volatile bit INTEDG @ ((unsigned)&OPTION*8)+6;
+"127
+[v _WDTEN `Vb ~T0 @X0 1 e@527 ]
+[; ;HC16P012A0.h: 127: volatile bit WDTEN @ ((unsigned)&OPTION*8)+7;
+"130
+[v _TRISB0 `Vb ~T0 @X0 1 e@560 ]
+[; ;HC16P012A0.h: 130: volatile bit TRISB0 @ ((unsigned)&TRISB*8)+0;
+"131
+[v _TRISB1 `Vb ~T0 @X0 1 e@561 ]
+[; ;HC16P012A0.h: 131: volatile bit TRISB1 @ ((unsigned)&TRISB*8)+1;
+"132
+[v _TRISB2 `Vb ~T0 @X0 1 e@562 ]
+[; ;HC16P012A0.h: 132: volatile bit TRISB2 @ ((unsigned)&TRISB*8)+2;
+"133
+[v _TRISB3 `Vb ~T0 @X0 1 e@563 ]
+[; ;HC16P012A0.h: 133: volatile bit TRISB3 @ ((unsigned)&TRISB*8)+3;
+"134
+[v _TRISB4 `Vb ~T0 @X0 1 e@564 ]
+[; ;HC16P012A0.h: 134: volatile bit TRISB4 @ ((unsigned)&TRISB*8)+4;
+"135
+[v _TRISB5 `Vb ~T0 @X0 1 e@565 ]
+[; ;HC16P012A0.h: 135: volatile bit TRISB5 @ ((unsigned)&TRISB*8)+5;
+"138
+[v _T1IF `Vb ~T0 @X0 1 e@600 ]
+[; ;HC16P012A0.h: 138: volatile bit T1IF @ ((unsigned)&T1CR_AUXR*8)+0;
+"139
+[v _T1IE `Vb ~T0 @X0 1 e@601 ]
+[; ;HC16P012A0.h: 139: volatile bit T1IE @ ((unsigned)&T1CR_AUXR*8)+1;
+"140
+[v _BOREN `Vb ~T0 @X0 1 e@602 ]
+[; ;HC16P012A0.h: 140: volatile bit BOREN @ ((unsigned)&T1CR_AUXR*8)+2;
+"141
+[v _BOR `Vb ~T0 @X0 1 e@603 ]
+[; ;HC16P012A0.h: 141: volatile bit BOR @ ((unsigned)&T1CR_AUXR*8)+3;
+"142
+[v _POR `Vb ~T0 @X0 1 e@604 ]
+[; ;HC16P012A0.h: 142: volatile bit POR @ ((unsigned)&T1CR_AUXR*8)+4;
+"143
+[v _T0_PDEN `Vb ~T0 @X0 1 e@605 ]
+[; ;HC16P012A0.h: 143: volatile bit T0_PDEN @ ((unsigned)&T1CR_AUXR*8)+5;
+"144
+[v _RTCK_OK `Vb ~T0 @X0 1 e@606 ]
+[; ;HC16P012A0.h: 144: volatile bit RTCK_OK @ ((unsigned)&T1CR_AUXR*8)+6;
+"145
+[v _T0CK `Vb ~T0 @X0 1 e@607 ]
+[; ;HC16P012A0.h: 145: volatile bit T0CK @ ((unsigned)&T1CR_AUXR*8)+7;
+"148
+[v _T1PR0 `Vb ~T0 @X0 1 e@608 ]
+[; ;HC16P012A0.h: 148: volatile bit T1PR0 @ ((unsigned)&T1CON*8)+0;
+"149
+[v _T1PR1 `Vb ~T0 @X0 1 e@609 ]
+[; ;HC16P012A0.h: 149: volatile bit T1PR1 @ ((unsigned)&T1CON*8)+1;
+"150
+[v _T1PR2 `Vb ~T0 @X0 1 e@610 ]
+[; ;HC16P012A0.h: 150: volatile bit T1PR2 @ ((unsigned)&T1CON*8)+2;
+"151
+[v _T1CK0 `Vb ~T0 @X0 1 e@611 ]
+[; ;HC16P012A0.h: 151: volatile bit T1CK0 @ ((unsigned)&T1CON*8)+3;
+"152
+[v _T1CK1 `Vb ~T0 @X0 1 e@612 ]
+[; ;HC16P012A0.h: 152: volatile bit T1CK1 @ ((unsigned)&T1CON*8)+4;
+"153
+[v _LSCSEL `Vb ~T0 @X0 1 e@613 ]
+[; ;HC16P012A0.h: 153: volatile bit LSCSEL @ ((unsigned)&T1CON*8)+5;
+"154
+[v _PWM0E `Vb ~T0 @X0 1 e@614 ]
+[; ;HC16P012A0.h: 154: volatile bit PWM0E @ ((unsigned)&T1CON*8)+6;
+"155
+[v _T1EN `Vb ~T0 @X0 1 e@615 ]
+[; ;HC16P012A0.h: 155: volatile bit T1EN @ ((unsigned)&T1CON*8)+7;
+"158
+[v _PWM1E `Vb ~T0 @X0 1 e@656 ]
+[; ;HC16P012A0.h: 158: volatile bit PWM1E @ ((unsigned)&PWMS*8)+0;
+"159
+[v _PWM2E `Vb ~T0 @X0 1 e@657 ]
+[; ;HC16P012A0.h: 159: volatile bit PWM2E @ ((unsigned)&PWMS*8)+1;
+"160
+[v _PWM0S `Vb ~T0 @X0 1 e@658 ]
+[; ;HC16P012A0.h: 160: volatile bit PWM0S @ ((unsigned)&PWMS*8)+2;
+"161
+[v _PWM1S `Vb ~T0 @X0 1 e@659 ]
+[; ;HC16P012A0.h: 161: volatile bit PWM1S @ ((unsigned)&PWMS*8)+3;
+"162
+[v _PWM2S `Vb ~T0 @X0 1 e@660 ]
+[; ;HC16P012A0.h: 162: volatile bit PWM2S @ ((unsigned)&PWMS*8)+4;
+"163
+[v _RTCSEL `Vb ~T0 @X0 1 e@661 ]
+[; ;HC16P012A0.h: 163: volatile bit RTCSEL @ ((unsigned)&PWMS*8)+5;
+"164
+[v _PWM_OFF `Vb ~T0 @X0 1 e@662 ]
+[; ;HC16P012A0.h: 164: volatile bit PWM_OFF @ ((unsigned)&PWMS*8)+6;
+"167
+[v _CPNIS `Vb ~T0 @X0 1 e@664 ]
+[; ;HC16P012A0.h: 167: volatile bit CPNIS @ ((unsigned)&CMPCR*8)+0;
+"168
+[v _CMPIES `Vb ~T0 @X0 1 e@665 ]
+[; ;HC16P012A0.h: 168: volatile bit CMPIES @ ((unsigned)&CMPCR*8)+1;
+"169
+[v _CMPIE `Vb ~T0 @X0 1 e@666 ]
+[; ;HC16P012A0.h: 169: volatile bit CMPIE @ ((unsigned)&CMPCR*8)+2;
+"170
+[v _CMPWK `Vb ~T0 @X0 1 e@667 ]
+[; ;HC16P012A0.h: 170: volatile bit CMPWK @ ((unsigned)&CMPCR*8)+3;
+"171
+[v _COEN `Vb ~T0 @X0 1 e@668 ]
+[; ;HC16P012A0.h: 171: volatile bit COEN @ ((unsigned)&CMPCR*8)+4;
+"172
+[v _CPPIS0 `Vb ~T0 @X0 1 e@669 ]
+[; ;HC16P012A0.h: 172: volatile bit CPPIS0 @ ((unsigned)&CMPCR*8)+5;
+"173
+[v _CPPIS1 `Vb ~T0 @X0 1 e@670 ]
+[; ;HC16P012A0.h: 173: volatile bit CPPIS1 @ ((unsigned)&CMPCR*8)+6;
+"176
+[v _TKFS0 `Vb ~T0 @X0 1 e@672 ]
+[; ;HC16P012A0.h: 176: volatile bit TKFS0 @ ((unsigned)&TKCR0*8)+0;
+"177
+[v _TKFS1 `Vb ~T0 @X0 1 e@673 ]
+[; ;HC16P012A0.h: 177: volatile bit TKFS1 @ ((unsigned)&TKCR0*8)+1;
+"178
+[v _TKFS2 `Vb ~T0 @X0 1 e@674 ]
+[; ;HC16P012A0.h: 178: volatile bit TKFS2 @ ((unsigned)&TKCR0*8)+2;
+"179
+[v _TKCHS0 `Vb ~T0 @X0 1 e@676 ]
+[; ;HC16P012A0.h: 179: volatile bit TKCHS0 @ ((unsigned)&TKCR0*8)+4;
+"180
+[v _TKCHS1 `Vb ~T0 @X0 1 e@677 ]
+[; ;HC16P012A0.h: 180: volatile bit TKCHS1 @ ((unsigned)&TKCR0*8)+5;
+"181
+[v _TKCON `Vb ~T0 @X0 1 e@678 ]
+[; ;HC16P012A0.h: 181: volatile bit TKCON @ ((unsigned)&TKCR0*8)+6;
+"182
+[v _TKEN `Vb ~T0 @X0 1 e@679 ]
+[; ;HC16P012A0.h: 182: volatile bit TKEN @ ((unsigned)&TKCR0*8)+7;
+"187
+[v _TKCNT8 `Vb ~T0 @X0 1 e@680 ]
+[; ;HC16P012A0.h: 187: volatile bit TKCNT8 @ ((unsigned)&TKCNTH*8)+0;
+"188
+[v _TKCNT9 `Vb ~T0 @X0 1 e@681 ]
+[; ;HC16P012A0.h: 188: volatile bit TKCNT9 @ ((unsigned)&TKCNTH*8)+1;
+"189
+[v _TKCNT10 `Vb ~T0 @X0 1 e@682 ]
+[; ;HC16P012A0.h: 189: volatile bit TKCNT10 @ ((unsigned)&TKCNTH*8)+2;
+"190
+[v _TKCNT11 `Vb ~T0 @X0 1 e@683 ]
+[; ;HC16P012A0.h: 190: volatile bit TKCNT11 @ ((unsigned)&TKCNTH*8)+3;
+"191
+[v _TKCNT12 `Vb ~T0 @X0 1 e@684 ]
+[; ;HC16P012A0.h: 191: volatile bit TKCNT12 @ ((unsigned)&TKCNTH*8)+4;
+"192
+[v _TKCNT13 `Vb ~T0 @X0 1 e@685 ]
+[; ;HC16P012A0.h: 192: volatile bit TKCNT13 @ ((unsigned)&TKCNTH*8)+5;
+"193
+[v _TKCNT14 `Vb ~T0 @X0 1 e@686 ]
+[; ;HC16P012A0.h: 193: volatile bit TKCNT14 @ ((unsigned)&TKCNTH*8)+6;
+"194
+[v _TKCNT15 `Vb ~T0 @X0 1 e@687 ]
+[; ;HC16P012A0.h: 194: volatile bit TKCNT15 @ ((unsigned)&TKCNTH*8)+7;
+"197
+[v _TKCNT0 `Vb ~T0 @X0 1 e@688 ]
+[; ;HC16P012A0.h: 197: volatile bit TKCNT0 @ ((unsigned)&TKCNTL*8)+0;
+"198
+[v _TKCNT1 `Vb ~T0 @X0 1 e@689 ]
+[; ;HC16P012A0.h: 198: volatile bit TKCNT1 @ ((unsigned)&TKCNTL*8)+1;
+"199
+[v _TKCNT2 `Vb ~T0 @X0 1 e@690 ]
+[; ;HC16P012A0.h: 199: volatile bit TKCNT2 @ ((unsigned)&TKCNTL*8)+2;
+"200
+[v _TKCNT3 `Vb ~T0 @X0 1 e@691 ]
+[; ;HC16P012A0.h: 200: volatile bit TKCNT3 @ ((unsigned)&TKCNTL*8)+3;
+"201
+[v _TKCNT4 `Vb ~T0 @X0 1 e@692 ]
+[; ;HC16P012A0.h: 201: volatile bit TKCNT4 @ ((unsigned)&TKCNTL*8)+4;
+"202
+[v _TKCNT5 `Vb ~T0 @X0 1 e@693 ]
+[; ;HC16P012A0.h: 202: volatile bit TKCNT5 @ ((unsigned)&TKCNTL*8)+5;
+"203
+[v _TKCNT6 `Vb ~T0 @X0 1 e@694 ]
+[; ;HC16P012A0.h: 203: volatile bit TKCNT6 @ ((unsigned)&TKCNTL*8)+6;
+"204
+[v _TKCNT7 `Vb ~T0 @X0 1 e@695 ]
+[; ;HC16P012A0.h: 204: volatile bit TKCNT7 @ ((unsigned)&TKCNTL*8)+7;
+"207
+[v _DREN0 `Vb ~T0 @X0 1 e@696 ]
+[; ;HC16P012A0.h: 207: volatile bit DREN0 @ ((unsigned)&Driv_Cap_Typ1*8)+0;
+"208
+[v _DREN1 `Vb ~T0 @X0 1 e@697 ]
+[; ;HC16P012A0.h: 208: volatile bit DREN1 @ ((unsigned)&Driv_Cap_Typ1*8)+1;
+"209
+[v _DREN2 `Vb ~T0 @X0 1 e@698 ]
+[; ;HC16P012A0.h: 209: volatile bit DREN2 @ ((unsigned)&Driv_Cap_Typ1*8)+2;
+"210
+[v _DREN3 `Vb ~T0 @X0 1 e@699 ]
+[; ;HC16P012A0.h: 210: volatile bit DREN3 @ ((unsigned)&Driv_Cap_Typ1*8)+3;
+"211
+[v _DREN4 `Vb ~T0 @X0 1 e@700 ]
+[; ;HC16P012A0.h: 211: volatile bit DREN4 @ ((unsigned)&Driv_Cap_Typ1*8)+4;
+"212
+[v _DREN5 `Vb ~T0 @X0 1 e@701 ]
+[; ;HC16P012A0.h: 212: volatile bit DREN5 @ ((unsigned)&Driv_Cap_Typ1*8)+5;
+"213
+[v _CMPDBC `Vb ~T0 @X0 1 e@702 ]
+[; ;HC16P012A0.h: 213: volatile bit CMPDBC @ ((unsigned)&Driv_Cap_Typ1*8)+6;
+"214
+[v _CMPPOL `Vb ~T0 @X0 1 e@703 ]
+[; ;HC16P012A0.h: 214: volatile bit CMPPOL @ ((unsigned)&Driv_Cap_Typ1*8)+7;
+"217
+[v _DREN6 `Vb ~T0 @X0 1 e@704 ]
+[; ;HC16P012A0.h: 217: volatile bit DREN6 @ ((unsigned)&Driv_Cap_Typ2*8)+0;
+"218
+[v _DREN7 `Vb ~T0 @X0 1 e@705 ]
+[; ;HC16P012A0.h: 218: volatile bit DREN7 @ ((unsigned)&Driv_Cap_Typ2*8)+1;
+"219
+[v _DREN8 `Vb ~T0 @X0 1 e@706 ]
+[; ;HC16P012A0.h: 219: volatile bit DREN8 @ ((unsigned)&Driv_Cap_Typ2*8)+2;
+[; ;holychip_define.h: 19: typedef unsigned char BOOL;
+[; ;Pwm.h: 9: void t1_pwm_initial(void);
+"9 pwm.c
+[v _t1_pwm_initial `(v ~T0 @X0 1 ef ]
+"10
+{
+[; ;pwm.c: 9: void t1_pwm_initial(void)
+[; ;pwm.c: 10: {
+[e :U _t1_pwm_initial ]
+[f ]
+[; ;pwm.c: 11: T1IE = 0;
+"11
+[e = _T1IE -> -> 0 `i `b ]
+[; ;pwm.c: 12: GIE = 0;
+"12
+[e = _GIE -> -> 0 `i `b ]
+[; ;pwm.c: 13: T1 = 0xF4;
+"13
+[e = _T1 -> -> 244 `i `uc ]
+[; ;pwm.c: 14: T1LOAD = 0x34;
+"14
+[e = _T1LOAD -> -> 52 `i `uc ]
+[; ;pwm.c: 15: PWM0P = 0x1A;
+"15
+[e = _PWM0P -> -> 26 `i `uc ]
+[; ;pwm.c: 16: PWM1P = 0x1A;
+"16
+[e = _PWM1P -> -> 26 `i `uc ]
+[; ;pwm.c: 17: PWM2P = 0x1A;
+"17
+[e = _PWM2P -> -> 26 `i `uc ]
+[; ;pwm.c: 18: T1CON = 0xC0;
+"18
+[e = _T1CON -> -> 192 `i `uc ]
+[; ;pwm.c: 22: PWMS = 0x5F;
+"22
+[e = _PWMS -> -> 95 `i `uc ]
+[; ;pwm.c: 28: }
+"28
+[e :UE 1 ]
+}

@@ -1,0 +1,361 @@
+Version 3.2 HI-TECH Software Intermediate Code
+"13 D:\HC_IDE\HCIDE_V3.0.17.8S\picc_compiler\include\HC15P013A0.h
+[v _INDF `Vuc ~T0 @X0 1 e@0 ]
+[; ;HC15P013A0.h: 13: volatile unsigned char INDF @ 0x000;
+"14
+[v _T0 `Vuc ~T0 @X0 1 e@1 ]
+[; ;HC15P013A0.h: 14: volatile unsigned char T0 @ 0x001;
+"15
+[v _PCL `Vuc ~T0 @X0 1 e@2 ]
+[; ;HC15P013A0.h: 15: volatile unsigned char PCL @ 0x002;
+"16
+[v _STATUS `Vuc ~T0 @X0 1 e@3 ]
+[; ;HC15P013A0.h: 16: volatile unsigned char STATUS @ 0x003;
+"17
+[v _FSR `Vuc ~T0 @X0 1 e@4 ]
+[; ;HC15P013A0.h: 17: volatile unsigned char FSR @ 0x004;
+"18
+[v _PORTB `Vuc ~T0 @X0 1 e@6 ]
+[; ;HC15P013A0.h: 18: volatile unsigned char PORTB @ 0x006;
+"20
+[v _LVDCR `Vuc ~T0 @X0 1 e@8 ]
+[; ;HC15P013A0.h: 20: volatile unsigned char LVDCR @ 0x008;
+"21
+[v _IOCB `Vuc ~T0 @X0 1 e@9 ]
+[; ;HC15P013A0.h: 21: volatile unsigned char IOCB @ 0x009;
+"22
+[v _PCLATH `Vuc ~T0 @X0 1 e@10 ]
+[; ;HC15P013A0.h: 22: volatile unsigned char PCLATH @ 0x00A;
+"23
+[v _PDCON `Vuc ~T0 @X0 1 e@11 ]
+[; ;HC15P013A0.h: 23: volatile unsigned char PDCON @ 0x00B;
+"24
+[v _ODCON `Vuc ~T0 @X0 1 e@12 ]
+[; ;HC15P013A0.h: 24: volatile unsigned char ODCON @ 0x00C;
+"25
+[v _PHCON `Vuc ~T0 @X0 1 e@13 ]
+[; ;HC15P013A0.h: 25: volatile unsigned char PHCON @ 0x00D;
+"26
+[v _INTECON `Vuc ~T0 @X0 1 e@14 ]
+[; ;HC15P013A0.h: 26: volatile unsigned char INTECON @ 0x00E;
+"28
+[v _OPTION `Vuc ~T0 @X0 1 e@65 ]
+[; ;HC15P013A0.h: 28: volatile unsigned char OPTION @ 0x041;
+"29
+[v _occupy0 `Vuc ~T0 @X0 1 e@66 ]
+[; ;HC15P013A0.h: 29: volatile unsigned char occupy0 @ 0x042;
+"30
+[v _occupy1 `Vuc ~T0 @X0 1 e@67 ]
+[; ;HC15P013A0.h: 30: volatile unsigned char occupy1 @ 0x043;
+"31
+[v _occupy2 `Vuc ~T0 @X0 1 e@68 ]
+[; ;HC15P013A0.h: 31: volatile unsigned char occupy2 @ 0x044;
+"32
+[v _occupy3 `Vuc ~T0 @X0 1 e@69 ]
+[; ;HC15P013A0.h: 32: volatile unsigned char occupy3 @ 0x045;
+"33
+[v _TRISB `Vuc ~T0 @X0 1 e@70 ]
+[; ;HC15P013A0.h: 33: volatile unsigned char TRISB @ 0x046;
+"35
+[v _T1CR_AUXR `Vuc ~T0 @X0 1 e@75 ]
+[; ;HC15P013A0.h: 35: volatile unsigned char T1CR_AUXR @ 0x04B;
+"36
+[v _T1CON `Vuc ~T0 @X0 1 e@76 ]
+[; ;HC15P013A0.h: 36: volatile unsigned char T1CON @ 0x04C;
+"37
+[v _T1 `Vuc ~T0 @X0 1 e@77 ]
+[; ;HC15P013A0.h: 37: volatile unsigned char T1 @ 0x04D;
+"38
+[v _T1LOAD `Vuc ~T0 @X0 1 e@78 ]
+[; ;HC15P013A0.h: 38: volatile unsigned char T1LOAD @ 0x04E;
+"39
+[v _PWM0P `Vuc ~T0 @X0 1 e@79 ]
+[; ;HC15P013A0.h: 39: volatile unsigned char PWM0P @ 0x04F;
+"44
+[v _C `Vb ~T0 @X0 1 e@24 ]
+[; ;HC15P013A0.h: 44: volatile bit C @ ((unsigned)&STATUS*8)+0;
+"45
+[v _DC `Vb ~T0 @X0 1 e@25 ]
+[; ;HC15P013A0.h: 45: volatile bit DC @ ((unsigned)&STATUS*8)+1;
+"46
+[v _Z `Vb ~T0 @X0 1 e@26 ]
+[; ;HC15P013A0.h: 46: volatile bit Z @ ((unsigned)&STATUS*8)+2;
+"47
+[v _PD `Vb ~T0 @X0 1 e@27 ]
+[; ;HC15P013A0.h: 47: volatile bit PD @ ((unsigned)&STATUS*8)+3;
+"48
+[v _TO `Vb ~T0 @X0 1 e@28 ]
+[; ;HC15P013A0.h: 48: volatile bit TO @ ((unsigned)&STATUS*8)+4;
+"49
+[v _RST `Vb ~T0 @X0 1 e@31 ]
+[; ;HC15P013A0.h: 49: volatile bit RST @ ((unsigned)&STATUS*8)+7;
+"52
+[v _PORTB0 `Vb ~T0 @X0 1 e@48 ]
+[; ;HC15P013A0.h: 52: volatile bit PORTB0 @ ((unsigned)&PORTB*8)+0;
+"53
+[v _PORTB1 `Vb ~T0 @X0 1 e@49 ]
+[; ;HC15P013A0.h: 53: volatile bit PORTB1 @ ((unsigned)&PORTB*8)+1;
+"54
+[v _PORTB2 `Vb ~T0 @X0 1 e@50 ]
+[; ;HC15P013A0.h: 54: volatile bit PORTB2 @ ((unsigned)&PORTB*8)+2;
+"55
+[v _PORTB3 `Vb ~T0 @X0 1 e@51 ]
+[; ;HC15P013A0.h: 55: volatile bit PORTB3 @ ((unsigned)&PORTB*8)+3;
+"56
+[v _PORTB4 `Vb ~T0 @X0 1 e@52 ]
+[; ;HC15P013A0.h: 56: volatile bit PORTB4 @ ((unsigned)&PORTB*8)+4;
+"57
+[v _PORTB5 `Vb ~T0 @X0 1 e@53 ]
+[; ;HC15P013A0.h: 57: volatile bit PORTB5 @ ((unsigned)&PORTB*8)+5;
+"60
+[v _LVDEN `Vb ~T0 @X0 1 e@64 ]
+[; ;HC15P013A0.h: 60: volatile bit LVDEN @ ((unsigned)&LVDCR*8)+0;
+"61
+[v _LVDSEL0 `Vb ~T0 @X0 1 e@65 ]
+[; ;HC15P013A0.h: 61: volatile bit LVDSEL0 @ ((unsigned)&LVDCR*8)+1;
+"62
+[v _LVDSEL1 `Vb ~T0 @X0 1 e@66 ]
+[; ;HC15P013A0.h: 62: volatile bit LVDSEL1 @ ((unsigned)&LVDCR*8)+2;
+"63
+[v _LVDSEL2 `Vb ~T0 @X0 1 e@67 ]
+[; ;HC15P013A0.h: 63: volatile bit LVDSEL2 @ ((unsigned)&LVDCR*8)+3;
+"64
+[v _LVDSEL3 `Vb ~T0 @X0 1 e@68 ]
+[; ;HC15P013A0.h: 64: volatile bit LVDSEL3 @ ((unsigned)&LVDCR*8)+4;
+"65
+[v _LVDF `Vb ~T0 @X0 1 e@71 ]
+[; ;HC15P013A0.h: 65: volatile bit LVDF @ ((unsigned)&LVDCR*8)+7;
+"68
+[v _IOCB0 `Vb ~T0 @X0 1 e@72 ]
+[; ;HC15P013A0.h: 68: volatile bit IOCB0 @ ((unsigned)&IOCB*8)+0;
+"69
+[v _IOCB1 `Vb ~T0 @X0 1 e@73 ]
+[; ;HC15P013A0.h: 69: volatile bit IOCB1 @ ((unsigned)&IOCB*8)+1;
+"70
+[v _IOCB2 `Vb ~T0 @X0 1 e@74 ]
+[; ;HC15P013A0.h: 70: volatile bit IOCB2 @ ((unsigned)&IOCB*8)+2;
+"71
+[v _IOCB3 `Vb ~T0 @X0 1 e@75 ]
+[; ;HC15P013A0.h: 71: volatile bit IOCB3 @ ((unsigned)&IOCB*8)+3;
+"72
+[v _IOCB4 `Vb ~T0 @X0 1 e@76 ]
+[; ;HC15P013A0.h: 72: volatile bit IOCB4 @ ((unsigned)&IOCB*8)+4;
+"73
+[v _IOCB5 `Vb ~T0 @X0 1 e@77 ]
+[; ;HC15P013A0.h: 73: volatile bit IOCB5 @ ((unsigned)&IOCB*8)+5;
+"76
+[v _PDB0 `Vb ~T0 @X0 1 e@88 ]
+[; ;HC15P013A0.h: 76: volatile bit PDB0 @ ((unsigned)&PDCON*8)+0;
+"77
+[v _PDB1 `Vb ~T0 @X0 1 e@89 ]
+[; ;HC15P013A0.h: 77: volatile bit PDB1 @ ((unsigned)&PDCON*8)+1;
+"78
+[v _PDB2 `Vb ~T0 @X0 1 e@90 ]
+[; ;HC15P013A0.h: 78: volatile bit PDB2 @ ((unsigned)&PDCON*8)+2;
+"79
+[v _PDB3 `Vb ~T0 @X0 1 e@91 ]
+[; ;HC15P013A0.h: 79: volatile bit PDB3 @ ((unsigned)&PDCON*8)+3;
+"80
+[v _PDB4 `Vb ~T0 @X0 1 e@92 ]
+[; ;HC15P013A0.h: 80: volatile bit PDB4 @ ((unsigned)&PDCON*8)+4;
+"81
+[v _PDB5 `Vb ~T0 @X0 1 e@93 ]
+[; ;HC15P013A0.h: 81: volatile bit PDB5 @ ((unsigned)&PDCON*8)+5;
+"84
+[v _ODB0 `Vb ~T0 @X0 1 e@96 ]
+[; ;HC15P013A0.h: 84: volatile bit ODB0 @ ((unsigned)&ODCON*8)+0;
+"85
+[v _ODB1 `Vb ~T0 @X0 1 e@97 ]
+[; ;HC15P013A0.h: 85: volatile bit ODB1 @ ((unsigned)&ODCON*8)+1;
+"86
+[v _ODB2 `Vb ~T0 @X0 1 e@98 ]
+[; ;HC15P013A0.h: 86: volatile bit ODB2 @ ((unsigned)&ODCON*8)+2;
+"87
+[v _ODB3 `Vb ~T0 @X0 1 e@99 ]
+[; ;HC15P013A0.h: 87: volatile bit ODB3 @ ((unsigned)&ODCON*8)+3;
+"88
+[v _ODB4 `Vb ~T0 @X0 1 e@100 ]
+[; ;HC15P013A0.h: 88: volatile bit ODB4 @ ((unsigned)&ODCON*8)+4;
+"89
+[v _ODB5 `Vb ~T0 @X0 1 e@101 ]
+[; ;HC15P013A0.h: 89: volatile bit ODB5 @ ((unsigned)&ODCON*8)+5;
+"92
+[v _PHB0 `Vb ~T0 @X0 1 e@104 ]
+[; ;HC15P013A0.h: 92: volatile bit PHB0 @ ((unsigned)&PHCON*8)+0;
+"93
+[v _PHB1 `Vb ~T0 @X0 1 e@105 ]
+[; ;HC15P013A0.h: 93: volatile bit PHB1 @ ((unsigned)&PHCON*8)+1;
+"94
+[v _PHB2 `Vb ~T0 @X0 1 e@106 ]
+[; ;HC15P013A0.h: 94: volatile bit PHB2 @ ((unsigned)&PHCON*8)+2;
+"95
+[v _PHB3 `Vb ~T0 @X0 1 e@107 ]
+[; ;HC15P013A0.h: 95: volatile bit PHB3 @ ((unsigned)&PHCON*8)+3;
+"96
+[v _PHB4 `Vb ~T0 @X0 1 e@108 ]
+[; ;HC15P013A0.h: 96: volatile bit PHB4 @ ((unsigned)&PHCON*8)+4;
+"97
+[v _PHB5 `Vb ~T0 @X0 1 e@109 ]
+[; ;HC15P013A0.h: 97: volatile bit PHB5 @ ((unsigned)&PHCON*8)+5;
+"100
+[v _T0IE `Vb ~T0 @X0 1 e@112 ]
+[; ;HC15P013A0.h: 100: volatile bit T0IE @ ((unsigned)&INTECON*8)+0;
+"101
+[v _PBIE `Vb ~T0 @X0 1 e@113 ]
+[; ;HC15P013A0.h: 101: volatile bit PBIE @ ((unsigned)&INTECON*8)+1;
+"102
+[v _INTE `Vb ~T0 @X0 1 e@114 ]
+[; ;HC15P013A0.h: 102: volatile bit INTE @ ((unsigned)&INTECON*8)+2;
+"103
+[v _T0IF `Vb ~T0 @X0 1 e@115 ]
+[; ;HC15P013A0.h: 103: volatile bit T0IF @ ((unsigned)&INTECON*8)+3;
+"104
+[v _PBIF `Vb ~T0 @X0 1 e@116 ]
+[; ;HC15P013A0.h: 104: volatile bit PBIF @ ((unsigned)&INTECON*8)+4;
+"105
+[v _INTF `Vb ~T0 @X0 1 e@117 ]
+[; ;HC15P013A0.h: 105: volatile bit INTF @ ((unsigned)&INTECON*8)+5;
+"106
+[v _GIE `Vb ~T0 @X0 1 e@119 ]
+[; ;HC15P013A0.h: 106: volatile bit GIE @ ((unsigned)&INTECON*8)+7;
+"110
+[v _PS0 `Vb ~T0 @X0 1 e@520 ]
+[; ;HC15P013A0.h: 110: volatile bit PS0 @ ((unsigned)&OPTION*8)+0;
+"111
+[v _PS1 `Vb ~T0 @X0 1 e@521 ]
+[; ;HC15P013A0.h: 111: volatile bit PS1 @ ((unsigned)&OPTION*8)+1;
+"112
+[v _PS2 `Vb ~T0 @X0 1 e@522 ]
+[; ;HC15P013A0.h: 112: volatile bit PS2 @ ((unsigned)&OPTION*8)+2;
+"113
+[v _PSA `Vb ~T0 @X0 1 e@523 ]
+[; ;HC15P013A0.h: 113: volatile bit PSA @ ((unsigned)&OPTION*8)+3;
+"114
+[v _T0SE `Vb ~T0 @X0 1 e@524 ]
+[; ;HC15P013A0.h: 114: volatile bit T0SE @ ((unsigned)&OPTION*8)+4;
+"115
+[v _T0CS `Vb ~T0 @X0 1 e@525 ]
+[; ;HC15P013A0.h: 115: volatile bit T0CS @ ((unsigned)&OPTION*8)+5;
+"116
+[v _INTEDG `Vb ~T0 @X0 1 e@526 ]
+[; ;HC15P013A0.h: 116: volatile bit INTEDG @ ((unsigned)&OPTION*8)+6;
+"117
+[v _WDTEN `Vb ~T0 @X0 1 e@527 ]
+[; ;HC15P013A0.h: 117: volatile bit WDTEN @ ((unsigned)&OPTION*8)+7;
+"120
+[v _TRISB0 `Vb ~T0 @X0 1 e@560 ]
+[; ;HC15P013A0.h: 120: volatile bit TRISB0 @ ((unsigned)&TRISB*8)+0;
+"121
+[v _TRISB1 `Vb ~T0 @X0 1 e@561 ]
+[; ;HC15P013A0.h: 121: volatile bit TRISB1 @ ((unsigned)&TRISB*8)+1;
+"122
+[v _TRISB2 `Vb ~T0 @X0 1 e@562 ]
+[; ;HC15P013A0.h: 122: volatile bit TRISB2 @ ((unsigned)&TRISB*8)+2;
+"123
+[v _TRISB3 `Vb ~T0 @X0 1 e@563 ]
+[; ;HC15P013A0.h: 123: volatile bit TRISB3 @ ((unsigned)&TRISB*8)+3;
+"124
+[v _TRISB4 `Vb ~T0 @X0 1 e@564 ]
+[; ;HC15P013A0.h: 124: volatile bit TRISB4 @ ((unsigned)&TRISB*8)+4;
+"125
+[v _TRISB5 `Vb ~T0 @X0 1 e@565 ]
+[; ;HC15P013A0.h: 125: volatile bit TRISB5 @ ((unsigned)&TRISB*8)+5;
+"128
+[v _T1IF `Vb ~T0 @X0 1 e@600 ]
+[; ;HC15P013A0.h: 128: volatile bit T1IF @ ((unsigned)&T1CR_AUXR*8)+0;
+"129
+[v _T1IE `Vb ~T0 @X0 1 e@601 ]
+[; ;HC15P013A0.h: 129: volatile bit T1IE @ ((unsigned)&T1CR_AUXR*8)+1;
+"130
+[v _BOREN `Vb ~T0 @X0 1 e@602 ]
+[; ;HC15P013A0.h: 130: volatile bit BOREN @ ((unsigned)&T1CR_AUXR*8)+2;
+"131
+[v _BOR `Vb ~T0 @X0 1 e@603 ]
+[; ;HC15P013A0.h: 131: volatile bit BOR @ ((unsigned)&T1CR_AUXR*8)+3;
+"132
+[v _POR `Vb ~T0 @X0 1 e@604 ]
+[; ;HC15P013A0.h: 132: volatile bit POR @ ((unsigned)&T1CR_AUXR*8)+4;
+"133
+[v _T0CK `Vb ~T0 @X0 1 e@607 ]
+[; ;HC15P013A0.h: 133: volatile bit T0CK @ ((unsigned)&T1CR_AUXR*8)+7;
+"136
+[v _T1PR0 `Vb ~T0 @X0 1 e@608 ]
+[; ;HC15P013A0.h: 136: volatile bit T1PR0 @ ((unsigned)&T1CON*8)+0;
+"137
+[v _T1PR1 `Vb ~T0 @X0 1 e@609 ]
+[; ;HC15P013A0.h: 137: volatile bit T1PR1 @ ((unsigned)&T1CON*8)+1;
+"138
+[v _T1PR2 `Vb ~T0 @X0 1 e@610 ]
+[; ;HC15P013A0.h: 138: volatile bit T1PR2 @ ((unsigned)&T1CON*8)+2;
+"139
+[v _T1CK0 `Vb ~T0 @X0 1 e@611 ]
+[; ;HC15P013A0.h: 139: volatile bit T1CK0 @ ((unsigned)&T1CON*8)+3;
+"140
+[v _T1CK1 `Vb ~T0 @X0 1 e@612 ]
+[; ;HC15P013A0.h: 140: volatile bit T1CK1 @ ((unsigned)&T1CON*8)+4;
+"141
+[v _PWM0E `Vb ~T0 @X0 1 e@614 ]
+[; ;HC15P013A0.h: 141: volatile bit PWM0E @ ((unsigned)&T1CON*8)+6;
+"142
+[v _T1EN `Vb ~T0 @X0 1 e@615 ]
+[; ;HC15P013A0.h: 142: volatile bit T1EN @ ((unsigned)&T1CON*8)+7;
+[; ;holychip_define.h: 19: typedef unsigned char BOOL;
+[; ;initial.h: 14: void ramInitial(void);
+[; ;initial.h: 15: void inital(void);
+"11 initial.c
+[v _inital `(v ~T0 @X0 1 ef ]
+"12
+{
+[; ;initial.c: 11: void inital(void)
+[; ;initial.c: 12: {
+[e :U _inital ]
+[f ]
+[; ;initial.c: 13: PORTB=0X00;
+"13
+[e = _PORTB -> -> 0 `i `uc ]
+[; ;initial.c: 14: TRISB=0X00;
+"14
+[e = _TRISB -> -> 0 `i `uc ]
+[; ;initial.c: 16: PHCON =0XFF;
+"16
+[e = _PHCON -> -> 255 `i `uc ]
+[; ;initial.c: 18: PDCON =0XFF;
+"18
+[e = _PDCON -> -> 255 `i `uc ]
+[; ;initial.c: 20: ODCON =0X00;
+"20
+[e = _ODCON -> -> 0 `i `uc ]
+[; ;initial.c: 21: }
+"21
+[e :UE 1 ]
+}
+"23
+[v _ramInitial `(v ~T0 @X0 1 ef ]
+"24
+{
+[; ;initial.c: 23: void ramInitial(void)
+[; ;initial.c: 24: {
+[e :U _ramInitial ]
+[f ]
+[; ;initial.c: 25: FSR=0X3f;
+"25
+[e = _FSR -> -> 63 `i `uc ]
+[; ;initial.c: 26: do{
+"26
+[e :U 5 ]
+{
+[; ;initial.c: 27: INDF=0;
+"27
+[e = _INDF -> -> 0 `i `uc ]
+[; ;initial.c: 28: FSR--;
+"28
+[e -- _FSR -> -> 1 `i `uc ]
+"29
+}
+[; ;initial.c: 29: }while(FSR != 0x0f);
+[e $ != -> _FSR `i -> 15 `i 5  ]
+[e :U 4 ]
+[; ;initial.c: 30: }
+"30
+[e :UE 2 ]
+}

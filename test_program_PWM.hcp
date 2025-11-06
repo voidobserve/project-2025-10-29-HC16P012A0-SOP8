@@ -1,0 +1,56 @@
+[Project]
+Project=HC-ICE
+[File Count]
+Count=2
+[MCU]
+PowerSupply=2
+[Project Files]
+File0=HOLYCHIP_DEFINE.H
+File1=main.c
+File2=inital.h
+File3=Main.c
+File4=Pwm.c
+File5=Pwm.h
+[Settings]
+Device=HC16P012A0
+Output=.
+PostBuild=0
+PostBuildCommand=
+ConfigBitValue0=3192
+ConfigBitValue1=967
+ConfigBitValue2=14720
+ConfigBitValue3=240
+ConfigBitValue4=4
+Library=
+ConfigCount=2
+ConfigAddress0=61425
+ConfigAddress1=61427
+ConfigAddress2=61427
+ConfigAddress3=61428
+ConfigAddress4=61429
+init=0
+clear=0
+[Files]
+File0=HOLYCHIP_DEFINE.H|3 130 1430 130 617
+File1=Pwm.c|1 26 1010 26 341
+File2=Main.c|1 26 1032 26 363
+File3=inital.c|1 0 447 0 468
+OpenFileCounts=0
+File4=Pwm.h|1 104 1088 104 419
+File5=inital.h|1 208 655 208 676
+[Break]
+Count=0
+BP0=4 20 1
+[Watch0]
+Count=5
+Watch0=g_Temp1 0
+Watch1=g_Temp2 0
+Watch2=g_Temp3 0
+Watch3=g_Temp4 0
+Watch4=g_Temp5 0
+[Watch1]
+Count=0
+[Watch2]
+Count=0
+[HC-IDE]
+Version=3.0.11.S

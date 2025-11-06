@@ -1,0 +1,791 @@
+
+# 1 "main.c"
+
+# 12 "D:\app\picc_compiler\include\HC16P012A0.h"
+volatile unsigned char INDF @ 0x000;
+volatile unsigned char T0 @ 0x001;
+volatile unsigned char PCL @ 0x002;
+volatile unsigned char STATUS @ 0x003;
+volatile unsigned char FSR @ 0x004;
+volatile unsigned char PORTB @ 0x006;
+
+volatile unsigned char PCON @ 0x008;
+volatile unsigned char IOCB @ 0x009;
+volatile unsigned char PCLATH @ 0x00A;
+volatile unsigned char PDCON @ 0x00B;
+volatile unsigned char ODCON @ 0x00C;
+volatile unsigned char PHCON @ 0x00D;
+volatile unsigned char INTECON @ 0x00E;
+
+volatile unsigned char OPTION @ 0x041;
+volatile unsigned char occupy0 @ 0x042;
+volatile unsigned char occupy1 @ 0x043;
+volatile unsigned char occupy2 @ 0x044;
+volatile unsigned char occupy3 @ 0x045;
+volatile unsigned char TRISB @ 0x046;
+
+volatile unsigned char T1CR_AUXR @ 0x04B;
+volatile unsigned char T1CON @ 0x04C;
+volatile unsigned char T1 @ 0x04D;
+volatile unsigned char T1LOAD @ 0x04E;
+volatile unsigned char PWM0P @ 0x04F;
+
+volatile unsigned char PWM1P @ 0x050;
+volatile unsigned char PWM2P @ 0x051;
+volatile unsigned char PWMS @ 0x052;
+volatile unsigned char CMPCR @ 0x053;
+volatile unsigned char TKCR0 @ 0x054;
+volatile unsigned char TKCNTH @ 0x055;
+volatile unsigned char TKCNTL @ 0x056;
+volatile unsigned char Driv_Cap_Typ1 @ 0x057;
+volatile unsigned char Driv_Cap_Typ2 @ 0x058;
+
+
+volatile bit C @ ((unsigned)&STATUS*8)+0;
+volatile bit DC @ ((unsigned)&STATUS*8)+1;
+volatile bit Z @ ((unsigned)&STATUS*8)+2;
+volatile bit PD @ ((unsigned)&STATUS*8)+3;
+volatile bit TO @ ((unsigned)&STATUS*8)+4;
+volatile bit RST @ ((unsigned)&STATUS*8)+7;
+
+
+volatile bit PORTB0 @ ((unsigned)&PORTB*8)+0;
+volatile bit PORTB1 @ ((unsigned)&PORTB*8)+1;
+volatile bit PORTB2 @ ((unsigned)&PORTB*8)+2;
+volatile bit PORTB3 @ ((unsigned)&PORTB*8)+3;
+volatile bit PORTB4 @ ((unsigned)&PORTB*8)+4;
+volatile bit PORTB5 @ ((unsigned)&PORTB*8)+5;
+
+
+volatile bit CMPEN @ ((unsigned)&PCON*8)+0;
+volatile bit LVDSEL0 @ ((unsigned)&PCON*8)+1;
+volatile bit LVDSEL1 @ ((unsigned)&PCON*8)+2;
+volatile bit LVDSEL2 @ ((unsigned)&PCON*8)+3;
+volatile bit LVDSEL3 @ ((unsigned)&PCON*8)+4;
+volatile bit XTALEN @ ((unsigned)&PCON*8)+5;
+volatile bit XTAL_CHECK @ ((unsigned)&PCON*8)+6;
+volatile bit CMPOF @ ((unsigned)&PCON*8)+7;
+
+
+volatile bit IOCB0 @ ((unsigned)&IOCB*8)+0;
+volatile bit IOCB1 @ ((unsigned)&IOCB*8)+1;
+volatile bit IOCB2 @ ((unsigned)&IOCB*8)+2;
+volatile bit IOCB3 @ ((unsigned)&IOCB*8)+3;
+volatile bit IOCB4 @ ((unsigned)&IOCB*8)+4;
+volatile bit IOCB5 @ ((unsigned)&IOCB*8)+5;
+
+
+volatile bit PDB0 @ ((unsigned)&PDCON*8)+0;
+volatile bit PDB1 @ ((unsigned)&PDCON*8)+1;
+volatile bit PDB2 @ ((unsigned)&PDCON*8)+2;
+volatile bit PDB3 @ ((unsigned)&PDCON*8)+3;
+volatile bit PDB4 @ ((unsigned)&PDCON*8)+4;
+volatile bit PDB5 @ ((unsigned)&PDCON*8)+5;
+
+
+volatile bit ODB0 @ ((unsigned)&ODCON*8)+0;
+volatile bit ODB1 @ ((unsigned)&ODCON*8)+1;
+volatile bit ODB2 @ ((unsigned)&ODCON*8)+2;
+volatile bit ODB3 @ ((unsigned)&ODCON*8)+3;
+volatile bit ODB4 @ ((unsigned)&ODCON*8)+4;
+volatile bit ODB5 @ ((unsigned)&ODCON*8)+5;
+
+
+volatile bit PHB0 @ ((unsigned)&PHCON*8)+0;
+volatile bit PHB1 @ ((unsigned)&PHCON*8)+1;
+volatile bit PHB2 @ ((unsigned)&PHCON*8)+2;
+volatile bit PHB3 @ ((unsigned)&PHCON*8)+3;
+volatile bit PHB4 @ ((unsigned)&PHCON*8)+4;
+volatile bit PHB5 @ ((unsigned)&PHCON*8)+5;
+
+
+volatile bit T0IE @ ((unsigned)&INTECON*8)+0;
+volatile bit PBIE @ ((unsigned)&INTECON*8)+1;
+volatile bit INTE @ ((unsigned)&INTECON*8)+2;
+volatile bit T0IF @ ((unsigned)&INTECON*8)+3;
+volatile bit PBIF @ ((unsigned)&INTECON*8)+4;
+volatile bit INTF @ ((unsigned)&INTECON*8)+5;
+volatile bit CMPF @ ((unsigned)&INTECON*8)+6;
+volatile bit GIE @ ((unsigned)&INTECON*8)+7;
+
+
+
+volatile bit PS0 @ ((unsigned)&OPTION*8)+0;
+volatile bit PS1 @ ((unsigned)&OPTION*8)+1;
+volatile bit PS2 @ ((unsigned)&OPTION*8)+2;
+volatile bit PSA @ ((unsigned)&OPTION*8)+3;
+volatile bit T0SE @ ((unsigned)&OPTION*8)+4;
+volatile bit T0CS @ ((unsigned)&OPTION*8)+5;
+volatile bit INTEDG @ ((unsigned)&OPTION*8)+6;
+volatile bit WDTEN @ ((unsigned)&OPTION*8)+7;
+
+
+volatile bit TRISB0 @ ((unsigned)&TRISB*8)+0;
+volatile bit TRISB1 @ ((unsigned)&TRISB*8)+1;
+volatile bit TRISB2 @ ((unsigned)&TRISB*8)+2;
+volatile bit TRISB3 @ ((unsigned)&TRISB*8)+3;
+volatile bit TRISB4 @ ((unsigned)&TRISB*8)+4;
+volatile bit TRISB5 @ ((unsigned)&TRISB*8)+5;
+
+
+volatile bit T1IF @ ((unsigned)&T1CR_AUXR*8)+0;
+volatile bit T1IE @ ((unsigned)&T1CR_AUXR*8)+1;
+volatile bit BOREN @ ((unsigned)&T1CR_AUXR*8)+2;
+volatile bit BOR @ ((unsigned)&T1CR_AUXR*8)+3;
+volatile bit POR @ ((unsigned)&T1CR_AUXR*8)+4;
+volatile bit T0_PDEN @ ((unsigned)&T1CR_AUXR*8)+5;
+volatile bit RTCK_OK @ ((unsigned)&T1CR_AUXR*8)+6;
+volatile bit T0CK @ ((unsigned)&T1CR_AUXR*8)+7;
+
+
+volatile bit T1PR0 @ ((unsigned)&T1CON*8)+0;
+volatile bit T1PR1 @ ((unsigned)&T1CON*8)+1;
+volatile bit T1PR2 @ ((unsigned)&T1CON*8)+2;
+volatile bit T1CK0 @ ((unsigned)&T1CON*8)+3;
+volatile bit T1CK1 @ ((unsigned)&T1CON*8)+4;
+volatile bit LSCSEL @ ((unsigned)&T1CON*8)+5;
+volatile bit PWM0E @ ((unsigned)&T1CON*8)+6;
+volatile bit T1EN @ ((unsigned)&T1CON*8)+7;
+
+
+volatile bit PWM1E @ ((unsigned)&PWMS*8)+0;
+volatile bit PWM2E @ ((unsigned)&PWMS*8)+1;
+volatile bit PWM0S @ ((unsigned)&PWMS*8)+2;
+volatile bit PWM1S @ ((unsigned)&PWMS*8)+3;
+volatile bit PWM2S @ ((unsigned)&PWMS*8)+4;
+volatile bit RTCSEL @ ((unsigned)&PWMS*8)+5;
+volatile bit PWM_OFF @ ((unsigned)&PWMS*8)+6;
+
+
+volatile bit CPNIS @ ((unsigned)&CMPCR*8)+0;
+volatile bit CMPIES @ ((unsigned)&CMPCR*8)+1;
+volatile bit CMPIE @ ((unsigned)&CMPCR*8)+2;
+volatile bit CMPWK @ ((unsigned)&CMPCR*8)+3;
+volatile bit COEN @ ((unsigned)&CMPCR*8)+4;
+volatile bit CPPIS0 @ ((unsigned)&CMPCR*8)+5;
+volatile bit CPPIS1 @ ((unsigned)&CMPCR*8)+6;
+
+
+volatile bit TKFS0 @ ((unsigned)&TKCR0*8)+0;
+volatile bit TKFS1 @ ((unsigned)&TKCR0*8)+1;
+volatile bit TKFS2 @ ((unsigned)&TKCR0*8)+2;
+volatile bit TKCHS0 @ ((unsigned)&TKCR0*8)+4;
+volatile bit TKCHS1 @ ((unsigned)&TKCR0*8)+5;
+volatile bit TKCON @ ((unsigned)&TKCR0*8)+6;
+volatile bit TKEN @ ((unsigned)&TKCR0*8)+7;
+
+
+
+
+volatile bit TKCNT8 @ ((unsigned)&TKCNTH*8)+0;
+volatile bit TKCNT9 @ ((unsigned)&TKCNTH*8)+1;
+volatile bit TKCNT10 @ ((unsigned)&TKCNTH*8)+2;
+volatile bit TKCNT11 @ ((unsigned)&TKCNTH*8)+3;
+volatile bit TKCNT12 @ ((unsigned)&TKCNTH*8)+4;
+volatile bit TKCNT13 @ ((unsigned)&TKCNTH*8)+5;
+volatile bit TKCNT14 @ ((unsigned)&TKCNTH*8)+6;
+volatile bit TKCNT15 @ ((unsigned)&TKCNTH*8)+7;
+
+
+volatile bit TKCNT0 @ ((unsigned)&TKCNTL*8)+0;
+volatile bit TKCNT1 @ ((unsigned)&TKCNTL*8)+1;
+volatile bit TKCNT2 @ ((unsigned)&TKCNTL*8)+2;
+volatile bit TKCNT3 @ ((unsigned)&TKCNTL*8)+3;
+volatile bit TKCNT4 @ ((unsigned)&TKCNTL*8)+4;
+volatile bit TKCNT5 @ ((unsigned)&TKCNTL*8)+5;
+volatile bit TKCNT6 @ ((unsigned)&TKCNTL*8)+6;
+volatile bit TKCNT7 @ ((unsigned)&TKCNTL*8)+7;
+
+
+volatile bit DREN0 @ ((unsigned)&Driv_Cap_Typ1*8)+0;
+volatile bit DREN1 @ ((unsigned)&Driv_Cap_Typ1*8)+1;
+volatile bit DREN2 @ ((unsigned)&Driv_Cap_Typ1*8)+2;
+volatile bit DREN3 @ ((unsigned)&Driv_Cap_Typ1*8)+3;
+volatile bit DREN4 @ ((unsigned)&Driv_Cap_Typ1*8)+4;
+volatile bit DREN5 @ ((unsigned)&Driv_Cap_Typ1*8)+5;
+volatile bit CMPDBC @ ((unsigned)&Driv_Cap_Typ1*8)+6;
+volatile bit CMPPOL @ ((unsigned)&Driv_Cap_Typ1*8)+7;
+
+
+volatile bit DREN6 @ ((unsigned)&Driv_Cap_Typ2*8)+0;
+volatile bit DREN7 @ ((unsigned)&Driv_Cap_Typ2*8)+1;
+volatile bit DREN8 @ ((unsigned)&Driv_Cap_Typ2*8)+2;
+
+# 18 "holychip_define.h"
+typedef unsigned char BOOL;
+
+typedef unsigned char u8;
+typedef unsigned short u16;
+typedef unsigned long u32;
+
+# 114
+void MotoDisplay(void);
+void MotoOn(void);
+void MotoOff(void);
+
+void LedSwitch(void);
+void LedDisplay(void);
+void LedOn(void);
+void LedOff(void);
+
+void PowOn(void);
+void bt_off(void);
+void PowOff(void);
+
+void ScanKey(void);
+void CountdownDisplay(void);
+
+# 15 "main.c"
+volatile u8 g_ucTimer10msCount = 0;
+volatile u8 g_ucTimerWorkCount = 0;
+
+volatile u16 SleepCount = 0;
+volatile u8 BIT_TIMER_10MS = 0;
+
+volatile u8 IsLight = 0;
+volatile u8 IsMotor = 0;
+
+volatile u8 flag_is_blue_tooth_open = 0;
+
+volatile u8 flag_is_device_open = 0;
+
+volatile u32 power_off_cnt = 0;
+
+volatile u16 longpress_cnt = 0;
+volatile u8 clink_event = 0;
+volatile u8 long_f = 0;
+volatile u8 holdOn_f = 0;
+
+void inital(void)
+{
+PORTB = 0X00;
+TRISB = 0X00;
+
+PHCON = 0XFF;
+
+PDCON = 0XFF;
+
+ODCON = 0X00;
+}
+
+void ramInitial(void)
+{
+FSR = 0X3f;
+do
+{
+INDF = 0;
+FSR--;
+} while (FSR != 0x0f);
+}
+
+# 62
+void DelayUs2x(unsigned char t)
+{
+while (--t)
+;
+}
+
+# 72
+void DelayMs(unsigned int t)
+{
+
+while (t--)
+{
+
+DelayUs2x(120);
+DelayUs2x(125);
+}
+}
+
+void user_init(void)
+{
+T1CR_AUXR = 0;
+
+PORTB = 0;
+
+
+
+
+TRISB = 0;
+
+TRISB |= (0x01 << 5) |
+(0x01 << 4) |
+(0x01 << 3) |
+(0x01 << 2);
+
+
+
+PHCON = 0XFF;
+
+PHCON &= ~((0x01 << 5) |
+(0x01 << 4) |
+(0x01 << 1) |
+(0x01 << 0));
+
+
+
+
+PDCON = 0xFF;
+
+
+PDCON &= ~(0x01 << 3);
+
+
+
+IOCB = 0X00;
+
+
+IOCB |= (0x01 << 5) |
+(0x01 << 4) |
+(0x01 << 3);
+
+PBIE = 0;
+
+
+
+
+ODCON = 0;
+
+
+ODCON |= (0x01 << 1) |
+(0x01 << 0);
+
+
+
+
+PORTB2 = 0;
+PORTB1 = 1;
+PORTB0 = 1;
+}
+
+void timer0_config(void)
+{
+T0 = 255 - 200 + 1;
+
+# 154
+OPTION = 0x00;
+PCON |= 0x90;
+T0IF = 0;
+
+
+}
+
+void InitRam(void)
+{
+BIT_TIMER_10MS = 0;
+IsLight = 0;
+IsMotor = 0;
+
+SleepCount = 0;
+flag_is_blue_tooth_open = 0;
+flag_is_device_open = 0;
+}
+
+void LedSwitch(void)
+{
+
+IsLight = !IsLight;
+}
+
+void LedDisplay()
+{
+if (IsLight == 1)
+{
+LedOn();
+}
+else
+{
+LedOff();
+}
+}
+
+void LedOn(void)
+{
+PORTB0 = 0;
+
+}
+
+void LedOff(void)
+{
+PORTB0 = 1;
+
+}
+
+void MotoSwitch(void)
+{
+IsMotor = !IsMotor;
+}
+
+void MotoOn(void)
+{
+PORTB1 = 0;
+
+}
+
+void MotoOff(void)
+{
+PORTB1 = 1;
+
+}
+
+void MotoDisplay(void)
+{
+if (IsMotor == 1)
+{
+MotoOn();
+}
+else
+{
+MotoOff();
+}
+}
+void PowOn(void)
+{
+
+ODCON &= ~(0x01 << 2);
+TRISB |= 0x01 << 2;
+PHCON &= ~(0x01 << 2);
+
+flag_is_blue_tooth_open = 1;
+}
+
+void bt_off(void)
+{
+
+PHCON |= 0x01 << 2;
+TRISB &= ~(0x01 << 2);
+ODCON |= 0x01 << 2;
+PORTB2 = 0;
+
+# 253
+DelayMs((u16)1000);
+}
+
+void PowOff(void)
+{
+
+TRISB |= 0x01 << 2;
+PHCON |= 0x01 << 2;
+}
+
+void CountdownDisplay(void)
+{
+
+
+if (flag_is_device_open)
+{
+
+power_off_cnt++;
+
+# 286
+if (power_off_cnt >= (u32)113042)
+
+
+
+
+{
+power_off_cnt = 0;
+
+
+PORTB0 = 1;
+PORTB1 = 1;
+IsLight = 0;
+IsMotor = 0;
+bt_off();
+flag_is_blue_tooth_open = 0;
+flag_is_device_open = 0;
+}
+}
+else
+{
+
+power_off_cnt = 0;
+}
+}
+void ScanKey(void)
+{
+
+if (PORTB5 == 0 ||
+PORTB4 == 0 ||
+PORTB3 == 1)
+{
+power_off_cnt = 0;
+SleepCount = 0;
+
+if (longpress_cnt < 0xffff)
+{
+longpress_cnt++;
+}
+
+if (longpress_cnt < 80)
+{
+
+if (PORTB5 == 0)
+{
+
+clink_event = 1;
+}
+else if (PORTB4 == 0)
+{
+
+clink_event = 2;
+}
+else if (PORTB3 == 1)
+{
+
+clink_event = 3;
+}
+}
+
+if (longpress_cnt >= 100)
+{
+
+clink_event = 0;
+
+if (PORTB3 == 1)
+{
+long_f = 1;
+
+if (g_ucTimerWorkCount < 0xff)
+{
+g_ucTimerWorkCount++;
+}
+PowOn();
+
+
+}
+}
+}
+else
+{
+
+longpress_cnt = 0;
+
+if (clink_event == 1)
+{
+
+clink_event = 0;
+
+MotoSwitch();
+}
+else if (clink_event == 2)
+{
+clink_event = 0;
+
+LedSwitch();
+}
+else if (clink_event == 3)
+{
+
+clink_event = 0;
+
+PowOn();
+
+g_ucTimerWorkCount++;
+holdOn_f = 1;
+}
+
+if (holdOn_f)
+{
+
+if (g_ucTimerWorkCount < 60)
+{
+g_ucTimerWorkCount++;
+}
+else
+{
+holdOn_f = 0;
+g_ucTimerWorkCount = 0;
+PowOff();
+}
+}
+
+if (long_f)
+{
+
+if (g_ucTimerWorkCount < 60)
+{
+
+g_ucTimerWorkCount++;
+}
+else
+{
+
+long_f = 0;
+g_ucTimerWorkCount = 0;
+PowOff();
+}
+}
+}
+}
+
+void interrupt interrupt_handle(void)
+{
+if (PBIF)
+{
+PBIF = 0;
+}
+
+if (T0IF)
+{
+T0IF = 0;
+T0 = 255 - 200 + 1;
+
+}
+
+g_ucTimer10msCount++;
+
+
+if (g_ucTimer10msCount >= (100))
+{
+g_ucTimer10msCount = 0;
+BIT_TIMER_10MS = 1;
+}
+}
+
+void CheckSleep()
+{
+
+if (flag_is_device_open)
+{
+
+SleepCount = 0;
+return;
+}
+
+if (SleepCount < 500)
+{
+SleepCount++;
+return;
+}
+
+# 485
+PORTB0 = 1;
+PORTB1 = 1;
+
+TRISB |= (0x01 << 1);
+TRISB |= (0x01 << 0);
+IsLight = 0;
+IsMotor = 0;
+bt_off();
+flag_is_blue_tooth_open = 0;
+
+T1CON = 0;
+PCON = 0;
+
+CMPCR = 0;
+CMPEN = 0;
+
+
+WDTEN = 0;
+T0IE = 0;
+
+INTECON = 0;
+TRISB |= (0x01 << 2);
+
+
+PDCON = 0xFF;
+
+PHCON = 0XFF;
+
+PHCON &= ~((0x01 << 5) |
+(0x01 << 4));
+
+
+IOCB = 0X00;
+IOCB |= (0x01 << 5) |
+(0x01 << 4) |
+(0x01 << 3);
+
+
+# 522
+#asm
+ movf PORTB, W;
+#endasm ;
+
+PBIF = 0;
+PBIE = 1;
+GIE = 0;
+
+
+# 530
+#asm
+ SLEEP;
+ nop;
+ nop;
+ nop;
+ nop;
+#endasm ;
+
+# 538
+#asm
+ movf PORTB, W;
+#endasm ;
+
+PBIE = 0;
+IOCB = 0;
+
+
+# 545
+#asm
+ clrwdt;
+#endasm ;
+WDTEN = 1;
+GIE = 1;
+T0IE = 1;
+
+user_init();
+SleepCount = 0;
+}
+
+void main(void)
+{
+ramInitial();
+inital();
+
+user_init();
+timer0_config();
+InitRam();
+
+T0IE = 1;
+GIE = 1;
+
+
+# 568
+#asm
+ clrwdt;
+#endasm ;
+
+DelayMs(500);
+
+while (1)
+{
+
+# 576
+#asm
+  clrwdt;
+#endasm ;
+
+
+if (BIT_TIMER_10MS)
+{
+BIT_TIMER_10MS = 0;
+
+ScanKey();
+CountdownDisplay();
+CheckSleep();
+}
+
+LedDisplay();
+MotoDisplay();
+
+if (flag_is_blue_tooth_open || IsLight || IsMotor)
+{
+flag_is_device_open = 1;
+}
+else
+{
+flag_is_device_open = 0;
+}
+}
+}
