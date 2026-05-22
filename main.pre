@@ -218,7 +218,7 @@ typedef unsigned char u8;
 typedef unsigned short u16;
 typedef unsigned long u32;
 
-# 114
+# 104
 void MotoDisplay(void);
 void MotoOn(void);
 void MotoOff(void);
@@ -317,8 +317,9 @@ TRISB |= (0x01 << 5) |
 
 PHCON = 0XFF;
 
+
 PHCON &= ~((0x01 << 5) |
-(0x01 << 4) |
+(0x01 << 3) |
 (0x01 << 1) |
 (0x01 << 0));
 
@@ -328,7 +329,7 @@ PHCON &= ~((0x01 << 5) |
 PDCON = 0xFF;
 
 
-PDCON &= ~(0x01 << 3);
+PDCON &= ~(0x01 << 4);
 
 
 
@@ -362,7 +363,7 @@ void timer0_config(void)
 {
 T0 = 255 - 200 + 1;
 
-# 154
+# 155
 OPTION = 0x00;
 PCON |= 0x90;
 T0IF = 0;
@@ -457,7 +458,7 @@ TRISB &= ~(0x01 << 2);
 ODCON |= 0x01 << 2;
 PORTB2 = 0;
 
-# 253
+# 254
 DelayMs((u16)1000);
 }
 
@@ -477,7 +478,7 @@ if (flag_is_device_open)
 
 power_off_cnt++;
 
-# 286
+# 287
 if (power_off_cnt >= (u32)113042)
 
 
@@ -506,8 +507,8 @@ void ScanKey(void)
 {
 
 if (PORTB5 == 0 ||
-PORTB4 == 0 ||
-PORTB3 == 1)
+PORTB3 == 0 ||
+PORTB4 == 1)
 {
 power_off_cnt = 0;
 SleepCount = 0;
@@ -525,12 +526,12 @@ if (PORTB5 == 0)
 
 clink_event = 1;
 }
-else if (PORTB4 == 0)
+else if (PORTB3 == 0)
 {
 
 clink_event = 2;
 }
-else if (PORTB3 == 1)
+else if (PORTB4 == 1)
 {
 
 clink_event = 3;
@@ -542,7 +543,7 @@ if (longpress_cnt >= 100)
 
 clink_event = 0;
 
-if (PORTB3 == 1)
+if (PORTB4 == 1)
 {
 long_f = 1;
 
@@ -659,7 +660,7 @@ SleepCount++;
 return;
 }
 
-# 485
+# 486
 PORTB0 = 1;
 PORTB1 = 1;
 
@@ -689,16 +690,16 @@ PDCON = 0xFF;
 PHCON = 0XFF;
 
 PHCON &= ~((0x01 << 5) |
-(0x01 << 4));
+(0x01 << 3));
 
 
-IOCB = 0X00;
+IOCB = 0x00;
 IOCB |= (0x01 << 5) |
 (0x01 << 4) |
 (0x01 << 3);
 
 
-# 522
+# 523
 #asm
  movf PORTB, W;
 #endasm ;
@@ -708,7 +709,7 @@ PBIE = 1;
 GIE = 0;
 
 
-# 530
+# 531
 #asm
  SLEEP;
  nop;
@@ -717,7 +718,7 @@ GIE = 0;
  nop;
 #endasm ;
 
-# 538
+# 539
 #asm
  movf PORTB, W;
 #endasm ;
@@ -726,7 +727,7 @@ PBIE = 0;
 IOCB = 0;
 
 
-# 545
+# 546
 #asm
  clrwdt;
 #endasm ;
@@ -751,7 +752,7 @@ T0IE = 1;
 GIE = 1;
 
 
-# 568
+# 569
 #asm
  clrwdt;
 #endasm ;
@@ -761,7 +762,7 @@ DelayMs(500);
 while (1)
 {
 
-# 576
+# 577
 #asm
   clrwdt;
 #endasm ;

@@ -4,7 +4,7 @@ Linker command line:
 
 --edf=D:\app\picc_compiler\dat\en_msgs.txt --msgdisable=1262,1487,1396:off \
   -cs -h+test_program_PWM.sym --cmf=test_program_PWM.cmf -z -Q16p012a0 \
-  -oC:\Users\PC\AppData\Local\Temp\selo.2 -Mtest_program_PWM.map -E1 \
+  -oC:\Users\PC\AppData\Local\Temp\slp0.2 -Mtest_program_PWM.map -E1 \
   -ver=XC8 -ASTACK=027h-03dh -pstack=STACK -ACODE=04h-03FEh \
   -ASTRCODE=04h-03FEh -ASTRING=04h-0FFh,0100h-01FFhx2,0300h-03FEh \
   -ACONST=04h-0FFh,0100h-01FFhx2,0300h-03FEh \

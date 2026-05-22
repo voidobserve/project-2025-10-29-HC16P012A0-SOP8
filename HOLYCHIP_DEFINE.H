@@ -78,18 +78,8 @@ typedef unsigned long u32;
 // 按键 3/4
 #define PORT_KEY_1 PORTB2
 #define PORT_KEY_2 PORTB4
-#define PORT_KEY_3 PORTB5
-// 具有PWM功能
-#define PORT_LED1 PORTB1 // pm2  led
-#define PORT_LED2 PORTB0 // pm1  moto
-#define PORT_LED3 PORTB3 // pm0  pwo
+#define PORT_KEY_3 PORTB5 
 
-#define PWM_LED0 PWM2P
-#define PWM_LED1 PWM1P
-#define PWM_LED2 PWM0P
-// 呼吸灯
-#define PORT_BLED PORTB4
- 
 #define TIMER_COUNT_10MS (100)
 
 #define g_cucTIMER_COUNT_STATE0 1
@@ -108,8 +98,8 @@ typedef unsigned long u32;
 #define PIN_LED_CTL PORTB0   // 控制灯光的引脚
 
 #define PIN_KEY_SCAN_MOTOR PORTB5 // 扫描按键的引脚 -- 控制电机
-#define PIN_KEY_SCAN_LED PORTB4   // 扫描按键的引脚 -- 控制灯光
-#define PIN_KEY_SCAN_BT PORTB3    // 扫描按键的引脚 -- 控制蓝牙
+#define PIN_KEY_SCAN_LED PORTB3   // 扫描按键的引脚 -- 控制灯光
+#define PIN_KEY_SCAN_BT PORTB4    // 扫描按键的引脚 -- 控制蓝牙
 
 void MotoDisplay(void);
 void MotoOn(void);

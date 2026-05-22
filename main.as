@@ -814,7 +814,7 @@ __pmaintext:
 ;;
 ;; *************** function _main *****************
 ;; Defined at:
-;;		line 556 in file "main.c"
+;;		line 557 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -858,69 +858,69 @@ __pmaintext:
 _main:	
 	opt stack 0
 
-;main.c: 558: ramInitial();
+;main.c: 559: ramInitial();
 
 ;incstack = 0
 ; Regs used in _main: [wreg+status,2+status,0+pclath+cstack]
 	fcall	_ramInitial
 
-;main.c: 559: inital();
+;main.c: 560: inital();
 	fcall	_inital
 
-;main.c: 561: user_init();
+;main.c: 562: user_init();
 	fcall	_user_init
 
-;main.c: 562: timer0_config();
+;main.c: 563: timer0_config();
 	fcall	_timer0_config
 
-;main.c: 563: InitRam();
+;main.c: 564: InitRam();
 	fcall	_InitRam
 
-;main.c: 565: T0IE = 1;
+;main.c: 566: T0IE = 1;
 	bsf	14,0	;volatile
 
-;main.c: 566: GIE = 1;
+;main.c: 567: GIE = 1;
 	bsf	14,7	;volatile
 	clrwdt	; ;# 
 
-;main.c: 572: DelayMs(500);
+;main.c: 573: DelayMs(500);
 	movlw	244
 	movwf	DelayMs@t
 	movlw	1
 	movwf	DelayMs@t+1
 	fcall	_DelayMs
 l474:	
-;main.c: 574: while (1)
+;main.c: 575: while (1)
 
 	clrwdt	; ;# 
 
-;main.c: 581: if (BIT_TIMER_10MS)
+;main.c: 582: if (BIT_TIMER_10MS)
 	movf	_BIT_TIMER_10MS,w	;volatile
 	btfsc	3,2
 	goto	l1440
 
-;main.c: 582: {
-;main.c: 583: BIT_TIMER_10MS = 0;
+;main.c: 583: {
+;main.c: 584: BIT_TIMER_10MS = 0;
 	clrf	_BIT_TIMER_10MS	;volatile
 
-;main.c: 585: ScanKey();
+;main.c: 586: ScanKey();
 	fcall	_ScanKey
 
-;main.c: 586: CountdownDisplay();
+;main.c: 587: CountdownDisplay();
 	fcall	_CountdownDisplay
 
-;main.c: 587: CheckSleep();
+;main.c: 588: CheckSleep();
 	fcall	_CheckSleep
 l1440:	
 
-;main.c: 588: }
-;main.c: 590: LedDisplay();
+;main.c: 589: }
+;main.c: 591: LedDisplay();
 	fcall	_LedDisplay
 
-;main.c: 591: MotoDisplay();
+;main.c: 592: MotoDisplay();
 	fcall	_MotoDisplay
 
-;main.c: 593: if (flag_is_blue_tooth_open || IsLight || IsMotor)
+;main.c: 594: if (flag_is_blue_tooth_open || IsLight || IsMotor)
 	movf	_flag_is_blue_tooth_open,w	;volatile
 	btfss	3,2
 	goto	l1450
@@ -931,18 +931,18 @@ l1440:
 	goto	l1452
 l1450:	
 
-;main.c: 594: {
-;main.c: 595: flag_is_device_open = 1;
+;main.c: 595: {
+;main.c: 596: flag_is_device_open = 1;
 	movlw	1
 	movwf	_flag_is_device_open	;volatile
 
-;main.c: 596: }
+;main.c: 597: }
 	goto	l474
 l1452:	
 
-;main.c: 597: else
-;main.c: 598: {
-;main.c: 599: flag_is_device_open = 0;
+;main.c: 598: else
+;main.c: 599: {
+;main.c: 600: flag_is_device_open = 0;
 	clrf	_flag_is_device_open	;volatile
 	goto	l474
 __end_of_main:	
@@ -952,7 +952,7 @@ __end_of_main:
 __ptext1:	
 ;; *************** function _timer0_config *****************
 ;; Defined at:
-;;		line 144 in file "main.c"
+;;		line 145 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -987,21 +987,21 @@ __ptext1:
 _timer0_config:	
 	opt stack 3
 
-;main.c: 146: T0 = 255 - 200 + 1;
+;main.c: 147: T0 = 255 - 200 + 1;
 
 ;incstack = 0
 ; Regs used in _timer0_config: [wreg+status,2+status,0]
 	movlw	56
 	movwf	1	;volatile
 
-;main.c: 154: OPTION = 0x00;
+;main.c: 155: OPTION = 0x00;
 	clrf	65	;volatile
 
-;main.c: 155: PCON |= 0x90;
+;main.c: 156: PCON |= 0x90;
 	movlw	144
 	iorwf	8,f	;volatile
 
-;main.c: 156: T0IF = 0;
+;main.c: 157: T0IF = 0;
 	bcf	14,3	;volatile
 	return
 __end_of_timer0_config:	
@@ -1135,7 +1135,7 @@ __end_of_inital:
 __ptext4:	
 ;; *************** function _ScanKey *****************
 ;; Defined at:
-;;		line 310 in file "main.c"
+;;		line 311 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -1173,31 +1173,31 @@ __ptext4:
 _ScanKey:	
 	opt stack 2
 
-;main.c: 313: if (PORTB5 == 0 ||
-;main.c: 314: PORTB4 == 0 ||
-;main.c: 315: PORTB3 == 1)
+;main.c: 314: if (PORTB5 == 0 ||
+;main.c: 315: PORTB3 == 0 ||
+;main.c: 316: PORTB4 == 1)
 
 ;incstack = 0
 ; Regs used in _ScanKey: [wreg+status,2+status,0+pclath+cstack]
 	btfsc	6,5	;volatile
-	btfss	6,4	;volatile
-	goto	l433
 	btfss	6,3	;volatile
+	goto	l433
+	btfss	6,4	;volatile
 	goto	l1298
 l433:	
 
-;main.c: 316: {
-;main.c: 317: power_off_cnt = 0;
+;main.c: 317: {
+;main.c: 318: power_off_cnt = 0;
 	clrf	_power_off_cnt	;volatile
 	clrf	_power_off_cnt+1	;volatile
 	clrf	_power_off_cnt+2	;volatile
 	clrf	_power_off_cnt+3	;volatile
 
-;main.c: 318: SleepCount = 0;
+;main.c: 319: SleepCount = 0;
 	clrf	_SleepCount	;volatile
 	clrf	_SleepCount+1	;volatile
 
-;main.c: 320: if (longpress_cnt < 0xffff)
+;main.c: 321: if (longpress_cnt < 0xffff)
 	incfsz	_longpress_cnt,w	;volatile
 	goto	l1274
 	incf	_longpress_cnt+1,w	;volatile
@@ -1205,15 +1205,15 @@ l433:
 	goto	l1276
 l1274:	
 
-;main.c: 321: {
-;main.c: 322: longpress_cnt++;
+;main.c: 322: {
+;main.c: 323: longpress_cnt++;
 	incf	_longpress_cnt,f	;volatile
 	btfsc	3,2
 	incf	_longpress_cnt+1,f	;volatile
 l1276:	
 
-;main.c: 323: }
-;main.c: 325: if (longpress_cnt < 80)
+;main.c: 324: }
+;main.c: 326: if (longpress_cnt < 80)
 	movlw	0
 	subwf	_longpress_cnt+1,w	;volatile
 	movlw	80
@@ -1222,45 +1222,45 @@ l1276:
 	btfsc	3,0
 	goto	l435
 
-;main.c: 326: {
-;main.c: 328: if (PORTB5 == 0)
+;main.c: 327: {
+;main.c: 329: if (PORTB5 == 0)
 	btfsc	6,5	;volatile
 	goto	l436
 
-;main.c: 329: {
-;main.c: 331: clink_event = 1;
+;main.c: 330: {
+;main.c: 332: clink_event = 1;
 	movlw	1
 	goto	L1
 l436:	
-;main.c: 332: }
+;main.c: 333: }
 
 
-;main.c: 333: else if (PORTB4 == 0)
-	btfsc	6,4	;volatile
+;main.c: 334: else if (PORTB3 == 0)
+	btfsc	6,3	;volatile
 	goto	l438
 
-;main.c: 334: {
-;main.c: 336: clink_event = 2;
+;main.c: 335: {
+;main.c: 337: clink_event = 2;
 	movlw	2
 	goto	L1
 l438:	
-;main.c: 337: }
+;main.c: 338: }
 
 
-;main.c: 338: else if (PORTB3 == 1)
-	btfss	6,3	;volatile
+;main.c: 339: else if (PORTB4 == 1)
+	btfss	6,4	;volatile
 	goto	l435
 
-;main.c: 339: {
-;main.c: 341: clink_event = 3;
+;main.c: 340: {
+;main.c: 342: clink_event = 3;
 	movlw	3
 L1:	
 	movwf	_clink_event	;volatile
 l435:	
 
-;main.c: 342: }
 ;main.c: 343: }
-;main.c: 345: if (longpress_cnt >= 100)
+;main.c: 344: }
+;main.c: 346: if (longpress_cnt >= 100)
 	movlw	0
 	subwf	_longpress_cnt+1,w	;volatile
 	movlw	100
@@ -1269,154 +1269,154 @@ l435:
 	btfss	3,0
 	return
 
-;main.c: 346: {
-;main.c: 348: clink_event = 0;
+;main.c: 347: {
+;main.c: 349: clink_event = 0;
 	clrf	_clink_event	;volatile
 
-;main.c: 350: if (PORTB3 == 1)
-	btfss	6,3	;volatile
+;main.c: 351: if (PORTB4 == 1)
+	btfss	6,4	;volatile
 	return
 
-;main.c: 351: {
-;main.c: 352: long_f = 1;
+;main.c: 352: {
+;main.c: 353: long_f = 1;
 	movlw	1
 	movwf	_long_f	;volatile
 
-;main.c: 354: if (g_ucTimerWorkCount < 0xff)
+;main.c: 355: if (g_ucTimerWorkCount < 0xff)
 	incfsz	_g_ucTimerWorkCount,w	;volatile
 
-;main.c: 355: {
-;main.c: 356: g_ucTimerWorkCount++;
+;main.c: 356: {
+;main.c: 357: g_ucTimerWorkCount++;
 	incf	_g_ucTimerWorkCount,f	;volatile
 
-;main.c: 357: }
-;main.c: 358: PowOn();
+;main.c: 358: }
+;main.c: 359: PowOn();
 	ljmp	l1202
 l1298:	
 
-;main.c: 364: else
-;main.c: 365: {
-;main.c: 367: longpress_cnt = 0;
+;main.c: 365: else
+;main.c: 366: {
+;main.c: 368: longpress_cnt = 0;
 	clrf	_longpress_cnt	;volatile
 	clrf	_longpress_cnt+1	;volatile
 
-;main.c: 369: if (clink_event == 1)
+;main.c: 370: if (clink_event == 1)
 	decfsz	_clink_event,w	;volatile
 	goto	l1306
 
-;main.c: 370: {
-;main.c: 372: clink_event = 0;
+;main.c: 371: {
+;main.c: 373: clink_event = 0;
 	clrf	_clink_event	;volatile
 
-;main.c: 374: MotoSwitch();
+;main.c: 375: MotoSwitch();
 	fcall	_MotoSwitch
 
-;main.c: 375: }
+;main.c: 376: }
 	goto	l1322
 l1306:	
 
-;main.c: 376: else if (clink_event == 2)
+;main.c: 377: else if (clink_event == 2)
 	movlw	2
 	xorwf	_clink_event,w	;volatile
 	btfss	3,2
 	goto	l1312
 
-;main.c: 377: {
-;main.c: 378: clink_event = 0;
+;main.c: 378: {
+;main.c: 379: clink_event = 0;
 	clrf	_clink_event	;volatile
 
-;main.c: 380: LedSwitch();
+;main.c: 381: LedSwitch();
 	fcall	_LedSwitch
 
-;main.c: 381: }
+;main.c: 382: }
 	goto	l1322
 l1312:	
 
-;main.c: 382: else if (clink_event == 3)
+;main.c: 383: else if (clink_event == 3)
 	movlw	3
 	xorwf	_clink_event,w	;volatile
 	btfss	3,2
 	goto	l1322
 
-;main.c: 383: {
-;main.c: 385: clink_event = 0;
+;main.c: 384: {
+;main.c: 386: clink_event = 0;
 	clrf	_clink_event	;volatile
 
-;main.c: 387: PowOn();
+;main.c: 388: PowOn();
 	fcall	_PowOn
 
-;main.c: 389: g_ucTimerWorkCount++;
+;main.c: 390: g_ucTimerWorkCount++;
 	incf	_g_ucTimerWorkCount,f	;volatile
 
-;main.c: 390: holdOn_f = 1;
+;main.c: 391: holdOn_f = 1;
 	movlw	1
 	movwf	_holdOn_f	;volatile
 l1322:	
 
-;main.c: 391: }
-;main.c: 393: if (holdOn_f)
+;main.c: 392: }
+;main.c: 394: if (holdOn_f)
 	movf	_holdOn_f,w	;volatile
 	btfsc	3,2
 	goto	l1332
 
-;main.c: 394: {
-;main.c: 396: if (g_ucTimerWorkCount < 60)
+;main.c: 395: {
+;main.c: 397: if (g_ucTimerWorkCount < 60)
 	movlw	60
 	subwf	_g_ucTimerWorkCount,w	;volatile
 	btfsc	3,0
 	goto	l1328
 
-;main.c: 397: {
-;main.c: 398: g_ucTimerWorkCount++;
+;main.c: 398: {
+;main.c: 399: g_ucTimerWorkCount++;
 	incf	_g_ucTimerWorkCount,f	;volatile
 
-;main.c: 399: }
+;main.c: 400: }
 	goto	l1332
 l1328:	
 
-;main.c: 400: else
-;main.c: 401: {
-;main.c: 402: holdOn_f = 0;
+;main.c: 401: else
+;main.c: 402: {
+;main.c: 403: holdOn_f = 0;
 	clrf	_holdOn_f	;volatile
 
-;main.c: 403: g_ucTimerWorkCount = 0;
+;main.c: 404: g_ucTimerWorkCount = 0;
 	clrf	_g_ucTimerWorkCount	;volatile
 
-;main.c: 404: PowOff();
+;main.c: 405: PowOff();
 	fcall	_PowOff
 l1332:	
 
-;main.c: 405: }
 ;main.c: 406: }
-;main.c: 408: if (long_f)
+;main.c: 407: }
+;main.c: 409: if (long_f)
 	movf	_long_f,w	;volatile
 	btfsc	3,2
 	return
 
-;main.c: 409: {
-;main.c: 411: if (g_ucTimerWorkCount < 60)
+;main.c: 410: {
+;main.c: 412: if (g_ucTimerWorkCount < 60)
 	movlw	60
 	subwf	_g_ucTimerWorkCount,w	;volatile
 	btfsc	3,0
 	goto	l1338
 
-;main.c: 412: {
-;main.c: 414: g_ucTimerWorkCount++;
+;main.c: 413: {
+;main.c: 415: g_ucTimerWorkCount++;
 	incf	_g_ucTimerWorkCount,f	;volatile
 
-;main.c: 415: }
+;main.c: 416: }
 	return
 l1338:	
 
-;main.c: 416: else
-;main.c: 417: {
-;main.c: 419: long_f = 0;
+;main.c: 417: else
+;main.c: 418: {
+;main.c: 420: long_f = 0;
 	clrf	_long_f	;volatile
 
-;main.c: 420: g_ucTimerWorkCount = 0;
+;main.c: 421: g_ucTimerWorkCount = 0;
 	clrf	_g_ucTimerWorkCount	;volatile
 
-;main.c: 421: PowOff();
+;main.c: 422: PowOff();
 	ljmp	l1210
 __end_of_ScanKey:	
 	opt stack 0
@@ -1425,7 +1425,7 @@ __end_of_ScanKey:
 __ptext5:	
 ;; *************** function _PowOn *****************
 ;; Defined at:
-;;		line 230 in file "main.c"
+;;		line 231 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -1464,16 +1464,16 @@ l1202:
 ; Regs used in _PowOn: [wreg]
 
 
-;main.c: 233: ODCON &= ~(0x01 << 2);
+;main.c: 234: ODCON &= ~(0x01 << 2);
 	bcf	12,2	;volatile
 
-;main.c: 234: TRISB |= 0x01 << 2;
+;main.c: 235: TRISB |= 0x01 << 2;
 	bsf	70,2	;volatile
 
-;main.c: 235: PHCON &= ~(0x01 << 2);
+;main.c: 236: PHCON &= ~(0x01 << 2);
 	bcf	13,2	;volatile
 
-;main.c: 237: flag_is_blue_tooth_open = 1;
+;main.c: 238: flag_is_blue_tooth_open = 1;
 	movlw	1
 	movwf	_flag_is_blue_tooth_open	;volatile
 	return
@@ -1484,7 +1484,7 @@ __end_of_PowOn:
 __ptext6:	
 ;; *************** function _PowOff *****************
 ;; Defined at:
-;;		line 256 in file "main.c"
+;;		line 257 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -1523,10 +1523,10 @@ l1210:
 ; Regs used in _PowOff: []
 
 
-;main.c: 259: TRISB |= 0x01 << 2;
+;main.c: 260: TRISB |= 0x01 << 2;
 	bsf	70,2	;volatile
 
-;main.c: 260: PHCON |= 0x01 << 2;
+;main.c: 261: PHCON |= 0x01 << 2;
 	bsf	13,2	;volatile
 	return
 __end_of_PowOff:	
@@ -1536,7 +1536,7 @@ __end_of_PowOff:
 __ptext7:	
 ;; *************** function _MotoSwitch *****************
 ;; Defined at:
-;;		line 202 in file "main.c"
+;;		line 203 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -1571,7 +1571,7 @@ __ptext7:
 _MotoSwitch:	
 	opt stack 2
 
-;main.c: 204: IsMotor = !IsMotor;
+;main.c: 205: IsMotor = !IsMotor;
 
 ;incstack = 0
 ; Regs used in _MotoSwitch: [wreg+status,2+status,0]
@@ -1592,7 +1592,7 @@ __end_of_MotoSwitch:
 __ptext8:	
 ;; *************** function _LedSwitch *****************
 ;; Defined at:
-;;		line 172 in file "main.c"
+;;		line 173 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -1627,7 +1627,7 @@ __ptext8:
 _LedSwitch:	
 	opt stack 2
 
-;main.c: 175: IsLight = !IsLight;
+;main.c: 176: IsLight = !IsLight;
 
 ;incstack = 0
 ; Regs used in _LedSwitch: [wreg+status,2+status,0]
@@ -1648,7 +1648,7 @@ __end_of_LedSwitch:
 __ptext9:	
 ;; *************** function _MotoDisplay *****************
 ;; Defined at:
-;;		line 219 in file "main.c"
+;;		line 220 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -1684,23 +1684,23 @@ __ptext9:
 _MotoDisplay:	
 	opt stack 2
 
-;main.c: 221: if (IsMotor == 1)
+;main.c: 222: if (IsMotor == 1)
 
 ;incstack = 0
 ; Regs used in _MotoDisplay: [wreg+status,2+status,0+pclath+cstack]
 	decfsz	_IsMotor,w	;volatile
 	goto	l1246
 
-;main.c: 222: {
-;main.c: 223: MotoOn();
+;main.c: 223: {
+;main.c: 224: MotoOn();
 	ljmp	l1198
 l1246:	
-;main.c: 224: }
+;main.c: 225: }
 
 
-;main.c: 225: else
-;main.c: 226: {
-;main.c: 227: MotoOff();
+;main.c: 226: else
+;main.c: 227: {
+;main.c: 228: MotoOff();
 	ljmp	l1200
 __end_of_MotoDisplay:	
 	opt stack 0
@@ -1709,7 +1709,7 @@ __end_of_MotoDisplay:
 __ptext10:	
 ;; *************** function _MotoOn *****************
 ;; Defined at:
-;;		line 207 in file "main.c"
+;;		line 208 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -1748,7 +1748,7 @@ l1198:
 ; Regs used in _MotoOn: []
 
 
-;main.c: 209: PORTB1 = 0;
+;main.c: 210: PORTB1 = 0;
 	bcf	6,1	;volatile
 	return
 __end_of_MotoOn:	
@@ -1758,7 +1758,7 @@ __end_of_MotoOn:
 __ptext11:	
 ;; *************** function _MotoOff *****************
 ;; Defined at:
-;;		line 213 in file "main.c"
+;;		line 214 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -1797,7 +1797,7 @@ l1200:
 ; Regs used in _MotoOff: []
 
 
-;main.c: 215: PORTB1 = 1;
+;main.c: 216: PORTB1 = 1;
 	bsf	6,1	;volatile
 	return
 __end_of_MotoOff:	
@@ -1807,7 +1807,7 @@ __end_of_MotoOff:
 __ptext12:	
 ;; *************** function _LedDisplay *****************
 ;; Defined at:
-;;		line 178 in file "main.c"
+;;		line 179 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -1843,23 +1843,23 @@ __ptext12:
 _LedDisplay:	
 	opt stack 2
 
-;main.c: 180: if (IsLight == 1)
+;main.c: 181: if (IsLight == 1)
 
 ;incstack = 0
 ; Regs used in _LedDisplay: [wreg+status,2+status,0+pclath+cstack]
 	decfsz	_IsLight,w	;volatile
 	goto	l1240
 
-;main.c: 181: {
-;main.c: 182: LedOn();
+;main.c: 182: {
+;main.c: 183: LedOn();
 	ljmp	l1192
 l1240:	
-;main.c: 183: }
+;main.c: 184: }
 
 
-;main.c: 184: else
-;main.c: 185: {
-;main.c: 186: LedOff();
+;main.c: 185: else
+;main.c: 186: {
+;main.c: 187: LedOff();
 	ljmp	l1194
 __end_of_LedDisplay:	
 	opt stack 0
@@ -1868,7 +1868,7 @@ __end_of_LedDisplay:
 __ptext13:	
 ;; *************** function _LedOn *****************
 ;; Defined at:
-;;		line 190 in file "main.c"
+;;		line 191 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -1907,7 +1907,7 @@ l1192:
 ; Regs used in _LedOn: []
 
 
-;main.c: 192: PORTB0 = 0;
+;main.c: 193: PORTB0 = 0;
 	bcf	6,0	;volatile
 	return
 __end_of_LedOn:	
@@ -1917,7 +1917,7 @@ __end_of_LedOn:
 __ptext14:	
 ;; *************** function _LedOff *****************
 ;; Defined at:
-;;		line 196 in file "main.c"
+;;		line 197 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -1956,7 +1956,7 @@ l1194:
 ; Regs used in _LedOff: []
 
 
-;main.c: 198: PORTB0 = 1;
+;main.c: 199: PORTB0 = 1;
 	bsf	6,0	;volatile
 	return
 __end_of_LedOff:	
@@ -1966,7 +1966,7 @@ __end_of_LedOff:
 __ptext15:	
 ;; *************** function _InitRam *****************
 ;; Defined at:
-;;		line 161 in file "main.c"
+;;		line 162 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -2001,26 +2001,26 @@ __ptext15:
 _InitRam:	
 	opt stack 3
 
-;main.c: 163: BIT_TIMER_10MS = 0;
+;main.c: 164: BIT_TIMER_10MS = 0;
 
 ;incstack = 0
 ; Regs used in _InitRam: [status,2]
 	clrf	_BIT_TIMER_10MS	;volatile
 
-;main.c: 164: IsLight = 0;
+;main.c: 165: IsLight = 0;
 	clrf	_IsLight	;volatile
 
-;main.c: 165: IsMotor = 0;
+;main.c: 166: IsMotor = 0;
 	clrf	_IsMotor	;volatile
 
-;main.c: 167: SleepCount = 0;
+;main.c: 168: SleepCount = 0;
 	clrf	_SleepCount	;volatile
 	clrf	_SleepCount+1	;volatile
 
-;main.c: 168: flag_is_blue_tooth_open = 0;
+;main.c: 169: flag_is_blue_tooth_open = 0;
 	clrf	_flag_is_blue_tooth_open	;volatile
 
-;main.c: 169: flag_is_device_open = 0;
+;main.c: 170: flag_is_device_open = 0;
 	clrf	_flag_is_device_open	;volatile
 	return
 __end_of_InitRam:	
@@ -2030,7 +2030,7 @@ __end_of_InitRam:
 __ptext16:	
 ;; *************** function _CountdownDisplay *****************
 ;; Defined at:
-;;		line 263 in file "main.c"
+;;		line 264 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -2065,7 +2065,7 @@ __ptext16:
 _CountdownDisplay:	
 	opt stack 0
 
-;main.c: 267: if (flag_is_device_open)
+;main.c: 268: if (flag_is_device_open)
 
 ;incstack = 0
 ; Regs used in _CountdownDisplay: [wreg+status,2+status,0+pclath+cstack]
@@ -2073,8 +2073,8 @@ _CountdownDisplay:
 	btfsc	3,2
 	goto	l425
 
-;main.c: 268: {
-;main.c: 270: power_off_cnt++;
+;main.c: 269: {
+;main.c: 271: power_off_cnt++;
 	incf	_power_off_cnt,f	;volatile
 	btfsc	3,2
 	incf	_power_off_cnt+1,f	;volatile
@@ -2083,7 +2083,7 @@ _CountdownDisplay:
 	btfsc	3,2
 	incf	_power_off_cnt+3,f	;volatile
 
-;main.c: 286: if (power_off_cnt >= (u32)113042)
+;main.c: 287: if (power_off_cnt >= (u32)113042)
 	movf	_power_off_cnt+3,w	;volatile
 	btfss	3,2
 	goto	l1254
@@ -2102,39 +2102,39 @@ u493:
 	return
 l1254:	
 
-;main.c: 291: {
-;main.c: 292: power_off_cnt = 0;
+;main.c: 292: {
+;main.c: 293: power_off_cnt = 0;
 	clrf	_power_off_cnt	;volatile
 	clrf	_power_off_cnt+1	;volatile
 	clrf	_power_off_cnt+2	;volatile
 	clrf	_power_off_cnt+3	;volatile
 
-;main.c: 295: PORTB0 = 1;
+;main.c: 296: PORTB0 = 1;
 	bsf	6,0	;volatile
 
-;main.c: 296: PORTB1 = 1;
+;main.c: 297: PORTB1 = 1;
 	bsf	6,1	;volatile
 
-;main.c: 297: IsLight = 0;
+;main.c: 298: IsLight = 0;
 	clrf	_IsLight	;volatile
 
-;main.c: 298: IsMotor = 0;
+;main.c: 299: IsMotor = 0;
 	clrf	_IsMotor	;volatile
 
-;main.c: 299: bt_off();
+;main.c: 300: bt_off();
 	fcall	_bt_off
 
-;main.c: 300: flag_is_blue_tooth_open = 0;
+;main.c: 301: flag_is_blue_tooth_open = 0;
 	clrf	_flag_is_blue_tooth_open	;volatile
 
-;main.c: 301: flag_is_device_open = 0;
+;main.c: 302: flag_is_device_open = 0;
 	clrf	_flag_is_device_open	;volatile
 	return
 l425:	
 
-;main.c: 304: else
-;main.c: 305: {
-;main.c: 307: power_off_cnt = 0;
+;main.c: 305: else
+;main.c: 306: {
+;main.c: 308: power_off_cnt = 0;
 	clrf	_power_off_cnt	;volatile
 	clrf	_power_off_cnt+1	;volatile
 	clrf	_power_off_cnt+2	;volatile
@@ -2147,7 +2147,7 @@ __end_of_CountdownDisplay:
 __ptext17:	
 ;; *************** function _CheckSleep *****************
 ;; Defined at:
-;;		line 451 in file "main.c"
+;;		line 452 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -2183,7 +2183,7 @@ __ptext17:
 _CheckSleep:	
 	opt stack 0
 
-;main.c: 454: if (flag_is_device_open)
+;main.c: 455: if (flag_is_device_open)
 
 ;incstack = 0
 ; Regs used in _CheckSleep: [wreg+status,2+status,0+pclath+cstack]
@@ -2192,15 +2192,15 @@ _CheckSleep:
 	goto	l1348
 l1344:	
 
-;main.c: 455: {
-;main.c: 457: SleepCount = 0;
+;main.c: 456: {
+;main.c: 458: SleepCount = 0;
 	clrf	_SleepCount	;volatile
 	clrf	_SleepCount+1	;volatile
 	return
 l1348:	
 
-;main.c: 459: }
-;main.c: 461: if (SleepCount < 500)
+;main.c: 460: }
+;main.c: 462: if (SleepCount < 500)
 	movlw	1
 	subwf	_SleepCount+1,w	;volatile
 	movlw	244
@@ -2209,91 +2209,91 @@ l1348:
 	btfsc	3,0
 	goto	l469
 
-;main.c: 462: {
-;main.c: 463: SleepCount++;
+;main.c: 463: {
+;main.c: 464: SleepCount++;
 	incf	_SleepCount,f	;volatile
 	btfsc	3,2
 	incf	_SleepCount+1,f	;volatile
 	return
 l469:	
 
-;main.c: 465: }
-;main.c: 485: PORTB0 = 1;
+;main.c: 466: }
+;main.c: 486: PORTB0 = 1;
 	bsf	6,0	;volatile
 
-;main.c: 486: PORTB1 = 1;
+;main.c: 487: PORTB1 = 1;
 	bsf	6,1	;volatile
 
-;main.c: 488: TRISB |= (0x01 << 1);
+;main.c: 489: TRISB |= (0x01 << 1);
 	bsf	70,1	;volatile
 
-;main.c: 489: TRISB |= (0x01 << 0);
+;main.c: 490: TRISB |= (0x01 << 0);
 	bsf	70,0	;volatile
 
-;main.c: 490: IsLight = 0;
+;main.c: 491: IsLight = 0;
 	clrf	_IsLight	;volatile
 
-;main.c: 491: IsMotor = 0;
+;main.c: 492: IsMotor = 0;
 	clrf	_IsMotor	;volatile
 
-;main.c: 492: bt_off();
+;main.c: 493: bt_off();
 	fcall	_bt_off
 
-;main.c: 493: flag_is_blue_tooth_open = 0;
+;main.c: 494: flag_is_blue_tooth_open = 0;
 	clrf	_flag_is_blue_tooth_open	;volatile
 
-;main.c: 495: T1CON = 0;
+;main.c: 496: T1CON = 0;
 	clrf	76	;volatile
 
-;main.c: 496: PCON = 0;
+;main.c: 497: PCON = 0;
 	clrf	8	;volatile
 
-;main.c: 498: CMPCR = 0;
+;main.c: 499: CMPCR = 0;
 	clrf	83	;volatile
 
-;main.c: 499: CMPEN = 0;
+;main.c: 500: CMPEN = 0;
 	bcf	8,0	;volatile
 
-;main.c: 502: WDTEN = 0;
+;main.c: 503: WDTEN = 0;
 	bcf	65,7	;volatile
 
-;main.c: 503: T0IE = 0;
+;main.c: 504: T0IE = 0;
 	bcf	14,0	;volatile
 
-;main.c: 505: INTECON = 0;
+;main.c: 506: INTECON = 0;
 	clrf	14	;volatile
 
-;main.c: 506: TRISB |= (0x01 << 2);
+;main.c: 507: TRISB |= (0x01 << 2);
 	bsf	70,2	;volatile
 
-;main.c: 509: PDCON = 0xFF;
+;main.c: 510: PDCON = 0xFF;
 	movlw	255
 	movwf	11	;volatile
 
-;main.c: 511: PHCON = 0XFF;
+;main.c: 512: PHCON = 0XFF;
 	movwf	13	;volatile
 
-;main.c: 513: PHCON &= ~((0x01 << 5) |
-;main.c: 514: (0x01 << 4));
-	movlw	207
+;main.c: 514: PHCON &= ~((0x01 << 5) |
+;main.c: 515: (0x01 << 3));
+	movlw	215
 	andwf	13,f	;volatile
 
-;main.c: 517: IOCB = 0X00;
+;main.c: 518: IOCB = 0x00;
 	clrf	9	;volatile
 
-;main.c: 518: IOCB |= (0x01 << 5) |
-;main.c: 519: (0x01 << 4) |
-;main.c: 520: (0x01 << 3);
+;main.c: 519: IOCB |= (0x01 << 5) |
+;main.c: 520: (0x01 << 4) |
+;main.c: 521: (0x01 << 3);
 	movlw	56
 	iorwf	9,f	;volatile
 
-;main.c: 526: PBIF = 0;
+;main.c: 527: PBIF = 0;
 	bcf	14,4	;volatile
 
-;main.c: 527: PBIE = 1;
+;main.c: 528: PBIE = 1;
 	bsf	14,1	;volatile
 
-;main.c: 528: GIE = 0;
+;main.c: 529: GIE = 0;
 	bcf	14,7	;volatile
 	sleep	; ;# 
 	nop	; ;# 
@@ -2302,23 +2302,23 @@ l469:
 	nop	; ;# 
 	movf	6,w	; ;# 
 
-;main.c: 542: PBIE = 0;
+;main.c: 543: PBIE = 0;
 	bcf	14,1	;volatile
 
-;main.c: 543: IOCB = 0;
+;main.c: 544: IOCB = 0;
 	clrf	9	;volatile
 	clrwdt	; ;# 
 
-;main.c: 548: WDTEN = 1;
+;main.c: 549: WDTEN = 1;
 	bsf	65,7	;volatile
 
-;main.c: 549: GIE = 1;
+;main.c: 550: GIE = 1;
 	bsf	14,7	;volatile
 
-;main.c: 550: T0IE = 1;
+;main.c: 551: T0IE = 1;
 	bsf	14,0	;volatile
 
-;main.c: 552: user_init();
+;main.c: 553: user_init();
 	fcall	_user_init
 	goto	l1344
 __end_of_CheckSleep:	
@@ -2387,47 +2387,47 @@ _user_init:
 	movlw	255
 	movwf	13	;volatile
 
-;main.c: 103: PHCON &= ~((0x01 << 5) |
-;main.c: 104: (0x01 << 4) |
-;main.c: 105: (0x01 << 1) |
-;main.c: 106: (0x01 << 0));
-	movlw	204
+;main.c: 104: PHCON &= ~((0x01 << 5) |
+;main.c: 105: (0x01 << 3) |
+;main.c: 106: (0x01 << 1) |
+;main.c: 107: (0x01 << 0));
+	movlw	212
 	andwf	13,f	;volatile
 
-;main.c: 111: PDCON = 0xFF;
+;main.c: 112: PDCON = 0xFF;
 	movlw	255
 	movwf	11	;volatile
 
-;main.c: 114: PDCON &= ~(0x01 << 3);
-	bcf	11,3	;volatile
+;main.c: 115: PDCON &= ~(0x01 << 4);
+	bcf	11,4	;volatile
 
-;main.c: 118: IOCB = 0X00;
+;main.c: 119: IOCB = 0X00;
 	clrf	9	;volatile
 
-;main.c: 121: IOCB |= (0x01 << 5) |
-;main.c: 122: (0x01 << 4) |
-;main.c: 123: (0x01 << 3);
+;main.c: 122: IOCB |= (0x01 << 5) |
+;main.c: 123: (0x01 << 4) |
+;main.c: 124: (0x01 << 3);
 	movlw	56
 	iorwf	9,f	;volatile
 
-;main.c: 125: PBIE = 0;
+;main.c: 126: PBIE = 0;
 	bcf	14,1	;volatile
 
-;main.c: 130: ODCON = 0;
+;main.c: 131: ODCON = 0;
 	clrf	12	;volatile
 
-;main.c: 133: ODCON |= (0x01 << 1) |
-;main.c: 134: (0x01 << 0);
+;main.c: 134: ODCON |= (0x01 << 1) |
+;main.c: 135: (0x01 << 0);
 	movlw	3
 	iorwf	12,f	;volatile
 
-;main.c: 139: PORTB2 = 0;
+;main.c: 140: PORTB2 = 0;
 	bcf	6,2	;volatile
 
-;main.c: 140: PORTB1 = 1;
+;main.c: 141: PORTB1 = 1;
 	bsf	6,1	;volatile
 
-;main.c: 141: PORTB0 = 1;
+;main.c: 142: PORTB0 = 1;
 	bsf	6,0	;volatile
 	return
 __end_of_user_init:	
@@ -2437,7 +2437,7 @@ __end_of_user_init:
 __ptext19:	
 ;; *************** function _bt_off *****************
 ;; Defined at:
-;;		line 240 in file "main.c"
+;;		line 241 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -2473,22 +2473,22 @@ __ptext19:
 _bt_off:	
 	opt stack 0
 
-;main.c: 243: PHCON |= 0x01 << 2;
+;main.c: 244: PHCON |= 0x01 << 2;
 
 ;incstack = 0
 ; Regs used in _bt_off: [wreg+status,2+status,0+pclath+cstack]
 	bsf	13,2	;volatile
 
-;main.c: 244: TRISB &= ~(0x01 << 2);
+;main.c: 245: TRISB &= ~(0x01 << 2);
 	bcf	70,2	;volatile
 
-;main.c: 245: ODCON |= 0x01 << 2;
+;main.c: 246: ODCON |= 0x01 << 2;
 	bsf	12,2	;volatile
 
-;main.c: 246: PORTB2 = 0;
+;main.c: 247: PORTB2 = 0;
 	bcf	6,2	;volatile
 
-;main.c: 253: DelayMs((u16)1000);
+;main.c: 254: DelayMs((u16)1000);
 	movlw	232
 	movwf	DelayMs@t
 	movlw	3
@@ -2623,7 +2623,7 @@ __end_of_DelayUs2x:
 __ptext22:	
 ;; *************** function _interrupt_handle *****************
 ;; Defined at:
-;;		line 427 in file "main.c"
+;;		line 428 in file "main.c"
 ;; Parameters:    Size  Location     Type
 ;;		None
 ;; Auto vars:     Size  Location     Type
@@ -2657,42 +2657,42 @@ __ptext22:
 _interrupt_handle:	
 	opt stack 0
 
-;main.c: 429: if (PBIF)
+;main.c: 430: if (PBIF)
 	btfsc	14,4	;volatile
 
-;main.c: 430: {
-;main.c: 431: PBIF = 0;
+;main.c: 431: {
+;main.c: 432: PBIF = 0;
 	bcf	14,4	;volatile
 
-;main.c: 432: }
-;main.c: 434: if (T0IF)
+;main.c: 433: }
+;main.c: 435: if (T0IF)
 	btfss	14,3	;volatile
 	goto	i1l1412
 
-;main.c: 435: {
-;main.c: 436: T0IF = 0;
+;main.c: 436: {
+;main.c: 437: T0IF = 0;
 	bcf	14,3	;volatile
 
-;main.c: 437: T0 = 255 - 200 + 1;
+;main.c: 438: T0 = 255 - 200 + 1;
 	movlw	56
 	movwf	1	;volatile
 i1l1412:	
 
-;main.c: 439: }
-;main.c: 441: g_ucTimer10msCount++;
+;main.c: 440: }
+;main.c: 442: g_ucTimer10msCount++;
 	incf	_g_ucTimer10msCount,f	;volatile
 
-;main.c: 444: if (g_ucTimer10msCount >= (100))
+;main.c: 445: if (g_ucTimer10msCount >= (100))
 	movlw	100
 	subwf	_g_ucTimer10msCount,w	;volatile
 	btfss	3,0
 	goto	i1l464
 
-;main.c: 445: {
-;main.c: 446: g_ucTimer10msCount = 0;
+;main.c: 446: {
+;main.c: 447: g_ucTimer10msCount = 0;
 	clrf	_g_ucTimer10msCount	;volatile
 
-;main.c: 447: BIT_TIMER_10MS = 1;
+;main.c: 448: BIT_TIMER_10MS = 1;
 	movlw	1
 	movwf	_BIT_TIMER_10MS	;volatile
 i1l464:	

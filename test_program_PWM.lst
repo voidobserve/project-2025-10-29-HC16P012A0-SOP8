@@ -1,7 +1,7 @@
 
 
 Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408 
-                                                                                               Thu Nov 06 11:38:45 2025
+                                                                                               Mon May 11 13:43:37 2026
 
 
      1                           	processor	16p012a0
@@ -484,7 +484,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
    470 ;;
    471 ;; *************** function _main *****************
    472 ;; Defined at:
-   473 ;;		line 556 in file "main.c"
+   473 ;;		line 557 in file "main.c"
    474 ;; Parameters:    Size  Location     Type
    475 ;;		None
    476 ;; Auto vars:     Size  Location     Type
@@ -523,31 +523,31 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
    509                           ;psect for function _main
    510                           
    511                           
-   512                           ;main.c: 558: ramInitial();
+   512                           ;main.c: 559: ramInitial();
    513                           ;incstack = 0
    514                           ; Regs used in _main: [wreg+status,2+status,0+pclath+cstack]
    515  00DF  2140               	fcall	_ramInitial
    516                           
-   517                           ;main.c: 559: inital();
+   517                           ;main.c: 560: inital();
    518  00E0  2171               	fcall	_inital
    519                           
-   520                           ;main.c: 561: user_init();
+   520                           ;main.c: 562: user_init();
    521  00E1  2103               	fcall	_user_init
    522                           
-   523                           ;main.c: 562: timer0_config();
+   523                           ;main.c: 563: timer0_config();
    524  00E2  216A               	fcall	_timer0_config
    525                           
-   526                           ;main.c: 563: InitRam();
+   526                           ;main.c: 564: InitRam();
    527  00E3  2162               	fcall	_InitRam
    528                           
-   529                           ;main.c: 565: T0IE = 1;
+   529                           ;main.c: 566: T0IE = 1;
    530  00E4  140E               	bsf	14,0	;volatile
    531                           
-   532                           ;main.c: 566: GIE = 1;
+   532                           ;main.c: 567: GIE = 1;
    533  00E5  178E               	bsf	14,7	;volatile
    534  00E6  0064               	clrwdt	; ;# 
    535                           
-   536                           ;main.c: 572: DelayMs(500);
+   536                           ;main.c: 573: DelayMs(500);
    537  00E7  30F4               	movlw	244
    538  00E8  00A5               	movwf	DelayMs@t
    539  00E9  3001               	movlw	1
@@ -555,36 +555,36 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
    541  00EB  2130               	fcall	_DelayMs
    542  00EC                     l474:	
    543                           
-   544                           ;main.c: 574: while (1)
+   544                           ;main.c: 575: while (1)
    545  00EC  0064               	clrwdt	; ;# 
    546                           
-   547                           ;main.c: 581: if (BIT_TIMER_10MS)
+   547                           ;main.c: 582: if (BIT_TIMER_10MS)
    548  00ED  081F               	movf	_BIT_TIMER_10MS,w	;volatile
    549  00EE  1903               	btfsc	3,2
    550  00EF  28F4               	goto	l1440
    551                           
-   552                           ;main.c: 582: {
-   553                           ;main.c: 583: BIT_TIMER_10MS = 0;
+   552                           ;main.c: 583: {
+   553                           ;main.c: 584: BIT_TIMER_10MS = 0;
    554  00F0  019F               	clrf	_BIT_TIMER_10MS	;volatile
    555                           
-   556                           ;main.c: 585: ScanKey();
+   556                           ;main.c: 586: ScanKey();
    557  00F1  2017               	fcall	_ScanKey
    558                           
-   559                           ;main.c: 586: CountdownDisplay();
+   559                           ;main.c: 587: CountdownDisplay();
    560  00F2  20B5               	fcall	_CountdownDisplay
    561                           
-   562                           ;main.c: 587: CheckSleep();
+   562                           ;main.c: 588: CheckSleep();
    563  00F3  207B               	fcall	_CheckSleep
    564  00F4                     l1440:	
    565                           
-   566                           ;main.c: 588: }
-   567                           ;main.c: 590: LedDisplay();
+   566                           ;main.c: 589: }
+   567                           ;main.c: 591: LedDisplay();
    568  00F4  2182               	fcall	_LedDisplay
    569                           
-   570                           ;main.c: 591: MotoDisplay();
+   570                           ;main.c: 592: MotoDisplay();
    571  00F5  217E               	fcall	_MotoDisplay
    572                           
-   573                           ;main.c: 593: if (flag_is_blue_tooth_open || IsLight || IsMotor)
+   573                           ;main.c: 594: if (flag_is_blue_tooth_open || IsLight || IsMotor)
    574  00F6  081C               	movf	_flag_is_blue_tooth_open,w	;volatile
    575  00F7  1D03               	btfss	3,2
    576  00F8  28FE               	goto	l1450
@@ -595,18 +595,18 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
    581  00FD  2901               	goto	l1452
    582  00FE                     l1450:	
    583                           
-   584                           ;main.c: 594: {
-   585                           ;main.c: 595: flag_is_device_open = 1;
+   584                           ;main.c: 595: {
+   585                           ;main.c: 596: flag_is_device_open = 1;
    586  00FE  3001               	movlw	1
    587  00FF  009B               	movwf	_flag_is_device_open	;volatile
    588                           
-   589                           ;main.c: 596: }
+   589                           ;main.c: 597: }
    590  0100  28EC               	goto	l474
    591  0101                     l1452:	
    592                           
-   593                           ;main.c: 597: else
-   594                           ;main.c: 598: {
-   595                           ;main.c: 599: flag_is_device_open = 0;
+   593                           ;main.c: 598: else
+   594                           ;main.c: 599: {
+   595                           ;main.c: 600: flag_is_device_open = 0;
    596  0101  019B               	clrf	_flag_is_device_open	;volatile
    597  0102  28EC               	goto	l474
    598  0103                     __end_of_main:	
@@ -616,7 +616,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
    602  016A                     _timer0_config:	
    603 ;; *************** function _timer0_config *****************
    604 ;; Defined at:
-   605 ;;		line 144 in file "main.c"
+   605 ;;		line 145 in file "main.c"
    606 ;; Parameters:    Size  Location     Type
    607 ;;		None
    608 ;; Auto vars:     Size  Location     Type
@@ -646,20 +646,20 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
    632                           ;psect for function _timer0_config
    633                           
    634                           
-   635                           ;main.c: 146: T0 = 255 - 200 + 1;
+   635                           ;main.c: 147: T0 = 255 - 200 + 1;
    636                           ;incstack = 0
    637                           ; Regs used in _timer0_config: [wreg+status,2+status,0]
    638  016A  3038               	movlw	56
    639  016B  0081               	movwf	1	;volatile
    640                           
-   641                           ;main.c: 154: OPTION = 0x00;
+   641                           ;main.c: 155: OPTION = 0x00;
    642  016C  01C1               	clrf	65	;volatile
    643                           
-   644                           ;main.c: 155: PCON |= 0x90;
+   644                           ;main.c: 156: PCON |= 0x90;
    645  016D  3090               	movlw	144
    646  016E  0488               	iorwf	8,f	;volatile
    647                           
-   648                           ;main.c: 156: T0IF = 0;
+   648                           ;main.c: 157: T0IF = 0;
    649  016F  118E               	bcf	14,3	;volatile
    650  0170  0008               	return
    651  0171                     __end_of_timer0_config:	
@@ -781,7 +781,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
    767  0017                     _ScanKey:	
    768 ;; *************** function _ScanKey *****************
    769 ;; Defined at:
-   770 ;;		line 310 in file "main.c"
+   770 ;;		line 311 in file "main.c"
    771 ;; Parameters:    Size  Location     Type
    772 ;;		None
    773 ;; Auto vars:     Size  Location     Type
@@ -814,30 +814,30 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
    800                           ;psect for function _ScanKey
    801                           
    802                           
-   803                           ;main.c: 313: if (PORTB5 == 0 ||
-   804                           ;main.c: 314: PORTB4 == 0 ||
-   805                           ;main.c: 315: PORTB3 == 1)
+   803                           ;main.c: 314: if (PORTB5 == 0 ||
+   804                           ;main.c: 315: PORTB3 == 0 ||
+   805                           ;main.c: 316: PORTB4 == 1)
    806                           ;incstack = 0
    807                           ; Regs used in _ScanKey: [wreg+status,2+status,0+pclath+cstack]
    808  0017  1A86               	btfsc	6,5	;volatile
-   809  0018  1E06               	btfss	6,4	;volatile
+   809  0018  1D86               	btfss	6,3	;volatile
    810  0019  281C               	goto	l433
-   811  001A  1D86               	btfss	6,3	;volatile
+   811  001A  1E06               	btfss	6,4	;volatile
    812  001B  284C               	goto	l1298
    813  001C                     l433:	
    814                           
-   815                           ;main.c: 316: {
-   816                           ;main.c: 317: power_off_cnt = 0;
+   815                           ;main.c: 317: {
+   816                           ;main.c: 318: power_off_cnt = 0;
    817  001C  0190               	clrf	_power_off_cnt	;volatile
    818  001D  0191               	clrf	_power_off_cnt+1	;volatile
    819  001E  0192               	clrf	_power_off_cnt+2	;volatile
    820  001F  0193               	clrf	_power_off_cnt+3	;volatile
    821                           
-   822                           ;main.c: 318: SleepCount = 0;
+   822                           ;main.c: 319: SleepCount = 0;
    823  0020  0196               	clrf	_SleepCount	;volatile
    824  0021  0197               	clrf	_SleepCount+1	;volatile
    825                           
-   826                           ;main.c: 320: if (longpress_cnt < 0xffff)
+   826                           ;main.c: 321: if (longpress_cnt < 0xffff)
    827  0022  0F14               	incfsz	_longpress_cnt,w	;volatile
    828  0023  2827               	goto	l1274
    829  0024  0A15               	incf	_longpress_cnt+1,w	;volatile
@@ -845,15 +845,15 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
    831  0026  282A               	goto	l1276
    832  0027                     l1274:	
    833                           
-   834                           ;main.c: 321: {
-   835                           ;main.c: 322: longpress_cnt++;
+   834                           ;main.c: 322: {
+   835                           ;main.c: 323: longpress_cnt++;
    836  0027  0A94               	incf	_longpress_cnt,f	;volatile
    837  0028  1903               	btfsc	3,2
    838  0029  0A95               	incf	_longpress_cnt+1,f	;volatile
    839  002A                     l1276:	
    840                           
-   841                           ;main.c: 323: }
-   842                           ;main.c: 325: if (longpress_cnt < 80)
+   841                           ;main.c: 324: }
+   842                           ;main.c: 326: if (longpress_cnt < 80)
    843  002A  3000               	movlw	0
    844  002B  0215               	subwf	_longpress_cnt+1,w	;volatile
    845  002C  3050               	movlw	80
@@ -862,43 +862,43 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
    848  002F  1803               	btfsc	3,0
    849  0030  283D               	goto	l435
    850                           
-   851                           ;main.c: 326: {
-   852                           ;main.c: 328: if (PORTB5 == 0)
+   851                           ;main.c: 327: {
+   852                           ;main.c: 329: if (PORTB5 == 0)
    853  0031  1A86               	btfsc	6,5	;volatile
    854  0032  2835               	goto	l436
    855                           
-   856                           ;main.c: 329: {
-   857                           ;main.c: 331: clink_event = 1;
+   856                           ;main.c: 330: {
+   857                           ;main.c: 332: clink_event = 1;
    858  0033  3001               	movlw	1
    859  0034  283C               	goto	L1
    860  0035                     l436:	
    861                           
-   862                           ;main.c: 332: }
-   863                           ;main.c: 333: else if (PORTB4 == 0)
-   864  0035  1A06               	btfsc	6,4	;volatile
+   862                           ;main.c: 333: }
+   863                           ;main.c: 334: else if (PORTB3 == 0)
+   864  0035  1986               	btfsc	6,3	;volatile
    865  0036  2839               	goto	l438
    866                           
-   867                           ;main.c: 334: {
-   868                           ;main.c: 336: clink_event = 2;
+   867                           ;main.c: 335: {
+   868                           ;main.c: 337: clink_event = 2;
    869  0037  3002               	movlw	2
    870  0038  283C               	goto	L1
    871  0039                     l438:	
    872                           
-   873                           ;main.c: 337: }
-   874                           ;main.c: 338: else if (PORTB3 == 1)
-   875  0039  1D86               	btfss	6,3	;volatile
+   873                           ;main.c: 338: }
+   874                           ;main.c: 339: else if (PORTB4 == 1)
+   875  0039  1E06               	btfss	6,4	;volatile
    876  003A  283D               	goto	l435
    877                           
-   878                           ;main.c: 339: {
-   879                           ;main.c: 341: clink_event = 3;
+   878                           ;main.c: 340: {
+   879                           ;main.c: 342: clink_event = 3;
    880  003B  3003               	movlw	3
    881  003C                     L1:	
    882  003C  009A               	movwf	_clink_event	;volatile
    883  003D                     l435:	
    884                           
-   885                           ;main.c: 342: }
-   886                           ;main.c: 343: }
-   887                           ;main.c: 345: if (longpress_cnt >= 100)
+   885                           ;main.c: 343: }
+   886                           ;main.c: 344: }
+   887                           ;main.c: 346: if (longpress_cnt >= 100)
    888  003D  3000               	movlw	0
    889  003E  0215               	subwf	_longpress_cnt+1,w	;volatile
    890  003F  3064               	movlw	100
@@ -907,154 +907,154 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
    893  0042  1C03               	btfss	3,0
    894  0043  0008               	return
    895                           
-   896                           ;main.c: 346: {
-   897                           ;main.c: 348: clink_event = 0;
+   896                           ;main.c: 347: {
+   897                           ;main.c: 349: clink_event = 0;
    898  0044  019A               	clrf	_clink_event	;volatile
    899                           
-   900                           ;main.c: 350: if (PORTB3 == 1)
-   901  0045  1D86               	btfss	6,3	;volatile
+   900                           ;main.c: 351: if (PORTB4 == 1)
+   901  0045  1E06               	btfss	6,4	;volatile
    902  0046  0008               	return
    903                           
-   904                           ;main.c: 351: {
-   905                           ;main.c: 352: long_f = 1;
+   904                           ;main.c: 352: {
+   905                           ;main.c: 353: long_f = 1;
    906  0047  3001               	movlw	1
    907  0048  0099               	movwf	_long_f	;volatile
    908                           
-   909                           ;main.c: 354: if (g_ucTimerWorkCount < 0xff)
+   909                           ;main.c: 355: if (g_ucTimerWorkCount < 0xff)
    910  0049  0F20               	incfsz	_g_ucTimerWorkCount,w	;volatile
    911                           
-   912                           ;main.c: 355: {
-   913                           ;main.c: 356: g_ucTimerWorkCount++;
+   912                           ;main.c: 356: {
+   913                           ;main.c: 357: g_ucTimerWorkCount++;
    914  004A  0AA0               	incf	_g_ucTimerWorkCount,f	;volatile
    915                           
-   916                           ;main.c: 357: }
-   917                           ;main.c: 358: PowOn();
+   916                           ;main.c: 358: }
+   917                           ;main.c: 359: PowOn();
    918  004B  2978               	ljmp	l1202
    919  004C                     l1298:	
    920                           
-   921                           ;main.c: 364: else
-   922                           ;main.c: 365: {
-   923                           ;main.c: 367: longpress_cnt = 0;
+   921                           ;main.c: 365: else
+   922                           ;main.c: 366: {
+   923                           ;main.c: 368: longpress_cnt = 0;
    924  004C  0194               	clrf	_longpress_cnt	;volatile
    925  004D  0195               	clrf	_longpress_cnt+1	;volatile
    926                           
-   927                           ;main.c: 369: if (clink_event == 1)
+   927                           ;main.c: 370: if (clink_event == 1)
    928  004E  0B1A               	decfsz	_clink_event,w	;volatile
    929  004F  2853               	goto	l1306
    930                           
-   931                           ;main.c: 370: {
-   932                           ;main.c: 372: clink_event = 0;
+   931                           ;main.c: 371: {
+   932                           ;main.c: 373: clink_event = 0;
    933  0050  019A               	clrf	_clink_event	;volatile
    934                           
-   935                           ;main.c: 374: MotoSwitch();
+   935                           ;main.c: 375: MotoSwitch();
    936  0051  2152               	fcall	_MotoSwitch
    937                           
-   938                           ;main.c: 375: }
+   938                           ;main.c: 376: }
    939  0052  2863               	goto	l1322
    940  0053                     l1306:	
    941                           
-   942                           ;main.c: 376: else if (clink_event == 2)
+   942                           ;main.c: 377: else if (clink_event == 2)
    943  0053  3002               	movlw	2
    944  0054  061A               	xorwf	_clink_event,w	;volatile
    945  0055  1D03               	btfss	3,2
    946  0056  285A               	goto	l1312
    947                           
-   948                           ;main.c: 377: {
-   949                           ;main.c: 378: clink_event = 0;
+   948                           ;main.c: 378: {
+   949                           ;main.c: 379: clink_event = 0;
    950  0057  019A               	clrf	_clink_event	;volatile
    951                           
-   952                           ;main.c: 380: LedSwitch();
+   952                           ;main.c: 381: LedSwitch();
    953  0058  215A               	fcall	_LedSwitch
    954                           
-   955                           ;main.c: 381: }
+   955                           ;main.c: 382: }
    956  0059  2863               	goto	l1322
    957  005A                     l1312:	
    958                           
-   959                           ;main.c: 382: else if (clink_event == 3)
+   959                           ;main.c: 383: else if (clink_event == 3)
    960  005A  3003               	movlw	3
    961  005B  061A               	xorwf	_clink_event,w	;volatile
    962  005C  1D03               	btfss	3,2
    963  005D  2863               	goto	l1322
    964                           
-   965                           ;main.c: 383: {
-   966                           ;main.c: 385: clink_event = 0;
+   965                           ;main.c: 384: {
+   966                           ;main.c: 386: clink_event = 0;
    967  005E  019A               	clrf	_clink_event	;volatile
    968                           
-   969                           ;main.c: 387: PowOn();
+   969                           ;main.c: 388: PowOn();
    970  005F  2178               	fcall	_PowOn
    971                           
-   972                           ;main.c: 389: g_ucTimerWorkCount++;
+   972                           ;main.c: 390: g_ucTimerWorkCount++;
    973  0060  0AA0               	incf	_g_ucTimerWorkCount,f	;volatile
    974                           
-   975                           ;main.c: 390: holdOn_f = 1;
+   975                           ;main.c: 391: holdOn_f = 1;
    976  0061  3001               	movlw	1
    977  0062  0098               	movwf	_holdOn_f	;volatile
    978  0063                     l1322:	
    979                           
-   980                           ;main.c: 391: }
-   981                           ;main.c: 393: if (holdOn_f)
+   980                           ;main.c: 392: }
+   981                           ;main.c: 394: if (holdOn_f)
    982  0063  0818               	movf	_holdOn_f,w	;volatile
    983  0064  1903               	btfsc	3,2
    984  0065  286F               	goto	l1332
    985                           
-   986                           ;main.c: 394: {
-   987                           ;main.c: 396: if (g_ucTimerWorkCount < 60)
+   986                           ;main.c: 395: {
+   987                           ;main.c: 397: if (g_ucTimerWorkCount < 60)
    988  0066  303C               	movlw	60
    989  0067  0220               	subwf	_g_ucTimerWorkCount,w	;volatile
    990  0068  1803               	btfsc	3,0
    991  0069  286C               	goto	l1328
    992                           
-   993                           ;main.c: 397: {
-   994                           ;main.c: 398: g_ucTimerWorkCount++;
+   993                           ;main.c: 398: {
+   994                           ;main.c: 399: g_ucTimerWorkCount++;
    995  006A  0AA0               	incf	_g_ucTimerWorkCount,f	;volatile
    996                           
-   997                           ;main.c: 399: }
+   997                           ;main.c: 400: }
    998  006B  286F               	goto	l1332
    999  006C                     l1328:	
   1000                           
-  1001                           ;main.c: 400: else
-  1002                           ;main.c: 401: {
-  1003                           ;main.c: 402: holdOn_f = 0;
+  1001                           ;main.c: 401: else
+  1002                           ;main.c: 402: {
+  1003                           ;main.c: 403: holdOn_f = 0;
   1004  006C  0198               	clrf	_holdOn_f	;volatile
   1005                           
-  1006                           ;main.c: 403: g_ucTimerWorkCount = 0;
+  1006                           ;main.c: 404: g_ucTimerWorkCount = 0;
   1007  006D  01A0               	clrf	_g_ucTimerWorkCount	;volatile
   1008                           
-  1009                           ;main.c: 404: PowOff();
+  1009                           ;main.c: 405: PowOff();
   1010  006E  218A               	fcall	_PowOff
   1011  006F                     l1332:	
   1012                           
-  1013                           ;main.c: 405: }
-  1014                           ;main.c: 406: }
-  1015                           ;main.c: 408: if (long_f)
+  1013                           ;main.c: 406: }
+  1014                           ;main.c: 407: }
+  1015                           ;main.c: 409: if (long_f)
   1016  006F  0819               	movf	_long_f,w	;volatile
   1017  0070  1903               	btfsc	3,2
   1018  0071  0008               	return
   1019                           
-  1020                           ;main.c: 409: {
-  1021                           ;main.c: 411: if (g_ucTimerWorkCount < 60)
+  1020                           ;main.c: 410: {
+  1021                           ;main.c: 412: if (g_ucTimerWorkCount < 60)
   1022  0072  303C               	movlw	60
   1023  0073  0220               	subwf	_g_ucTimerWorkCount,w	;volatile
   1024  0074  1803               	btfsc	3,0
   1025  0075  2878               	goto	l1338
   1026                           
-  1027                           ;main.c: 412: {
-  1028                           ;main.c: 414: g_ucTimerWorkCount++;
+  1027                           ;main.c: 413: {
+  1028                           ;main.c: 415: g_ucTimerWorkCount++;
   1029  0076  0AA0               	incf	_g_ucTimerWorkCount,f	;volatile
   1030                           
-  1031                           ;main.c: 415: }
+  1031                           ;main.c: 416: }
   1032  0077  0008               	return
   1033  0078                     l1338:	
   1034                           
-  1035                           ;main.c: 416: else
-  1036                           ;main.c: 417: {
-  1037                           ;main.c: 419: long_f = 0;
+  1035                           ;main.c: 417: else
+  1036                           ;main.c: 418: {
+  1037                           ;main.c: 420: long_f = 0;
   1038  0078  0199               	clrf	_long_f	;volatile
   1039                           
-  1040                           ;main.c: 420: g_ucTimerWorkCount = 0;
+  1040                           ;main.c: 421: g_ucTimerWorkCount = 0;
   1041  0079  01A0               	clrf	_g_ucTimerWorkCount	;volatile
   1042                           
-  1043                           ;main.c: 421: PowOff();
+  1043                           ;main.c: 422: PowOff();
   1044  007A  298A               	ljmp	l1210
   1045  007B                     __end_of_ScanKey:	
   1046                           
@@ -1063,7 +1063,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1049  0178                     _PowOn:	
   1050 ;; *************** function _PowOn *****************
   1051 ;; Defined at:
-  1052 ;;		line 230 in file "main.c"
+  1052 ;;		line 231 in file "main.c"
   1053 ;; Parameters:    Size  Location     Type
   1054 ;;		None
   1055 ;; Auto vars:     Size  Location     Type
@@ -1096,16 +1096,16 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1082                           
   1083                           ;incstack = 0
   1084                           ; Regs used in _PowOn: [wreg]
-  1085                           ;main.c: 233: ODCON &= ~(0x01 << 2);
+  1085                           ;main.c: 234: ODCON &= ~(0x01 << 2);
   1086  0178  110C               	bcf	12,2	;volatile
   1087                           
-  1088                           ;main.c: 234: TRISB |= 0x01 << 2;
+  1088                           ;main.c: 235: TRISB |= 0x01 << 2;
   1089  0179  1546               	bsf	70,2	;volatile
   1090                           
-  1091                           ;main.c: 235: PHCON &= ~(0x01 << 2);
+  1091                           ;main.c: 236: PHCON &= ~(0x01 << 2);
   1092  017A  110D               	bcf	13,2	;volatile
   1093                           
-  1094                           ;main.c: 237: flag_is_blue_tooth_open = 1;
+  1094                           ;main.c: 238: flag_is_blue_tooth_open = 1;
   1095  017B  3001               	movlw	1
   1096  017C  009C               	movwf	_flag_is_blue_tooth_open	;volatile
   1097  017D  0008               	return
@@ -1116,7 +1116,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1102  018A                     _PowOff:	
   1103 ;; *************** function _PowOff *****************
   1104 ;; Defined at:
-  1105 ;;		line 256 in file "main.c"
+  1105 ;;		line 257 in file "main.c"
   1106 ;; Parameters:    Size  Location     Type
   1107 ;;		None
   1108 ;; Auto vars:     Size  Location     Type
@@ -1149,10 +1149,10 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1135                           
   1136                           ;incstack = 0
   1137                           ; Regs used in _PowOff: []
-  1138                           ;main.c: 259: TRISB |= 0x01 << 2;
+  1138                           ;main.c: 260: TRISB |= 0x01 << 2;
   1139  018A  1546               	bsf	70,2	;volatile
   1140                           
-  1141                           ;main.c: 260: PHCON |= 0x01 << 2;
+  1141                           ;main.c: 261: PHCON |= 0x01 << 2;
   1142  018B  150D               	bsf	13,2	;volatile
   1143  018C  0008               	return
   1144  018D                     __end_of_PowOff:	
@@ -1162,7 +1162,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1148  0152                     _MotoSwitch:	
   1149 ;; *************** function _MotoSwitch *****************
   1150 ;; Defined at:
-  1151 ;;		line 202 in file "main.c"
+  1151 ;;		line 203 in file "main.c"
   1152 ;; Parameters:    Size  Location     Type
   1153 ;;		None
   1154 ;; Auto vars:     Size  Location     Type
@@ -1192,7 +1192,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1178                           ;psect for function _MotoSwitch
   1179                           
   1180                           
-  1181                           ;main.c: 204: IsMotor = !IsMotor;
+  1181                           ;main.c: 205: IsMotor = !IsMotor;
   1182                           ;incstack = 0
   1183                           ; Regs used in _MotoSwitch: [wreg+status,2+status,0]
   1184  0152  081D               	movf	_IsMotor,w	;volatile
@@ -1212,7 +1212,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1198  015A                     _LedSwitch:	
   1199 ;; *************** function _LedSwitch *****************
   1200 ;; Defined at:
-  1201 ;;		line 172 in file "main.c"
+  1201 ;;		line 173 in file "main.c"
   1202 ;; Parameters:    Size  Location     Type
   1203 ;;		None
   1204 ;; Auto vars:     Size  Location     Type
@@ -1242,7 +1242,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1228                           ;psect for function _LedSwitch
   1229                           
   1230                           
-  1231                           ;main.c: 175: IsLight = !IsLight;
+  1231                           ;main.c: 176: IsLight = !IsLight;
   1232                           ;incstack = 0
   1233                           ; Regs used in _LedSwitch: [wreg+status,2+status,0]
   1234  015A  081E               	movf	_IsLight,w	;volatile
@@ -1262,7 +1262,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1248  017E                     _MotoDisplay:	
   1249 ;; *************** function _MotoDisplay *****************
   1250 ;; Defined at:
-  1251 ;;		line 219 in file "main.c"
+  1251 ;;		line 220 in file "main.c"
   1252 ;; Parameters:    Size  Location     Type
   1253 ;;		None
   1254 ;; Auto vars:     Size  Location     Type
@@ -1293,21 +1293,21 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1279                           ;psect for function _MotoDisplay
   1280                           
   1281                           
-  1282                           ;main.c: 221: if (IsMotor == 1)
+  1282                           ;main.c: 222: if (IsMotor == 1)
   1283                           ;incstack = 0
   1284                           ; Regs used in _MotoDisplay: [wreg+status,2+status,0+pclath+cstack]
   1285  017E  0B1D               	decfsz	_IsMotor,w	;volatile
   1286  017F  2981               	goto	l1246
   1287                           
-  1288                           ;main.c: 222: {
-  1289                           ;main.c: 223: MotoOn();
+  1288                           ;main.c: 223: {
+  1289                           ;main.c: 224: MotoOn();
   1290  0180  298D               	ljmp	l1198
   1291  0181                     l1246:	
   1292                           
-  1293                           ;main.c: 224: }
-  1294                           ;main.c: 225: else
-  1295                           ;main.c: 226: {
-  1296                           ;main.c: 227: MotoOff();
+  1293                           ;main.c: 225: }
+  1294                           ;main.c: 226: else
+  1295                           ;main.c: 227: {
+  1296                           ;main.c: 228: MotoOff();
   1297  0181  298F               	ljmp	l1200
   1298  0182                     __end_of_MotoDisplay:	
   1299                           
@@ -1316,7 +1316,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1302  018D                     _MotoOn:	
   1303 ;; *************** function _MotoOn *****************
   1304 ;; Defined at:
-  1305 ;;		line 207 in file "main.c"
+  1305 ;;		line 208 in file "main.c"
   1306 ;; Parameters:    Size  Location     Type
   1307 ;;		None
   1308 ;; Auto vars:     Size  Location     Type
@@ -1349,7 +1349,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1335                           
   1336                           ;incstack = 0
   1337                           ; Regs used in _MotoOn: []
-  1338                           ;main.c: 209: PORTB1 = 0;
+  1338                           ;main.c: 210: PORTB1 = 0;
   1339  018D  1086               	bcf	6,1	;volatile
   1340  018E  0008               	return
   1341  018F                     __end_of_MotoOn:	
@@ -1359,7 +1359,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1345  018F                     _MotoOff:	
   1346 ;; *************** function _MotoOff *****************
   1347 ;; Defined at:
-  1348 ;;		line 213 in file "main.c"
+  1348 ;;		line 214 in file "main.c"
   1349 ;; Parameters:    Size  Location     Type
   1350 ;;		None
   1351 ;; Auto vars:     Size  Location     Type
@@ -1392,7 +1392,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1378                           
   1379                           ;incstack = 0
   1380                           ; Regs used in _MotoOff: []
-  1381                           ;main.c: 215: PORTB1 = 1;
+  1381                           ;main.c: 216: PORTB1 = 1;
   1382  018F  1486               	bsf	6,1	;volatile
   1383  0190  0008               	return
   1384  0191                     __end_of_MotoOff:	
@@ -1402,7 +1402,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1388  0182                     _LedDisplay:	
   1389 ;; *************** function _LedDisplay *****************
   1390 ;; Defined at:
-  1391 ;;		line 178 in file "main.c"
+  1391 ;;		line 179 in file "main.c"
   1392 ;; Parameters:    Size  Location     Type
   1393 ;;		None
   1394 ;; Auto vars:     Size  Location     Type
@@ -1433,21 +1433,21 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1419                           ;psect for function _LedDisplay
   1420                           
   1421                           
-  1422                           ;main.c: 180: if (IsLight == 1)
+  1422                           ;main.c: 181: if (IsLight == 1)
   1423                           ;incstack = 0
   1424                           ; Regs used in _LedDisplay: [wreg+status,2+status,0+pclath+cstack]
   1425  0182  0B1E               	decfsz	_IsLight,w	;volatile
   1426  0183  2985               	goto	l1240
   1427                           
-  1428                           ;main.c: 181: {
-  1429                           ;main.c: 182: LedOn();
+  1428                           ;main.c: 182: {
+  1429                           ;main.c: 183: LedOn();
   1430  0184  2991               	ljmp	l1192
   1431  0185                     l1240:	
   1432                           
-  1433                           ;main.c: 183: }
-  1434                           ;main.c: 184: else
-  1435                           ;main.c: 185: {
-  1436                           ;main.c: 186: LedOff();
+  1433                           ;main.c: 184: }
+  1434                           ;main.c: 185: else
+  1435                           ;main.c: 186: {
+  1436                           ;main.c: 187: LedOff();
   1437  0185  2993               	ljmp	l1194
   1438  0186                     __end_of_LedDisplay:	
   1439                           
@@ -1456,7 +1456,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1442  0191                     _LedOn:	
   1443 ;; *************** function _LedOn *****************
   1444 ;; Defined at:
-  1445 ;;		line 190 in file "main.c"
+  1445 ;;		line 191 in file "main.c"
   1446 ;; Parameters:    Size  Location     Type
   1447 ;;		None
   1448 ;; Auto vars:     Size  Location     Type
@@ -1489,7 +1489,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1475                           
   1476                           ;incstack = 0
   1477                           ; Regs used in _LedOn: []
-  1478                           ;main.c: 192: PORTB0 = 0;
+  1478                           ;main.c: 193: PORTB0 = 0;
   1479  0191  1006               	bcf	6,0	;volatile
   1480  0192  0008               	return
   1481  0193                     __end_of_LedOn:	
@@ -1499,7 +1499,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1485  0193                     _LedOff:	
   1486 ;; *************** function _LedOff *****************
   1487 ;; Defined at:
-  1488 ;;		line 196 in file "main.c"
+  1488 ;;		line 197 in file "main.c"
   1489 ;; Parameters:    Size  Location     Type
   1490 ;;		None
   1491 ;; Auto vars:     Size  Location     Type
@@ -1532,7 +1532,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1518                           
   1519                           ;incstack = 0
   1520                           ; Regs used in _LedOff: []
-  1521                           ;main.c: 198: PORTB0 = 1;
+  1521                           ;main.c: 199: PORTB0 = 1;
   1522  0193  1406               	bsf	6,0	;volatile
   1523  0194  0008               	return
   1524  0195                     __end_of_LedOff:	
@@ -1542,7 +1542,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1528  0162                     _InitRam:	
   1529 ;; *************** function _InitRam *****************
   1530 ;; Defined at:
-  1531 ;;		line 161 in file "main.c"
+  1531 ;;		line 162 in file "main.c"
   1532 ;; Parameters:    Size  Location     Type
   1533 ;;		None
   1534 ;; Auto vars:     Size  Location     Type
@@ -1572,25 +1572,25 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1558                           ;psect for function _InitRam
   1559                           
   1560                           
-  1561                           ;main.c: 163: BIT_TIMER_10MS = 0;
+  1561                           ;main.c: 164: BIT_TIMER_10MS = 0;
   1562                           ;incstack = 0
   1563                           ; Regs used in _InitRam: [status,2]
   1564  0162  019F               	clrf	_BIT_TIMER_10MS	;volatile
   1565                           
-  1566                           ;main.c: 164: IsLight = 0;
+  1566                           ;main.c: 165: IsLight = 0;
   1567  0163  019E               	clrf	_IsLight	;volatile
   1568                           
-  1569                           ;main.c: 165: IsMotor = 0;
+  1569                           ;main.c: 166: IsMotor = 0;
   1570  0164  019D               	clrf	_IsMotor	;volatile
   1571                           
-  1572                           ;main.c: 167: SleepCount = 0;
+  1572                           ;main.c: 168: SleepCount = 0;
   1573  0165  0196               	clrf	_SleepCount	;volatile
   1574  0166  0197               	clrf	_SleepCount+1	;volatile
   1575                           
-  1576                           ;main.c: 168: flag_is_blue_tooth_open = 0;
+  1576                           ;main.c: 169: flag_is_blue_tooth_open = 0;
   1577  0167  019C               	clrf	_flag_is_blue_tooth_open	;volatile
   1578                           
-  1579                           ;main.c: 169: flag_is_device_open = 0;
+  1579                           ;main.c: 170: flag_is_device_open = 0;
   1580  0168  019B               	clrf	_flag_is_device_open	;volatile
   1581  0169  0008               	return
   1582  016A                     __end_of_InitRam:	
@@ -1600,7 +1600,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1586  00B5                     _CountdownDisplay:	
   1587 ;; *************** function _CountdownDisplay *****************
   1588 ;; Defined at:
-  1589 ;;		line 263 in file "main.c"
+  1589 ;;		line 264 in file "main.c"
   1590 ;; Parameters:    Size  Location     Type
   1591 ;;		None
   1592 ;; Auto vars:     Size  Location     Type
@@ -1630,15 +1630,15 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1616                           ;psect for function _CountdownDisplay
   1617                           
   1618                           
-  1619                           ;main.c: 267: if (flag_is_device_open)
+  1619                           ;main.c: 268: if (flag_is_device_open)
   1620                           ;incstack = 0
   1621                           ; Regs used in _CountdownDisplay: [wreg+status,2+status,0+pclath+cstack]
   1622  00B5  081B               	movf	_flag_is_device_open,w	;volatile
   1623  00B6  1903               	btfsc	3,2
   1624  00B7  28DA               	goto	l425
   1625                           
-  1626                           ;main.c: 268: {
-  1627                           ;main.c: 270: power_off_cnt++;
+  1626                           ;main.c: 269: {
+  1627                           ;main.c: 271: power_off_cnt++;
   1628  00B8  0A90               	incf	_power_off_cnt,f	;volatile
   1629  00B9  1903               	btfsc	3,2
   1630  00BA  0A91               	incf	_power_off_cnt+1,f	;volatile
@@ -1647,7 +1647,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1633  00BD  1903               	btfsc	3,2
   1634  00BE  0A93               	incf	_power_off_cnt+3,f	;volatile
   1635                           
-  1636                           ;main.c: 286: if (power_off_cnt >= (u32)113042)
+  1636                           ;main.c: 287: if (power_off_cnt >= (u32)113042)
   1637  00BF  0813               	movf	_power_off_cnt+3,w	;volatile
   1638  00C0  1D03               	btfss	3,2
   1639  00C1  28CE               	goto	l1254
@@ -1666,39 +1666,39 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1652  00CD  0008               	return
   1653  00CE                     l1254:	
   1654                           
-  1655                           ;main.c: 291: {
-  1656                           ;main.c: 292: power_off_cnt = 0;
+  1655                           ;main.c: 292: {
+  1656                           ;main.c: 293: power_off_cnt = 0;
   1657  00CE  0190               	clrf	_power_off_cnt	;volatile
   1658  00CF  0191               	clrf	_power_off_cnt+1	;volatile
   1659  00D0  0192               	clrf	_power_off_cnt+2	;volatile
   1660  00D1  0193               	clrf	_power_off_cnt+3	;volatile
   1661                           
-  1662                           ;main.c: 295: PORTB0 = 1;
+  1662                           ;main.c: 296: PORTB0 = 1;
   1663  00D2  1406               	bsf	6,0	;volatile
   1664                           
-  1665                           ;main.c: 296: PORTB1 = 1;
+  1665                           ;main.c: 297: PORTB1 = 1;
   1666  00D3  1486               	bsf	6,1	;volatile
   1667                           
-  1668                           ;main.c: 297: IsLight = 0;
+  1668                           ;main.c: 298: IsLight = 0;
   1669  00D4  019E               	clrf	_IsLight	;volatile
   1670                           
-  1671                           ;main.c: 298: IsMotor = 0;
+  1671                           ;main.c: 299: IsMotor = 0;
   1672  00D5  019D               	clrf	_IsMotor	;volatile
   1673                           
-  1674                           ;main.c: 299: bt_off();
+  1674                           ;main.c: 300: bt_off();
   1675  00D6  2149               	fcall	_bt_off
   1676                           
-  1677                           ;main.c: 300: flag_is_blue_tooth_open = 0;
+  1677                           ;main.c: 301: flag_is_blue_tooth_open = 0;
   1678  00D7  019C               	clrf	_flag_is_blue_tooth_open	;volatile
   1679                           
-  1680                           ;main.c: 301: flag_is_device_open = 0;
+  1680                           ;main.c: 302: flag_is_device_open = 0;
   1681  00D8  019B               	clrf	_flag_is_device_open	;volatile
   1682  00D9  0008               	return
   1683  00DA                     l425:	
   1684                           
-  1685                           ;main.c: 304: else
-  1686                           ;main.c: 305: {
-  1687                           ;main.c: 307: power_off_cnt = 0;
+  1685                           ;main.c: 305: else
+  1686                           ;main.c: 306: {
+  1687                           ;main.c: 308: power_off_cnt = 0;
   1688  00DA  0190               	clrf	_power_off_cnt	;volatile
   1689  00DB  0191               	clrf	_power_off_cnt+1	;volatile
   1690  00DC  0192               	clrf	_power_off_cnt+2	;volatile
@@ -1711,7 +1711,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1697  007B                     _CheckSleep:	
   1698 ;; *************** function _CheckSleep *****************
   1699 ;; Defined at:
-  1700 ;;		line 451 in file "main.c"
+  1700 ;;		line 452 in file "main.c"
   1701 ;; Parameters:    Size  Location     Type
   1702 ;;		None
   1703 ;; Auto vars:     Size  Location     Type
@@ -1742,7 +1742,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1728                           ;psect for function _CheckSleep
   1729                           
   1730                           
-  1731                           ;main.c: 454: if (flag_is_device_open)
+  1731                           ;main.c: 455: if (flag_is_device_open)
   1732                           ;incstack = 0
   1733                           ; Regs used in _CheckSleep: [wreg+status,2+status,0+pclath+cstack]
   1734  007B  081B               	movf	_flag_is_device_open,w	;volatile
@@ -1750,15 +1750,15 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1736  007D  2881               	goto	l1348
   1737  007E                     l1344:	
   1738                           
-  1739                           ;main.c: 455: {
-  1740                           ;main.c: 457: SleepCount = 0;
+  1739                           ;main.c: 456: {
+  1740                           ;main.c: 458: SleepCount = 0;
   1741  007E  0196               	clrf	_SleepCount	;volatile
   1742  007F  0197               	clrf	_SleepCount+1	;volatile
   1743  0080  0008               	return
   1744  0081                     l1348:	
   1745                           
-  1746                           ;main.c: 459: }
-  1747                           ;main.c: 461: if (SleepCount < 500)
+  1746                           ;main.c: 460: }
+  1747                           ;main.c: 462: if (SleepCount < 500)
   1748  0081  3001               	movlw	1
   1749  0082  0217               	subwf	_SleepCount+1,w	;volatile
   1750  0083  30F4               	movlw	244
@@ -1767,91 +1767,91 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1753  0086  1803               	btfsc	3,0
   1754  0087  288C               	goto	l469
   1755                           
-  1756                           ;main.c: 462: {
-  1757                           ;main.c: 463: SleepCount++;
+  1756                           ;main.c: 463: {
+  1757                           ;main.c: 464: SleepCount++;
   1758  0088  0A96               	incf	_SleepCount,f	;volatile
   1759  0089  1903               	btfsc	3,2
   1760  008A  0A97               	incf	_SleepCount+1,f	;volatile
   1761  008B  0008               	return
   1762  008C                     l469:	
   1763                           
-  1764                           ;main.c: 465: }
-  1765                           ;main.c: 485: PORTB0 = 1;
+  1764                           ;main.c: 466: }
+  1765                           ;main.c: 486: PORTB0 = 1;
   1766  008C  1406               	bsf	6,0	;volatile
   1767                           
-  1768                           ;main.c: 486: PORTB1 = 1;
+  1768                           ;main.c: 487: PORTB1 = 1;
   1769  008D  1486               	bsf	6,1	;volatile
   1770                           
-  1771                           ;main.c: 488: TRISB |= (0x01 << 1);
+  1771                           ;main.c: 489: TRISB |= (0x01 << 1);
   1772  008E  14C6               	bsf	70,1	;volatile
   1773                           
-  1774                           ;main.c: 489: TRISB |= (0x01 << 0);
+  1774                           ;main.c: 490: TRISB |= (0x01 << 0);
   1775  008F  1446               	bsf	70,0	;volatile
   1776                           
-  1777                           ;main.c: 490: IsLight = 0;
+  1777                           ;main.c: 491: IsLight = 0;
   1778  0090  019E               	clrf	_IsLight	;volatile
   1779                           
-  1780                           ;main.c: 491: IsMotor = 0;
+  1780                           ;main.c: 492: IsMotor = 0;
   1781  0091  019D               	clrf	_IsMotor	;volatile
   1782                           
-  1783                           ;main.c: 492: bt_off();
+  1783                           ;main.c: 493: bt_off();
   1784  0092  2149               	fcall	_bt_off
   1785                           
-  1786                           ;main.c: 493: flag_is_blue_tooth_open = 0;
+  1786                           ;main.c: 494: flag_is_blue_tooth_open = 0;
   1787  0093  019C               	clrf	_flag_is_blue_tooth_open	;volatile
   1788                           
-  1789                           ;main.c: 495: T1CON = 0;
+  1789                           ;main.c: 496: T1CON = 0;
   1790  0094  01CC               	clrf	76	;volatile
   1791                           
-  1792                           ;main.c: 496: PCON = 0;
+  1792                           ;main.c: 497: PCON = 0;
   1793  0095  0188               	clrf	8	;volatile
   1794                           
-  1795                           ;main.c: 498: CMPCR = 0;
+  1795                           ;main.c: 499: CMPCR = 0;
   1796  0096  01D3               	clrf	83	;volatile
   1797                           
-  1798                           ;main.c: 499: CMPEN = 0;
+  1798                           ;main.c: 500: CMPEN = 0;
   1799  0097  1008               	bcf	8,0	;volatile
   1800                           
-  1801                           ;main.c: 502: WDTEN = 0;
+  1801                           ;main.c: 503: WDTEN = 0;
   1802  0098  13C1               	bcf	65,7	;volatile
   1803                           
-  1804                           ;main.c: 503: T0IE = 0;
+  1804                           ;main.c: 504: T0IE = 0;
   1805  0099  100E               	bcf	14,0	;volatile
   1806                           
-  1807                           ;main.c: 505: INTECON = 0;
+  1807                           ;main.c: 506: INTECON = 0;
   1808  009A  018E               	clrf	14	;volatile
   1809                           
-  1810                           ;main.c: 506: TRISB |= (0x01 << 2);
+  1810                           ;main.c: 507: TRISB |= (0x01 << 2);
   1811  009B  1546               	bsf	70,2	;volatile
   1812                           
-  1813                           ;main.c: 509: PDCON = 0xFF;
+  1813                           ;main.c: 510: PDCON = 0xFF;
   1814  009C  30FF               	movlw	255
   1815  009D  008B               	movwf	11	;volatile
   1816                           
-  1817                           ;main.c: 511: PHCON = 0XFF;
+  1817                           ;main.c: 512: PHCON = 0XFF;
   1818  009E  008D               	movwf	13	;volatile
   1819                           
-  1820                           ;main.c: 513: PHCON &= ~((0x01 << 5) |
-  1821                           ;main.c: 514: (0x01 << 4));
-  1822  009F  30CF               	movlw	207
+  1820                           ;main.c: 514: PHCON &= ~((0x01 << 5) |
+  1821                           ;main.c: 515: (0x01 << 3));
+  1822  009F  30D7               	movlw	215
   1823  00A0  058D               	andwf	13,f	;volatile
   1824                           
-  1825                           ;main.c: 517: IOCB = 0X00;
+  1825                           ;main.c: 518: IOCB = 0x00;
   1826  00A1  0189               	clrf	9	;volatile
   1827                           
-  1828                           ;main.c: 518: IOCB |= (0x01 << 5) |
-  1829                           ;main.c: 519: (0x01 << 4) |
-  1830                           ;main.c: 520: (0x01 << 3);
+  1828                           ;main.c: 519: IOCB |= (0x01 << 5) |
+  1829                           ;main.c: 520: (0x01 << 4) |
+  1830                           ;main.c: 521: (0x01 << 3);
   1831  00A2  3038               	movlw	56
   1832  00A3  0489               	iorwf	9,f	;volatile
   1833                           
-  1834                           ;main.c: 526: PBIF = 0;
+  1834                           ;main.c: 527: PBIF = 0;
   1835  00A4  120E               	bcf	14,4	;volatile
   1836                           
-  1837                           ;main.c: 527: PBIE = 1;
+  1837                           ;main.c: 528: PBIE = 1;
   1838  00A5  148E               	bsf	14,1	;volatile
   1839                           
-  1840                           ;main.c: 528: GIE = 0;
+  1840                           ;main.c: 529: GIE = 0;
   1841  00A6  138E               	bcf	14,7	;volatile
   1842  00A7  0063               	sleep	; ;# 
   1843  00A8  0000               	nop	; ;# 
@@ -1860,23 +1860,23 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1846  00AB  0000               	nop	; ;# 
   1847  00AC  0806               	movf	6,w	; ;# 
   1848                           
-  1849                           ;main.c: 542: PBIE = 0;
+  1849                           ;main.c: 543: PBIE = 0;
   1850  00AD  108E               	bcf	14,1	;volatile
   1851                           
-  1852                           ;main.c: 543: IOCB = 0;
+  1852                           ;main.c: 544: IOCB = 0;
   1853  00AE  0189               	clrf	9	;volatile
   1854  00AF  0064               	clrwdt	; ;# 
   1855                           
-  1856                           ;main.c: 548: WDTEN = 1;
+  1856                           ;main.c: 549: WDTEN = 1;
   1857  00B0  17C1               	bsf	65,7	;volatile
   1858                           
-  1859                           ;main.c: 549: GIE = 1;
+  1859                           ;main.c: 550: GIE = 1;
   1860  00B1  178E               	bsf	14,7	;volatile
   1861                           
-  1862                           ;main.c: 550: T0IE = 1;
+  1862                           ;main.c: 551: T0IE = 1;
   1863  00B2  140E               	bsf	14,0	;volatile
   1864                           
-  1865                           ;main.c: 552: user_init();
+  1865                           ;main.c: 553: user_init();
   1866  00B3  2103               	fcall	_user_init
   1867  00B4  287E               	goto	l1344
   1868  00B5                     __end_of_CheckSleep:	
@@ -1939,47 +1939,47 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1925  0108  30FF               	movlw	255
   1926  0109  008D               	movwf	13	;volatile
   1927                           
-  1928                           ;main.c: 103: PHCON &= ~((0x01 << 5) |
-  1929                           ;main.c: 104: (0x01 << 4) |
-  1930                           ;main.c: 105: (0x01 << 1) |
-  1931                           ;main.c: 106: (0x01 << 0));
-  1932  010A  30CC               	movlw	204
+  1928                           ;main.c: 104: PHCON &= ~((0x01 << 5) |
+  1929                           ;main.c: 105: (0x01 << 3) |
+  1930                           ;main.c: 106: (0x01 << 1) |
+  1931                           ;main.c: 107: (0x01 << 0));
+  1932  010A  30D4               	movlw	212
   1933  010B  058D               	andwf	13,f	;volatile
   1934                           
-  1935                           ;main.c: 111: PDCON = 0xFF;
+  1935                           ;main.c: 112: PDCON = 0xFF;
   1936  010C  30FF               	movlw	255
   1937  010D  008B               	movwf	11	;volatile
   1938                           
-  1939                           ;main.c: 114: PDCON &= ~(0x01 << 3);
-  1940  010E  118B               	bcf	11,3	;volatile
+  1939                           ;main.c: 115: PDCON &= ~(0x01 << 4);
+  1940  010E  120B               	bcf	11,4	;volatile
   1941                           
-  1942                           ;main.c: 118: IOCB = 0X00;
+  1942                           ;main.c: 119: IOCB = 0X00;
   1943  010F  0189               	clrf	9	;volatile
   1944                           
-  1945                           ;main.c: 121: IOCB |= (0x01 << 5) |
-  1946                           ;main.c: 122: (0x01 << 4) |
-  1947                           ;main.c: 123: (0x01 << 3);
+  1945                           ;main.c: 122: IOCB |= (0x01 << 5) |
+  1946                           ;main.c: 123: (0x01 << 4) |
+  1947                           ;main.c: 124: (0x01 << 3);
   1948  0110  3038               	movlw	56
   1949  0111  0489               	iorwf	9,f	;volatile
   1950                           
-  1951                           ;main.c: 125: PBIE = 0;
+  1951                           ;main.c: 126: PBIE = 0;
   1952  0112  108E               	bcf	14,1	;volatile
   1953                           
-  1954                           ;main.c: 130: ODCON = 0;
+  1954                           ;main.c: 131: ODCON = 0;
   1955  0113  018C               	clrf	12	;volatile
   1956                           
-  1957                           ;main.c: 133: ODCON |= (0x01 << 1) |
-  1958                           ;main.c: 134: (0x01 << 0);
+  1957                           ;main.c: 134: ODCON |= (0x01 << 1) |
+  1958                           ;main.c: 135: (0x01 << 0);
   1959  0114  3003               	movlw	3
   1960  0115  048C               	iorwf	12,f	;volatile
   1961                           
-  1962                           ;main.c: 139: PORTB2 = 0;
+  1962                           ;main.c: 140: PORTB2 = 0;
   1963  0116  1106               	bcf	6,2	;volatile
   1964                           
-  1965                           ;main.c: 140: PORTB1 = 1;
+  1965                           ;main.c: 141: PORTB1 = 1;
   1966  0117  1486               	bsf	6,1	;volatile
   1967                           
-  1968                           ;main.c: 141: PORTB0 = 1;
+  1968                           ;main.c: 142: PORTB0 = 1;
   1969  0118  1406               	bsf	6,0	;volatile
   1970  0119  0008               	return
   1971  011A                     __end_of_user_init:	
@@ -1989,7 +1989,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   1975  0149                     _bt_off:	
   1976 ;; *************** function _bt_off *****************
   1977 ;; Defined at:
-  1978 ;;		line 240 in file "main.c"
+  1978 ;;		line 241 in file "main.c"
   1979 ;; Parameters:    Size  Location     Type
   1980 ;;		None
   1981 ;; Auto vars:     Size  Location     Type
@@ -2020,21 +2020,21 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   2006                           ;psect for function _bt_off
   2007                           
   2008                           
-  2009                           ;main.c: 243: PHCON |= 0x01 << 2;
+  2009                           ;main.c: 244: PHCON |= 0x01 << 2;
   2010                           ;incstack = 0
   2011                           ; Regs used in _bt_off: [wreg+status,2+status,0+pclath+cstack]
   2012  0149  150D               	bsf	13,2	;volatile
   2013                           
-  2014                           ;main.c: 244: TRISB &= ~(0x01 << 2);
+  2014                           ;main.c: 245: TRISB &= ~(0x01 << 2);
   2015  014A  1146               	bcf	70,2	;volatile
   2016                           
-  2017                           ;main.c: 245: ODCON |= 0x01 << 2;
+  2017                           ;main.c: 246: ODCON |= 0x01 << 2;
   2018  014B  150C               	bsf	12,2	;volatile
   2019                           
-  2020                           ;main.c: 246: PORTB2 = 0;
+  2020                           ;main.c: 247: PORTB2 = 0;
   2021  014C  1106               	bcf	6,2	;volatile
   2022                           
-  2023                           ;main.c: 253: DelayMs((u16)1000);
+  2023                           ;main.c: 254: DelayMs((u16)1000);
   2024  014D  30E8               	movlw	232
   2025  014E  00A5               	movwf	DelayMs@t
   2026  014F  3003               	movlw	3
@@ -2158,7 +2158,7 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   2144  011A                     _interrupt_handle:	
   2145 ;; *************** function _interrupt_handle *****************
   2146 ;; Defined at:
-  2147 ;;		line 427 in file "main.c"
+  2147 ;;		line 428 in file "main.c"
   2148 ;; Parameters:    Size  Location     Type
   2149 ;;		None
   2150 ;; Auto vars:     Size  Location     Type
@@ -2187,42 +2187,42 @@ Microchip Technology PIC PRO Macro Assembler V1.45 build -152302408
   2173                           ;psect for function _interrupt_handle
   2174                           
   2175                           
-  2176                           ;main.c: 429: if (PBIF)
+  2176                           ;main.c: 430: if (PBIF)
   2177  011A  1A0E               	btfsc	14,4	;volatile
   2178                           
-  2179                           ;main.c: 430: {
-  2180                           ;main.c: 431: PBIF = 0;
+  2179                           ;main.c: 431: {
+  2180                           ;main.c: 432: PBIF = 0;
   2181  011B  120E               	bcf	14,4	;volatile
   2182                           
-  2183                           ;main.c: 432: }
-  2184                           ;main.c: 434: if (T0IF)
+  2183                           ;main.c: 433: }
+  2184                           ;main.c: 435: if (T0IF)
   2185  011C  1D8E               	btfss	14,3	;volatile
   2186  011D  2921               	goto	i1l1412
   2187                           
-  2188                           ;main.c: 435: {
-  2189                           ;main.c: 436: T0IF = 0;
+  2188                           ;main.c: 436: {
+  2189                           ;main.c: 437: T0IF = 0;
   2190  011E  118E               	bcf	14,3	;volatile
   2191                           
-  2192                           ;main.c: 437: T0 = 255 - 200 + 1;
+  2192                           ;main.c: 438: T0 = 255 - 200 + 1;
   2193  011F  3038               	movlw	56
   2194  0120  0081               	movwf	1	;volatile
   2195  0121                     i1l1412:	
   2196                           
-  2197                           ;main.c: 439: }
-  2198                           ;main.c: 441: g_ucTimer10msCount++;
+  2197                           ;main.c: 440: }
+  2198                           ;main.c: 442: g_ucTimer10msCount++;
   2199  0121  0AA1               	incf	_g_ucTimer10msCount,f	;volatile
   2200                           
-  2201                           ;main.c: 444: if (g_ucTimer10msCount >= (100))
+  2201                           ;main.c: 445: if (g_ucTimer10msCount >= (100))
   2202  0122  3064               	movlw	100
   2203  0123  0221               	subwf	_g_ucTimer10msCount,w	;volatile
   2204  0124  1C03               	btfss	3,0
   2205  0125  2929               	goto	i1l464
   2206                           
-  2207                           ;main.c: 445: {
-  2208                           ;main.c: 446: g_ucTimer10msCount = 0;
+  2207                           ;main.c: 446: {
+  2208                           ;main.c: 447: g_ucTimer10msCount = 0;
   2209  0126  01A1               	clrf	_g_ucTimer10msCount	;volatile
   2210                           
-  2211                           ;main.c: 447: BIT_TIMER_10MS = 1;
+  2211                           ;main.c: 448: BIT_TIMER_10MS = 1;
   2212  0127  3001               	movlw	1
   2213  0128  009F               	movwf	_BIT_TIMER_10MS	;volatile
   2214  0129                     i1l464:	
@@ -2429,7 +2429,7 @@ DATA                 0      0      17       6        0.0%
 
 
 Microchip Technology PIC Macro Assembler V1.45 build -152302408 
-Symbol Table                                                                                   Thu Nov 06 11:38:45 2025
+Symbol Table                                                                                   Mon May 11 13:43:37 2026
 
                         L1 003C                         _T0 0001                         _T1 004D  
                       l425 00DA                        l433 001C                        l435 003D  

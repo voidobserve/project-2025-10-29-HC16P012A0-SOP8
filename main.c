@@ -100,8 +100,9 @@ void user_init(void)
 	// 配置上拉
 	PHCON = 0XFF; // 1 disenable high pull ,0 enable high pull
 
-	PHCON &= ~((0x01 << 5) | // 检测按键 -- 控制电机
-			   (0x01 << 4) | // 检测按键 -- 控制灯光
+	// 打开上拉
+	PHCON &= ~((0x01 << 5) | // 检测按键 -- 电机
+			   (0x01 << 3) | // 检测按键 -- 灯光
 			   (0x01 << 1) | // 控制电机的引脚
 			   (0x01 << 0)); // 控制灯光的引脚
 
@@ -111,7 +112,7 @@ void user_init(void)
 	PDCON = 0xFF; // 1 disenable down pull ,0 enable down pull
 
 	// 检测蓝牙的按键 -- 依靠下来来提供低电平，高电平表示按键按下
-	PDCON &= ~(0x01 << 3);
+	PDCON &= ~(0x01 << 4);
 
 	//=====================================================================================
 	// 唤醒、中断功能
@@ -511,10 +512,10 @@ void CheckSleep()
 	PHCON = 0XFF; // 1 disenable high pull ,0 enable high pull
 
 	PHCON &= ~((0x01 << 5) | // 使能上拉，芯片2脚，检测电机的按键
-			   (0x01 << 4)); // 使能上拉，芯片3脚，检测灯光的按键
+			   (0x01 << 3)); // 使能上拉，芯片4脚，检测灯光的按键
 
 	// 使能所有按键对应的唤醒中断：
-	IOCB = 0X00; // 0 disenable weak up 	,1 enable weak up
+	IOCB = 0x00; // 0 disenable weak up 	,1 enable weak up
 	IOCB |= (0x01 << 5) |
 			(0x01 << 4) |
 			(0x01 << 3);
